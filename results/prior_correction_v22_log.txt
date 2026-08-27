@@ -1,0 +1,62 @@
+2026-08-20 05:34:03.195991: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-08-20 05:34:03.248903: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-08-20 05:34:04.329281: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1787204046.085680 2043851 gpu_device.cc:2020] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 140829 MB memory:  -> device: 0, name: NVIDIA H200 NVL, pci bus id: 0000:01:00.0, compute capability: 9.0
+2026-08-20 05:34:14.593137: I external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:473] Loaded cuDNN version 92400
+2026-08-20 05:34:40.942847: I external/local_xla/xla/service/service.cc:163] XLA service 0x7f71e814c590 initialized for platform CUDA (this does not guarantee that XLA will be used). Devices:
+2026-08-20 05:34:40.942889: I external/local_xla/xla/service/service.cc:171]   StreamExecutor device (0): NVIDIA H200 NVL, Compute Capability 9.0
+I0000 00:00:1787204081.395749 2044009 device_compiler.h:196] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+2026-08-20 05:34:42.736993: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+2026-08-20 05:34:42.858186: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+2026-08-20 05:34:46.021719: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+2026-08-20 05:34:46.143191: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+2026-08-20 05:34:49.196727: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+2026-08-20 05:34:49.318191: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+2026-08-20 05:34:52.665562: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+2026-08-20 05:34:52.787088: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+2026-08-20 05:35:20.241915: I tensorflow/compiler/mlir/tensorflow/utils/dump_mlir_util.cc:269] disabling MLIR crash reproducer, set env var `MLIR_CRASH_REPRODUCER_DIRECTORY` to enable.
+cached ensemble probabilities to /home/binh/oai-knee/results/ensemble_probs.npz
+
+===== BASELINE (round 11, plain argmax) =====
+val   {'accuracy': 0.6646489104116223, 'macro_f1': 0.678258655148126, 'qwk': 0.7880040144046283}
+test  {'accuracy': 0.7143719806763285, 'macro_f1': 0.7118153600273927, 'qwk': 0.8514952268561728}
+auto  {'accuracy': 0.7123197903014417, 'macro_f1': 0.7122872697891734, 'qwk': 0.8416687719627406}
+
+===== PRIOR CORRECTION fit on val for accuracy =====
+multipliers = [1.0, 0.679, 0.781, 0.965, 0.191]  (val accuracy = 0.6864)
+val   {'accuracy': 0.6864406779661016, 'macro_f1': 0.6744524117842241, 'qwk': 0.7844007970395673}
+test  {'accuracy': 0.7035024154589372, 'macro_f1': 0.6526320091470815, 'qwk': 0.8280993009435156}
+auto  {'accuracy': 0.6972477064220184, 'macro_f1': 0.6582722528849521, 'qwk': 0.8196252040647438}
+
+===== PRIOR CORRECTION fit on val for macro_f1 =====
+multipliers = [1.0, 1.474, 1.581, 1.474, 0.291]  (val macro_f1 = 0.7070)
+val   {'accuracy': 0.6610169491525424, 'macro_f1': 0.7070464716203627, 'qwk': 0.8053965658217498}
+test  {'accuracy': 0.6896135265700483, 'macro_f1': 0.6966212013055703, 'qwk': 0.8518044547701529}
+auto  {'accuracy': 0.6926605504587156, 'macro_f1': 0.7100671247077122, 'qwk': 0.8457485256615226}
+
+===== PRIOR CORRECTION fit on val for qwk =====
+multipliers = [1.0, 1.474, 0.838, 0.728, 1.474]  (val qwk = 0.8210)
+val   {'accuracy': 0.6307506053268765, 'macro_f1': 0.6788133753272936, 'qwk': 0.8210440148605251}
+test  {'accuracy': 0.6678743961352657, 'macro_f1': 0.6986303928578741, 'qwk': 0.8456420866390418}
+auto  {'accuracy': 0.6743119266055045, 'macro_f1': 0.7088963535467411, 'qwk': 0.844156371383145}
+
+===== TEST CONFUSION, accuracy-fitted prior correction =====
+[[613   6  20   0   0]
+ [187  28  77   4   0]
+ [ 95  29 294  29   0]
+ [  1   2  22 194   4]
+ [  0   0   0  15  36]]
+              precision    recall  f1-score   support
+
+           0      0.684     0.959     0.799       639
+           1      0.431     0.095     0.155       296
+           2      0.712     0.658     0.684       447
+           3      0.802     0.870     0.834       223
+           4      0.900     0.706     0.791        51
+
+    accuracy                          0.704      1656
+   macro avg      0.706     0.657     0.653      1656
+weighted avg      0.669     0.704     0.657      1656
+

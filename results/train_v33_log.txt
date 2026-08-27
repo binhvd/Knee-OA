@@ -1,0 +1,470 @@
+2026-08-20 18:48:25.952937: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-08-20 18:48:26.006994: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-08-20 18:48:27.091010: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1787251708.827675 2181880 gpu_device.cc:2020] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 140829 MB memory:  -> device: 0, name: NVIDIA H200 NVL, pci bus id: 0000:01:00.0, compute capability: 9.0
+/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+
+===== v33 [convnexttiny] seed=0: 299px, train+val (6604 images) =====
+Epoch 1/15
+2026-08-20 18:48:38.268008: I external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:473] Loaded cuDNN version 92400
+2026-08-20 18:48:38.755099: I external/local_xla/xla/service/service.cc:163] XLA service 0x7f5c443ab390 initialized for platform CUDA (this does not guarantee that XLA will be used). Devices:
+2026-08-20 18:48:38.755125: I external/local_xla/xla/service/service.cc:171]   StreamExecutor device (0): NVIDIA H200 NVL, Compute Capability 9.0
+I0000 00:00:1787251719.302684 2182041 device_compiler.h:196] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+2026-08-20 18:48:40.820092: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+2026-08-20 18:48:40.941344: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+2026-08-20 18:48:49.329203: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+2026-08-20 18:48:49.450442: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+138/138 - 17s - 124ms/step - accuracy: 0.2924 - loss: 2.2332
+Epoch 2/15
+138/138 - 6s - 43ms/step - accuracy: 0.3484 - loss: 1.8120
+Epoch 3/15
+138/138 - 6s - 43ms/step - accuracy: 0.3654 - loss: 1.7017
+Epoch 4/15
+138/138 - 6s - 43ms/step - accuracy: 0.3780 - loss: 1.6387
+Epoch 5/15
+138/138 - 6s - 43ms/step - accuracy: 0.3857 - loss: 1.6171
+Epoch 6/15
+138/138 - 6s - 43ms/step - accuracy: 0.3985 - loss: 1.5820
+Epoch 7/15
+138/138 - 6s - 43ms/step - accuracy: 0.3942 - loss: 1.5722
+Epoch 8/15
+138/138 - 6s - 43ms/step - accuracy: 0.4064 - loss: 1.5218
+Epoch 9/15
+138/138 - 6s - 43ms/step - accuracy: 0.4076 - loss: 1.5415
+Epoch 10/15
+138/138 - 6s - 43ms/step - accuracy: 0.4081 - loss: 1.5101
+Epoch 11/15
+138/138 - 6s - 43ms/step - accuracy: 0.4146 - loss: 1.4861
+Epoch 12/15
+138/138 - 6s - 43ms/step - accuracy: 0.4225 - loss: 1.4979
+Epoch 13/15
+138/138 - 6s - 43ms/step - accuracy: 0.4185 - loss: 1.4660
+Epoch 14/15
+138/138 - 6s - 43ms/step - accuracy: 0.4244 - loss: 1.4632
+Epoch 15/15
+138/138 - 6s - 43ms/step - accuracy: 0.4170 - loss: 1.4775
+Epoch 1/45
+2026-08-20 18:50:23.762846: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+2026-08-20 18:50:23.884614: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+2026-08-20 18:50:52.129080: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+2026-08-20 18:50:52.250301: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+138/138 - 42s - 307ms/step - accuracy: 0.3896 - loss: 1.5992
+Epoch 2/45
+138/138 - 23s - 165ms/step - accuracy: 0.4631 - loss: 1.3097
+Epoch 3/45
+138/138 - 23s - 165ms/step - accuracy: 0.4942 - loss: 1.1656
+Epoch 4/45
+138/138 - 23s - 165ms/step - accuracy: 0.5185 - loss: 1.0876
+Epoch 5/45
+138/138 - 23s - 165ms/step - accuracy: 0.5439 - loss: 1.0339
+Epoch 6/45
+138/138 - 23s - 165ms/step - accuracy: 0.5541 - loss: 1.0116
+Epoch 7/45
+138/138 - 23s - 165ms/step - accuracy: 0.5607 - loss: 0.9684
+Epoch 8/45
+138/138 - 23s - 165ms/step - accuracy: 0.5822 - loss: 0.9199
+Epoch 9/45
+138/138 - 23s - 165ms/step - accuracy: 0.5868 - loss: 0.9125
+Epoch 10/45
+138/138 - 23s - 165ms/step - accuracy: 0.5977 - loss: 0.8822
+Epoch 11/45
+138/138 - 23s - 165ms/step - accuracy: 0.6087 - loss: 0.8756
+Epoch 12/45
+138/138 - 23s - 165ms/step - accuracy: 0.6075 - loss: 0.8723
+Epoch 13/45
+138/138 - 23s - 165ms/step - accuracy: 0.6081 - loss: 0.8537
+Epoch 14/45
+138/138 - 23s - 165ms/step - accuracy: 0.6231 - loss: 0.8379
+Epoch 15/45
+138/138 - 23s - 165ms/step - accuracy: 0.6163 - loss: 0.8290
+Epoch 16/45
+138/138 - 23s - 165ms/step - accuracy: 0.6278 - loss: 0.8237
+Epoch 17/45
+138/138 - 23s - 165ms/step - accuracy: 0.6286 - loss: 0.8127
+Epoch 18/45
+138/138 - 23s - 165ms/step - accuracy: 0.6317 - loss: 0.8103
+Epoch 19/45
+138/138 - 23s - 165ms/step - accuracy: 0.6328 - loss: 0.8147
+Epoch 20/45
+138/138 - 23s - 165ms/step - accuracy: 0.6375 - loss: 0.8012
+Epoch 21/45
+138/138 - 23s - 165ms/step - accuracy: 0.6355 - loss: 0.8012
+Epoch 22/45
+138/138 - 23s - 165ms/step - accuracy: 0.6464 - loss: 0.7929
+Epoch 23/45
+138/138 - 23s - 165ms/step - accuracy: 0.6417 - loss: 0.7826
+Epoch 24/45
+138/138 - 23s - 165ms/step - accuracy: 0.6535 - loss: 0.7704
+Epoch 25/45
+138/138 - 23s - 165ms/step - accuracy: 0.6470 - loss: 0.7631
+Epoch 26/45
+138/138 - 23s - 165ms/step - accuracy: 0.6417 - loss: 0.7687
+Epoch 27/45
+138/138 - 23s - 165ms/step - accuracy: 0.6504 - loss: 0.7651
+Epoch 28/45
+138/138 - 23s - 165ms/step - accuracy: 0.6457 - loss: 0.7647
+Epoch 29/45
+138/138 - 23s - 165ms/step - accuracy: 0.6582 - loss: 0.7515
+Epoch 30/45
+138/138 - 23s - 165ms/step - accuracy: 0.6442 - loss: 0.7610
+Epoch 31/45
+138/138 - 23s - 165ms/step - accuracy: 0.6531 - loss: 0.7553
+Epoch 32/45
+138/138 - 23s - 165ms/step - accuracy: 0.6652 - loss: 0.7407
+Epoch 33/45
+138/138 - 23s - 165ms/step - accuracy: 0.6504 - loss: 0.7537
+Epoch 34/45
+138/138 - 23s - 165ms/step - accuracy: 0.6466 - loss: 0.7503
+Epoch 35/45
+138/138 - 23s - 165ms/step - accuracy: 0.6604 - loss: 0.7366
+Epoch 36/45
+138/138 - 23s - 165ms/step - accuracy: 0.6540 - loss: 0.7439
+Epoch 37/45
+138/138 - 23s - 165ms/step - accuracy: 0.6541 - loss: 0.7358
+Epoch 38/45
+138/138 - 23s - 165ms/step - accuracy: 0.6576 - loss: 0.7414
+Epoch 39/45
+138/138 - 23s - 165ms/step - accuracy: 0.6557 - loss: 0.7427
+Epoch 40/45
+138/138 - 23s - 165ms/step - accuracy: 0.6613 - loss: 0.7370
+Epoch 41/45
+138/138 - 23s - 165ms/step - accuracy: 0.6528 - loss: 0.7420
+Epoch 42/45
+138/138 - 23s - 165ms/step - accuracy: 0.6548 - loss: 0.7413
+Epoch 43/45
+138/138 - 23s - 165ms/step - accuracy: 0.6558 - loss: 0.7418
+Epoch 44/45
+138/138 - 23s - 165ms/step - accuracy: 0.6564 - loss: 0.7299
+Epoch 45/45
+138/138 - 23s - 165ms/step - accuracy: 0.6526 - loss: 0.7453
+2026-08-20 19:07:42.895309: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+2026-08-20 19:07:43.016581: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+2026-08-20 19:07:47.412531: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+2026-08-20 19:07:47.533662: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+--- v33 [convnexttiny] seed=0 test(TTA) --- {'accuracy': 0.6890096618357487, 'macro_f1': 0.6935066513746889, 'qwk': 0.8429883285212366}
+--- v33 [convnexttiny] seed=0 auto_test(TTA) --- {'accuracy': 0.6841415465268676, 'macro_f1': 0.6988785136944958, 'qwk': 0.8375453667632271}
+
+===== v33 [convnexttiny] seed=1: 299px, train+val (6604 images) =====
+Epoch 1/15
+138/138 - 12s - 83ms/step - accuracy: 0.2953 - loss: 2.1755
+Epoch 2/15
+138/138 - 6s - 43ms/step - accuracy: 0.3451 - loss: 1.7806
+Epoch 3/15
+138/138 - 6s - 43ms/step - accuracy: 0.3599 - loss: 1.6940
+Epoch 4/15
+138/138 - 6s - 43ms/step - accuracy: 0.3725 - loss: 1.6347
+Epoch 5/15
+138/138 - 6s - 43ms/step - accuracy: 0.3884 - loss: 1.6146
+Epoch 6/15
+138/138 - 6s - 43ms/step - accuracy: 0.3913 - loss: 1.5789
+Epoch 7/15
+138/138 - 6s - 43ms/step - accuracy: 0.3925 - loss: 1.5469
+Epoch 8/15
+138/138 - 6s - 43ms/step - accuracy: 0.4007 - loss: 1.5284
+Epoch 9/15
+138/138 - 6s - 43ms/step - accuracy: 0.4051 - loss: 1.5162
+Epoch 10/15
+138/138 - 6s - 43ms/step - accuracy: 0.4052 - loss: 1.5348
+Epoch 11/15
+138/138 - 6s - 43ms/step - accuracy: 0.4120 - loss: 1.5032
+Epoch 12/15
+138/138 - 6s - 43ms/step - accuracy: 0.4143 - loss: 1.4806
+Epoch 13/15
+138/138 - 6s - 43ms/step - accuracy: 0.4196 - loss: 1.4911
+Epoch 14/15
+138/138 - 6s - 43ms/step - accuracy: 0.4197 - loss: 1.4845
+Epoch 15/15
+138/138 - 6s - 43ms/step - accuracy: 0.4223 - loss: 1.4746
+Epoch 1/45
+138/138 - 35s - 251ms/step - accuracy: 0.3860 - loss: 1.5623
+Epoch 2/45
+138/138 - 23s - 165ms/step - accuracy: 0.4438 - loss: 1.3391
+Epoch 3/45
+138/138 - 23s - 165ms/step - accuracy: 0.4809 - loss: 1.2023
+Epoch 4/45
+138/138 - 23s - 165ms/step - accuracy: 0.5047 - loss: 1.1284
+Epoch 5/45
+138/138 - 23s - 165ms/step - accuracy: 0.5447 - loss: 1.0389
+Epoch 6/45
+138/138 - 23s - 165ms/step - accuracy: 0.5412 - loss: 1.0110
+Epoch 7/45
+138/138 - 23s - 165ms/step - accuracy: 0.5630 - loss: 0.9720
+Epoch 8/45
+138/138 - 23s - 165ms/step - accuracy: 0.5680 - loss: 0.9433
+Epoch 9/45
+138/138 - 23s - 165ms/step - accuracy: 0.5874 - loss: 0.9242
+Epoch 10/45
+138/138 - 23s - 165ms/step - accuracy: 0.5851 - loss: 0.9039
+Epoch 11/45
+138/138 - 23s - 165ms/step - accuracy: 0.5898 - loss: 0.8937
+Epoch 12/45
+138/138 - 23s - 165ms/step - accuracy: 0.5996 - loss: 0.8693
+Epoch 13/45
+138/138 - 23s - 165ms/step - accuracy: 0.6101 - loss: 0.8553
+Epoch 14/45
+138/138 - 23s - 165ms/step - accuracy: 0.5998 - loss: 0.8503
+Epoch 15/45
+138/138 - 23s - 165ms/step - accuracy: 0.6214 - loss: 0.8371
+Epoch 16/45
+138/138 - 23s - 165ms/step - accuracy: 0.6122 - loss: 0.8405
+Epoch 17/45
+138/138 - 23s - 165ms/step - accuracy: 0.6219 - loss: 0.8185
+Epoch 18/45
+138/138 - 23s - 165ms/step - accuracy: 0.6239 - loss: 0.8232
+Epoch 19/45
+138/138 - 23s - 165ms/step - accuracy: 0.6283 - loss: 0.8100
+Epoch 20/45
+138/138 - 23s - 165ms/step - accuracy: 0.6311 - loss: 0.7916
+Epoch 21/45
+138/138 - 23s - 165ms/step - accuracy: 0.6410 - loss: 0.7913
+Epoch 22/45
+138/138 - 23s - 165ms/step - accuracy: 0.6386 - loss: 0.7786
+Epoch 23/45
+138/138 - 23s - 165ms/step - accuracy: 0.6389 - loss: 0.7816
+Epoch 24/45
+138/138 - 23s - 165ms/step - accuracy: 0.6372 - loss: 0.7766
+Epoch 25/45
+138/138 - 23s - 165ms/step - accuracy: 0.6513 - loss: 0.7561
+Epoch 26/45
+138/138 - 23s - 165ms/step - accuracy: 0.6469 - loss: 0.7782
+Epoch 27/45
+138/138 - 23s - 165ms/step - accuracy: 0.6481 - loss: 0.7708
+Epoch 28/45
+138/138 - 23s - 165ms/step - accuracy: 0.6382 - loss: 0.7652
+Epoch 29/45
+138/138 - 23s - 165ms/step - accuracy: 0.6523 - loss: 0.7549
+Epoch 30/45
+138/138 - 23s - 165ms/step - accuracy: 0.6537 - loss: 0.7578
+Epoch 31/45
+138/138 - 23s - 165ms/step - accuracy: 0.6478 - loss: 0.7534
+Epoch 32/45
+138/138 - 23s - 165ms/step - accuracy: 0.6519 - loss: 0.7446
+Epoch 33/45
+138/138 - 23s - 165ms/step - accuracy: 0.6535 - loss: 0.7481
+Epoch 34/45
+138/138 - 23s - 165ms/step - accuracy: 0.6519 - loss: 0.7553
+Epoch 35/45
+138/138 - 23s - 165ms/step - accuracy: 0.6508 - loss: 0.7511
+Epoch 36/45
+138/138 - 23s - 165ms/step - accuracy: 0.6579 - loss: 0.7348
+Epoch 37/45
+138/138 - 23s - 164ms/step - accuracy: 0.6593 - loss: 0.7382
+Epoch 38/45
+138/138 - 23s - 165ms/step - accuracy: 0.6519 - loss: 0.7314
+Epoch 39/45
+138/138 - 23s - 165ms/step - accuracy: 0.6564 - loss: 0.7321
+Epoch 40/45
+138/138 - 23s - 165ms/step - accuracy: 0.6634 - loss: 0.7406
+Epoch 41/45
+138/138 - 23s - 165ms/step - accuracy: 0.6581 - loss: 0.7450
+Epoch 42/45
+138/138 - 23s - 165ms/step - accuracy: 0.6588 - loss: 0.7350
+Epoch 43/45
+138/138 - 23s - 165ms/step - accuracy: 0.6573 - loss: 0.7281
+Epoch 44/45
+138/138 - 23s - 165ms/step - accuracy: 0.6607 - loss: 0.7342
+Epoch 45/45
+138/138 - 23s - 165ms/step - accuracy: 0.6540 - loss: 0.7320
+/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+--- v33 [convnexttiny] seed=1 test(TTA) --- {'accuracy': 0.6793478260869565, 'macro_f1': 0.6914864102183149, 'qwk': 0.832604401805869}
+--- v33 [convnexttiny] seed=1 auto_test(TTA) --- {'accuracy': 0.6795543905635649, 'macro_f1': 0.6936838986499569, 'qwk': 0.8342518729036564}
+
+===== v33 [convnexttiny] 2-seed family =====
+test: {'accuracy': 0.6908212560386473, 'macro_f1': 0.6992678674267291, 'qwk': 0.8402397540471749}
+auto: {'accuracy': 0.6815203145478375, 'macro_f1': 0.6943632457746794, 'qwk': 0.8380697910543473}
+
+===== v33 [efficientnetb3] seed=0: 299px, train+val (6604 images) =====
+Epoch 1/15
+138/138 - 14s - 102ms/step - accuracy: 0.2924 - loss: 1.9947
+Epoch 2/15
+138/138 - 7s - 48ms/step - accuracy: 0.3398 - loss: 1.7849
+Epoch 3/15
+138/138 - 7s - 48ms/step - accuracy: 0.3528 - loss: 1.6982
+Epoch 4/15
+138/138 - 7s - 48ms/step - accuracy: 0.3684 - loss: 1.6560
+Epoch 5/15
+138/138 - 7s - 48ms/step - accuracy: 0.3904 - loss: 1.6213
+Epoch 6/15
+138/138 - 7s - 48ms/step - accuracy: 0.3917 - loss: 1.5766
+Epoch 7/15
+138/138 - 7s - 48ms/step - accuracy: 0.4013 - loss: 1.5701
+Epoch 8/15
+138/138 - 7s - 48ms/step - accuracy: 0.3876 - loss: 1.5671
+Epoch 9/15
+138/138 - 7s - 48ms/step - accuracy: 0.4079 - loss: 1.5448
+Epoch 10/15
+138/138 - 7s - 48ms/step - accuracy: 0.4028 - loss: 1.5303
+Epoch 11/15
+138/138 - 7s - 48ms/step - accuracy: 0.4155 - loss: 1.5340
+Epoch 12/15
+138/138 - 7s - 48ms/step - accuracy: 0.4260 - loss: 1.5135
+Epoch 13/15
+138/138 - 7s - 48ms/step - accuracy: 0.4273 - loss: 1.5010
+Epoch 14/15
+138/138 - 7s - 48ms/step - accuracy: 0.4093 - loss: 1.5250
+Epoch 15/15
+138/138 - 7s - 48ms/step - accuracy: 0.4102 - loss: 1.4982
+Epoch 1/45
+E0000 00:00:1787254129.345039 2181880 meta_optimizer.cc:967] layout failed: INVALID_ARGUMENT: Size of values 0 does not match size of permutation 4 @ fanin shape inStatefulPartitionedCall/functional_1/efficientnetb3_1/block1b_drop_1/stateless_dropout/SelectV2-2-TransposeNHWCToNCHW-LayoutOptimizer
+138/138 - 33s - 239ms/step - accuracy: 0.4402 - loss: 1.4131
+Epoch 2/45
+138/138 - 21s - 150ms/step - accuracy: 0.4662 - loss: 1.2838
+Epoch 3/45
+138/138 - 21s - 150ms/step - accuracy: 0.4874 - loss: 1.2126
+Epoch 4/45
+138/138 - 21s - 149ms/step - accuracy: 0.5032 - loss: 1.1386
+Epoch 5/45
+138/138 - 21s - 149ms/step - accuracy: 0.5215 - loss: 1.0917
+Epoch 6/45
+138/138 - 21s - 150ms/step - accuracy: 0.5280 - loss: 1.0454
+Epoch 7/45
+138/138 - 21s - 149ms/step - accuracy: 0.5388 - loss: 1.0231
+Epoch 8/45
+138/138 - 21s - 151ms/step - accuracy: 0.5577 - loss: 0.9831
+Epoch 9/45
+138/138 - 21s - 151ms/step - accuracy: 0.5713 - loss: 0.9550
+Epoch 10/45
+138/138 - 21s - 151ms/step - accuracy: 0.5806 - loss: 0.9294
+Epoch 11/45
+138/138 - 21s - 150ms/step - accuracy: 0.5863 - loss: 0.9257
+Epoch 12/45
+138/138 - 21s - 151ms/step - accuracy: 0.5949 - loss: 0.9093
+Epoch 13/45
+138/138 - 21s - 151ms/step - accuracy: 0.5949 - loss: 0.8888
+Epoch 14/45
+138/138 - 21s - 150ms/step - accuracy: 0.5981 - loss: 0.8834
+Epoch 15/45
+138/138 - 21s - 150ms/step - accuracy: 0.6111 - loss: 0.8732
+Epoch 16/45
+138/138 - 21s - 149ms/step - accuracy: 0.6125 - loss: 0.8487
+Epoch 17/45
+138/138 - 21s - 150ms/step - accuracy: 0.6069 - loss: 0.8492
+Epoch 18/45
+138/138 - 21s - 150ms/step - accuracy: 0.6174 - loss: 0.8423
+Epoch 19/45
+138/138 - 21s - 149ms/step - accuracy: 0.6286 - loss: 0.8234
+Epoch 20/45
+138/138 - 21s - 150ms/step - accuracy: 0.6178 - loss: 0.8289
+Epoch 21/45
+138/138 - 21s - 150ms/step - accuracy: 0.6193 - loss: 0.8222
+Epoch 22/45
+138/138 - 21s - 150ms/step - accuracy: 0.6331 - loss: 0.8094
+Epoch 23/45
+138/138 - 21s - 151ms/step - accuracy: 0.6269 - loss: 0.8194
+Epoch 24/45
+138/138 - 21s - 150ms/step - accuracy: 0.6337 - loss: 0.8091
+Epoch 25/45
+138/138 - 21s - 150ms/step - accuracy: 0.6261 - loss: 0.8054
+Epoch 26/45
+138/138 - 21s - 150ms/step - accuracy: 0.6267 - loss: 0.8071
+Epoch 27/45
+138/138 - 21s - 150ms/step - accuracy: 0.6381 - loss: 0.7957
+Epoch 28/45
+138/138 - 21s - 151ms/step - accuracy: 0.6370 - loss: 0.7894
+Epoch 29/45
+138/138 - 21s - 150ms/step - accuracy: 0.6379 - loss: 0.7892
+Epoch 30/45
+138/138 - 21s - 150ms/step - accuracy: 0.6393 - loss: 0.7834
+Epoch 31/45
+138/138 - 21s - 150ms/step - accuracy: 0.6367 - loss: 0.7911
+Epoch 32/45
+138/138 - 21s - 150ms/step - accuracy: 0.6370 - loss: 0.7865
+Epoch 33/45
+138/138 - 21s - 151ms/step - accuracy: 0.6387 - loss: 0.7826
+Epoch 34/45
+138/138 - 21s - 150ms/step - accuracy: 0.6398 - loss: 0.7873
+Epoch 35/45
+138/138 - 21s - 150ms/step - accuracy: 0.6431 - loss: 0.7647
+Epoch 36/45
+138/138 - 21s - 151ms/step - accuracy: 0.6452 - loss: 0.7762
+Epoch 37/45
+138/138 - 21s - 150ms/step - accuracy: 0.6354 - loss: 0.7777
+Epoch 38/45
+138/138 - 21s - 150ms/step - accuracy: 0.6443 - loss: 0.7749
+Epoch 39/45
+138/138 - 21s - 151ms/step - accuracy: 0.6463 - loss: 0.7705
+Epoch 40/45
+138/138 - 21s - 150ms/step - accuracy: 0.6440 - loss: 0.7810
+Epoch 41/45
+138/138 - 21s - 150ms/step - accuracy: 0.6451 - loss: 0.7695
+Epoch 42/45
+138/138 - 21s - 150ms/step - accuracy: 0.6396 - loss: 0.7744
+Epoch 43/45
+138/138 - 21s - 150ms/step - accuracy: 0.6407 - loss: 0.7769
+Epoch 44/45
+138/138 - 21s - 150ms/step - accuracy: 0.6413 - loss: 0.7753
+Epoch 45/45
+138/138 - 21s - 150ms/step - accuracy: 0.6389 - loss: 0.7694
+Traceback (most recent call last):
+  File "/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/saving/serialization_lib.py", line 775, in deserialize_keras_object
+    instance = cls.from_config(inner_config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/layers/core/lambda_layer.py", line 209, in from_config
+    config["function"] = serialization_lib.deserialize_keras_object(
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/saving/serialization_lib.py", line 730, in deserialize_keras_object
+    return _retrieve_class_or_fn(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/saving/serialization_lib.py", line 899, in _retrieve_class_or_fn
+    raise TypeError(
+TypeError: Could not locate function 'preprocess_input'. Make sure custom classes and functions are decorated with `@keras.saving.register_keras_serializable()`. If they are already decorated, make sure they are all imported so that the decorator is run before trying to load them. Full object config: {'module': 'builtins', 'class_name': 'function', 'config': 'preprocess_input', 'registered_name': 'function'}
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/saving/serialization_lib.py", line 775, in deserialize_keras_object
+    instance = cls.from_config(inner_config)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/models/model.py", line 891, in from_config
+    return functional_from_config(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/models/functional.py", line 607, in functional_from_config
+    process_layer(layer_data)
+  File "/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/models/functional.py", line 574, in process_layer
+    layer = serialization_lib.deserialize_keras_object(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/saving/serialization_lib.py", line 777, in deserialize_keras_object
+    raise TypeError(
+TypeError: <class 'keras.src.layers.core.lambda_layer.Lambda'> could not be deserialized properly. Please ensure that components that are Python object instances (layers, models, etc.) returned by `get_config()` are explicitly deserialized in the model's `from_config()` method.
+
+config={'module': 'keras.layers', 'class_name': 'Lambda', 'config': {'name': 'lambda', 'trainable': True, 'dtype': {'module': 'keras', 'class_name': 'DTypePolicy', 'config': {'name': 'float32'}, 'registered_name': None, 'shared_object_id': 140041931271632}, 'function': {'module': 'builtins', 'class_name': 'function', 'config': 'preprocess_input', 'registered_name': 'function'}, 'arguments': {}}, 'registered_name': None, 'build_config': {'input_shape': [None, 299, 299, 3]}, 'name': 'lambda', 'inbound_nodes': [{'args': [{'class_name': '__keras_tensor__', 'config': {'shape': [None, 299, 299, 3], 'dtype': 'float32', 'keras_history': ['random_rotation', 0, 0]}}], 'kwargs': {'mask': None}}]}.
+
+Exception encountered: Could not locate function 'preprocess_input'. Make sure custom classes and functions are decorated with `@keras.saving.register_keras_serializable()`. If they are already decorated, make sure they are all imported so that the decorator is run before trying to load them. Full object config: {'module': 'builtins', 'class_name': 'function', 'config': 'preprocess_input', 'registered_name': 'function'}
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/binh/oai-knee/src/train_v33_arch_diversity.py", line 118, in <module>
+    main()
+  File "/home/binh/oai-knee/src/train_v33_arch_diversity.py", line 92, in main
+    model = keras.models.load_model(ckpt_path, compile=False, safe_mode=False)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/saving/saving_api.py", line 190, in load_model
+    return saving_lib.load_model(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/saving/saving_lib.py", line 368, in load_model
+    return _load_model_from_fileobj(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/saving/saving_lib.py", line 503, in _load_model_from_fileobj
+    model = _model_from_config(
+            ^^^^^^^^^^^^^^^^^^^
+  File "/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/saving/saving_lib.py", line 434, in _model_from_config
+    model = deserialize_keras_object(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/saving/serialization_lib.py", line 777, in deserialize_keras_object
+    raise TypeError(
+TypeError: <class 'keras.src.models.functional.Functional'> could not be deserialized properly. Please ensure that components that are Python object instances (layers, models, etc.) returned by `get_config()` are explicitly deserialized in the model's `from_config()` method.
+
+config={'module': 'keras.src.models.functional', 'class_name': 'Functional', 'config': {}, 'registered_name': 'Functional', 'build_config': {'input_shape': None}, 'compile_config': None}.
+
+Exception encountered: <class 'keras.src.layers.core.lambda_layer.Lambda'> could not be deserialized properly. Please ensure that components that are Python object instances (layers, models, etc.) returned by `get_config()` are explicitly deserialized in the model's `from_config()` method.
+
+config={'module': 'keras.layers', 'class_name': 'Lambda', 'config': {'name': 'lambda', 'trainable': True, 'dtype': {'module': 'keras', 'class_name': 'DTypePolicy', 'config': {'name': 'float32'}, 'registered_name': None, 'shared_object_id': 140041931271632}, 'function': {'module': 'builtins', 'class_name': 'function', 'config': 'preprocess_input', 'registered_name': 'function'}, 'arguments': {}}, 'registered_name': None, 'build_config': {'input_shape': [None, 299, 299, 3]}, 'name': 'lambda', 'inbound_nodes': [{'args': [{'class_name': '__keras_tensor__', 'config': {'shape': [None, 299, 299, 3], 'dtype': 'float32', 'keras_history': ['random_rotation', 0, 0]}}], 'kwargs': {'mask': None}}]}.
+
+Exception encountered: Could not locate function 'preprocess_input'. Make sure custom classes and functions are decorated with `@keras.saving.register_keras_serializable()`. If they are already decorated, make sure they are all imported so that the decorator is run before trying to load them. Full object config: {'module': 'builtins', 'class_name': 'function', 'config': 'preprocess_input', 'registered_name': 'function'}

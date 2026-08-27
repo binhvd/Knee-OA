@@ -1,0 +1,35 @@
+2026-08-20 08:31:48.662360: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-08-20 08:31:48.715911: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-08-20 08:31:49.782754: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1787214711.499377 2111329 gpu_device.cc:2020] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 140829 MB memory:  -> device: 0, name: NVIDIA H200 NVL, pci bus id: 0000:01:00.0, compute capability: 9.0
+2026-08-20 08:31:59.987727: I external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:473] Loaded cuDNN version 92400
+
+variant                                | test acc  test f1 test qwk | auto acc  auto f1 auto qwk
+--------------------------------------------------------------------------------------------------------------
+round 11 (incumbent, 5 mixed models)   |   0.7144   0.7118   0.8515 |   0.7123   0.7123   0.8417
+round 24 (5-fold CV)                   |   0.7144   0.7253   0.8580 |   0.7136   0.7238   0.8588
+round 25 (3-seed train+val bag)        |   0.7180   0.7355   0.8707 |   0.7031   0.7193   0.8625
+round 24 + 25                          |   0.7186   0.7331   0.8655 |   0.7077   0.7219   0.8603
+round 11 + 24                          |   0.7083   0.7116   0.8545 |   0.7110   0.7149   0.8553
+round 11 + 24 + 25                     |   0.7144   0.7225   0.8626 |   0.7104   0.7215   0.8595
+
+===== per-class detail, round 24 + 25, test =====
+[[540  84  15   0   0]
+ [113 122  59   2   0]
+ [ 35  96 291  25   0]
+ [  0   4  22 192   5]
+ [  0   0   0   6  45]]
+              precision    recall  f1-score   support
+
+           0      0.785     0.845     0.814       639
+           1      0.399     0.412     0.405       296
+           2      0.752     0.651     0.698       447
+           3      0.853     0.861     0.857       223
+           4      0.900     0.882     0.891        51
+
+    accuracy                          0.719      1656
+   macro avg      0.738     0.730     0.733      1656
+weighted avg      0.720     0.719     0.718      1656
+

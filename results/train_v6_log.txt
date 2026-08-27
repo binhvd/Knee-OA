@@ -1,0 +1,173 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1787153040.729720 1627423 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1787153040.777619 1627423 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1787153041.914577 1627423 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1787153043.583511 1627423 gpu_device.cc:2043] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 140829 MB memory:  -> device: 0, name: NVIDIA H200 NVL, pci bus id: 0000:01:00.0, compute capability: 9.0a
+/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+
+===== v6 (hybrid): hybrid_densenet201+convnexttiny =====
+Epoch 1/15
+I0000 00:00:1787153065.277622 1627555 cuda_dnn.cc:461] Loaded cuDNN version 92400
+I0000 00:00:1787153065.937559 1627555 service.cc:153] XLA service 0x7fa207026600 initialized for platform CUDA (this does not guarantee that XLA will be used). Devices:
+I0000 00:00:1787153065.937603 1627555 service.cc:161]   StreamExecutor [0]: NVIDIA H200 NVL, Compute Capability 9.0a (Driver: 13.0.0; Runtime: 12.9.0; Toolkit: 12.5.0; DNN: 9.24.0)
+I0000 00:00:1787153066.412268 1627555 device_compiler.h:208] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+E0000 00:00:1787153068.011698 1627555 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153077.317266 1627555 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153086.285953 1627555 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+91/91 - 37s - 403ms/step - accuracy: 0.3051 - loss: 1.9298 - val_accuracy: 0.3680 - val_loss: 1.6586
+Epoch 2/15
+91/91 - 8s - 86ms/step - accuracy: 0.3655 - loss: 1.6083 - val_accuracy: 0.4431 - val_loss: 1.5086
+Epoch 3/15
+91/91 - 8s - 86ms/step - accuracy: 0.3889 - loss: 1.4894 - val_accuracy: 0.4419 - val_loss: 1.4789
+Epoch 4/15
+91/91 - 8s - 84ms/step - accuracy: 0.4057 - loss: 1.4579 - val_accuracy: 0.3232 - val_loss: 1.5217
+Epoch 5/15
+91/91 - 8s - 85ms/step - accuracy: 0.3984 - loss: 1.4360 - val_accuracy: 0.3826 - val_loss: 1.5069
+Epoch 6/15
+91/91 - 8s - 87ms/step - accuracy: 0.4424 - loss: 1.3824 - val_accuracy: 0.4395 - val_loss: 1.4294
+Epoch 7/15
+91/91 - 8s - 85ms/step - accuracy: 0.4427 - loss: 1.3645 - val_accuracy: 0.3826 - val_loss: 1.5028
+Epoch 8/15
+91/91 - 8s - 87ms/step - accuracy: 0.4431 - loss: 1.3631 - val_accuracy: 0.4298 - val_loss: 1.4293
+Epoch 9/15
+91/91 - 8s - 85ms/step - accuracy: 0.4467 - loss: 1.3330 - val_accuracy: 0.4177 - val_loss: 1.4609
+Epoch 10/15
+91/91 - 8s - 85ms/step - accuracy: 0.4481 - loss: 1.3058 - val_accuracy: 0.4649 - val_loss: 1.4628
+Epoch 11/15
+91/91 - 8s - 87ms/step - accuracy: 0.4579 - loss: 1.2965 - val_accuracy: 0.4843 - val_loss: 1.3948
+Epoch 12/15
+91/91 - 8s - 85ms/step - accuracy: 0.4817 - loss: 1.2869 - val_accuracy: 0.4104 - val_loss: 1.4661
+Epoch 13/15
+91/91 - 8s - 84ms/step - accuracy: 0.4642 - loss: 1.2718 - val_accuracy: 0.4383 - val_loss: 1.4228
+Epoch 14/15
+91/91 - 8s - 85ms/step - accuracy: 0.4856 - loss: 1.2509 - val_accuracy: 0.4092 - val_loss: 1.4355
+Epoch 15/15
+91/91 - 8s - 84ms/step - accuracy: 0.4753 - loss: 1.2567 - val_accuracy: 0.4140 - val_loss: 1.4286
+Epoch 1/45
+E0000 00:00:1787153226.174626 1627554 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153226.929645 1627546 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153227.045846 1627546 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153227.167830 1627546 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153227.287865 1627546 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153227.416102 1627546 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153227.550934 1627546 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153227.699558 1627546 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153227.854307 1627546 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153228.015879 1627546 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153228.180624 1627546 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153228.361746 1627546 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153229.251115 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153229.368901 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153229.487885 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153229.607593 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153229.738571 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153229.882570 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153230.049086 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153230.236655 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153230.433790 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153230.629166 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153230.788481 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153231.405373 1627546 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153231.528973 1627546 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153231.652393 1627546 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153231.794593 1627546 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153231.933138 1627546 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153232.085382 1627546 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153232.275987 1627546 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153232.481666 1627546 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153232.750517 1627546 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153233.022618 1627546 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153260.834937 1627550 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153261.661988 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153261.777193 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153261.891417 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153262.011440 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153262.139371 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153262.267048 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153262.397784 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153262.531938 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153262.666869 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153262.801923 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153263.668913 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153263.785706 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153263.912115 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153264.035908 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153264.161095 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153264.294565 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153264.427177 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153264.569689 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153264.712984 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153264.840050 1627552 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153265.282874 1627553 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153265.398946 1627553 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153265.517251 1627553 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153265.634804 1627553 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153265.753289 1627553 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153265.869808 1627553 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153265.999473 1627553 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153266.135811 1627553 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153266.277320 1627553 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153266.430852 1627553 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153266.597789 1627553 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+91/91 - 81s - 894ms/step - accuracy: 0.4484 - loss: 1.2958 - val_accuracy: 0.4976 - val_loss: 1.3049
+Epoch 2/45
+91/91 - 22s - 245ms/step - accuracy: 0.5247 - loss: 1.0903 - val_accuracy: 0.5436 - val_loss: 1.2330
+Epoch 3/45
+91/91 - 22s - 245ms/step - accuracy: 0.5587 - loss: 1.0057 - val_accuracy: 0.5496 - val_loss: 1.1771
+Epoch 4/45
+91/91 - 22s - 245ms/step - accuracy: 0.5715 - loss: 0.9495 - val_accuracy: 0.5617 - val_loss: 1.1518
+Epoch 5/45
+91/91 - 22s - 244ms/step - accuracy: 0.5801 - loss: 0.9103 - val_accuracy: 0.5811 - val_loss: 1.1533
+Epoch 6/45
+91/91 - 22s - 243ms/step - accuracy: 0.6033 - loss: 0.8775 - val_accuracy: 0.5472 - val_loss: 1.1937
+Epoch 7/45
+91/91 - 22s - 243ms/step - accuracy: 0.5931 - loss: 0.8606 - val_accuracy: 0.5642 - val_loss: 1.1723
+Epoch 8/45
+91/91 - 22s - 245ms/step - accuracy: 0.6142 - loss: 0.8300 - val_accuracy: 0.5884 - val_loss: 1.0638
+Epoch 9/45
+91/91 - 22s - 246ms/step - accuracy: 0.6102 - loss: 0.8127 - val_accuracy: 0.6114 - val_loss: 1.0534
+Epoch 10/45
+91/91 - 22s - 245ms/step - accuracy: 0.6253 - loss: 0.7965 - val_accuracy: 0.6077 - val_loss: 1.0420
+Epoch 11/45
+91/91 - 22s - 244ms/step - accuracy: 0.6291 - loss: 0.7896 - val_accuracy: 0.5847 - val_loss: 1.0794
+Epoch 12/45
+91/91 - 22s - 245ms/step - accuracy: 0.6364 - loss: 0.7579 - val_accuracy: 0.6295 - val_loss: 1.0095
+Epoch 13/45
+91/91 - 22s - 246ms/step - accuracy: 0.6414 - loss: 0.7579 - val_accuracy: 0.6320 - val_loss: 1.0060
+Epoch 14/45
+91/91 - 22s - 244ms/step - accuracy: 0.6494 - loss: 0.7345 - val_accuracy: 0.6174 - val_loss: 1.0477
+Epoch 15/45
+91/91 - 22s - 244ms/step - accuracy: 0.6495 - loss: 0.7361 - val_accuracy: 0.6029 - val_loss: 1.0307
+Epoch 16/45
+91/91 - 22s - 243ms/step - accuracy: 0.6616 - loss: 0.7171 - val_accuracy: 0.5726 - val_loss: 1.1721
+Epoch 17/45
+91/91 - 22s - 243ms/step - accuracy: 0.6637 - loss: 0.7163 - val_accuracy: 0.6162 - val_loss: 1.0273
+Epoch 18/45
+91/91 - 22s - 243ms/step - accuracy: 0.6708 - loss: 0.6955 - val_accuracy: 0.5932 - val_loss: 1.0515
+Epoch 19/45
+91/91 - 22s - 244ms/step - accuracy: 0.6686 - loss: 0.6959 - val_accuracy: 0.5642 - val_loss: 1.1898
+Epoch 20/45
+91/91 - 22s - 243ms/step - accuracy: 0.6632 - loss: 0.6784 - val_accuracy: 0.6126 - val_loss: 1.0333
+Epoch 21/45
+91/91 - 22s - 243ms/step - accuracy: 0.6694 - loss: 0.6753 - val_accuracy: 0.6077 - val_loss: 1.0279
+Epoch 22/45
+91/91 - 22s - 244ms/step - accuracy: 0.6795 - loss: 0.6569 - val_accuracy: 0.6041 - val_loss: 1.0390
+Epoch 23/45
+91/91 - 22s - 244ms/step - accuracy: 0.6750 - loss: 0.6688 - val_accuracy: 0.6138 - val_loss: 1.0207
+Epoch 24/45
+91/91 - 22s - 244ms/step - accuracy: 0.6838 - loss: 0.6443 - val_accuracy: 0.6126 - val_loss: 1.0113
+Epoch 25/45
+91/91 - 22s - 244ms/step - accuracy: 0.6819 - loss: 0.6495 - val_accuracy: 0.6114 - val_loss: 1.0853
+Epoch 26/45
+91/91 - 22s - 243ms/step - accuracy: 0.6911 - loss: 0.6346 - val_accuracy: 0.6029 - val_loss: 1.0472
+Epoch 27/45
+91/91 - 22s - 243ms/step - accuracy: 0.6850 - loss: 0.6400 - val_accuracy: 0.6271 - val_loss: 1.0392
+Epoch 28/45
+91/91 - 22s - 243ms/step - accuracy: 0.7054 - loss: 0.6238 - val_accuracy: 0.6199 - val_loss: 1.0209
+E0000 00:00:1787153891.516923 1627553 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787153896.849368 1627549 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+--- hybrid_densenet201+convnexttiny test(TTA) --- {'accuracy': 0.6612318840579711, 'macro_f1': 0.6745747459696436, 'qwk': 0.8268258958953718}
+--- hybrid_densenet201+convnexttiny auto_test(TTA) --- {'accuracy': 0.6585845347313237, 'macro_f1': 0.6819787050651273, 'qwk': 0.8172550891016447}

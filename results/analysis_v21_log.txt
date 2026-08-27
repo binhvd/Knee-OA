@@ -1,0 +1,61 @@
+2026-08-20 05:28:35.408914: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-08-20 05:28:35.461577: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-08-20 05:28:36.540064: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1787203718.292981 2038895 gpu_device.cc:2020] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 140829 MB memory:  -> device: 0, name: NVIDIA H200 NVL, pci bus id: 0000:01:00.0, compute capability: 9.0
+2026-08-20 05:28:46.851680: I external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:473] Loaded cuDNN version 92400
+2026-08-20 05:29:13.409670: I external/local_xla/xla/service/service.cc:163] XLA service 0x7f8d04ce7ae0 initialized for platform CUDA (this does not guarantee that XLA will be used). Devices:
+2026-08-20 05:29:13.409723: I external/local_xla/xla/service/service.cc:171]   StreamExecutor device (0): NVIDIA H200 NVL, Compute Capability 9.0
+I0000 00:00:1787203753.863090 2039057 device_compiler.h:196] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+2026-08-20 05:29:15.203769: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+2026-08-20 05:29:15.324605: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+2026-08-20 05:29:18.516408: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+2026-08-20 05:29:18.637374: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+2026-08-20 05:29:21.685084: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+2026-08-20 05:29:21.805766: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+2026-08-20 05:29:25.142940: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+2026-08-20 05:29:25.263628: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+2026-08-20 05:29:52.826474: I tensorflow/compiler/mlir/tensorflow/utils/dump_mlir_util.cc:269] disabling MLIR crash reproducer, set env var `MLIR_CRASH_REPRODUCER_DIRECTORY` to enable.
+
+===== (1) ERROR ANALYSIS: round-11 ensemble, argmax, test split =====
+confusion matrix (rows=true 0..4, cols=pred 0..4):
+[[568  51  20   0   0]
+ [139  87  68   2   0]
+ [ 56  72 295  24   0]
+ [  1   2  24 187   9]
+ [  0   0   0   5  46]]
+
+              precision    recall  f1-score   support
+
+           0      0.743     0.889     0.810       639
+           1      0.410     0.294     0.343       296
+           2      0.725     0.660     0.691       447
+           3      0.858     0.839     0.848       223
+           4      0.836     0.902     0.868        51
+
+    accuracy                          0.714      1656
+   macro avg      0.715     0.717     0.712      1656
+weighted avg      0.697     0.714     0.701      1656
+
+total errors: 473  adjacent-grade (off-by-1): 392 (82.9%)  off-by-2+: 81 (17.1%)
+  true 0 -> pred 1: 51
+  true 1 -> pred 0: 139
+  true 1 -> pred 2: 68
+  true 2 -> pred 0: 56
+  true 2 -> pred 1: 72
+
+===== (2) ORDINAL THRESHOLD OPTIMIZATION (cut-points fit on val) =====
+argmax baseline        test={'accuracy': 0.7143719806763285, 'macro_f1': 0.7118153600273927, 'qwk': 0.8514952268561728}
+argmax baseline        auto={'accuracy': 0.7123197903014417, 'macro_f1': 0.7122872697891734, 'qwk': 0.8416687719627406}
+
+E[grade] + naive cuts  test={'accuracy': 0.6358695652173914, 'macro_f1': 0.691982138218125, 'qwk': 0.8399165719508337}
+E[grade] + naive cuts  auto={'accuracy': 0.6408912188728703, 'macro_f1': 0.6990570173390072, 'qwk': 0.841169974308645}
+
+fit for qwk: thresholds=[0.589, 1.395, 2.347, 3.249] (val qwk=0.8208)
+  test={'accuracy': 0.6684782608695652, 'macro_f1': 0.7002431741083867, 'qwk': 0.854576705756451}
+  auto={'accuracy': 0.6703800786369594, 'macro_f1': 0.7047697438527732, 'qwk': 0.850508603883678}
+
+fit for accuracy: thresholds=[1.388, 1.389, 2.344, 3.787] (val accuracy=0.6586)
+  test={'accuracy': 0.6654589371980676, 'macro_f1': 0.5975370645861806, 'qwk': 0.7846511077552828}
+  auto={'accuracy': 0.6631716906946264, 'macro_f1': 0.6025560984575449, 'qwk': 0.7743207292656936}

@@ -1,0 +1,265 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1787156345.232202 1708446 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1787156345.280681 1708446 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1787156346.349597 1708446 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1787156348.089179 1708446 gpu_device.cc:2043] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 140829 MB memory:  -> device: 0, name: NVIDIA H200 NVL, pci bus id: 0000:01:00.0, compute capability: 9.0a
+/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+
+===== auditor v2 fold 1/4 =====
+Epoch 1/10
+I0000 00:00:1787156364.051828 1708578 cuda_dnn.cc:461] Loaded cuDNN version 92400
+68/68 - 14s - 207ms/step - accuracy: 0.3416 - loss: 1.5075
+Epoch 2/10
+68/68 - 3s - 42ms/step - accuracy: 0.4025 - loss: 1.3839
+Epoch 3/10
+68/68 - 3s - 42ms/step - accuracy: 0.4283 - loss: 1.3366
+Epoch 4/10
+68/68 - 3s - 42ms/step - accuracy: 0.4415 - loss: 1.3157
+Epoch 5/10
+68/68 - 3s - 42ms/step - accuracy: 0.4436 - loss: 1.2915
+Epoch 6/10
+68/68 - 3s - 42ms/step - accuracy: 0.4445 - loss: 1.2780
+Epoch 7/10
+68/68 - 3s - 42ms/step - accuracy: 0.4616 - loss: 1.2734
+Epoch 8/10
+68/68 - 3s - 42ms/step - accuracy: 0.4731 - loss: 1.2626
+Epoch 9/10
+68/68 - 3s - 42ms/step - accuracy: 0.4727 - loss: 1.2541
+Epoch 10/10
+68/68 - 3s - 42ms/step - accuracy: 0.4699 - loss: 1.2481
+Epoch 1/20
+68/68 - 39s - 574ms/step - accuracy: 0.5031 - loss: 1.1843
+Epoch 2/20
+68/68 - 7s - 100ms/step - accuracy: 0.5507 - loss: 1.0708
+Epoch 3/20
+68/68 - 7s - 100ms/step - accuracy: 0.5754 - loss: 1.0010
+Epoch 4/20
+68/68 - 7s - 100ms/step - accuracy: 0.5885 - loss: 0.9674
+Epoch 5/20
+68/68 - 7s - 100ms/step - accuracy: 0.6058 - loss: 0.9368
+Epoch 6/20
+68/68 - 7s - 100ms/step - accuracy: 0.6167 - loss: 0.9095
+Epoch 7/20
+68/68 - 7s - 100ms/step - accuracy: 0.6227 - loss: 0.8917
+Epoch 8/20
+68/68 - 7s - 100ms/step - accuracy: 0.6266 - loss: 0.8761
+Epoch 9/20
+68/68 - 7s - 100ms/step - accuracy: 0.6298 - loss: 0.8597
+Epoch 10/20
+68/68 - 7s - 100ms/step - accuracy: 0.6448 - loss: 0.8452
+Epoch 11/20
+68/68 - 7s - 100ms/step - accuracy: 0.6476 - loss: 0.8314
+Epoch 12/20
+68/68 - 7s - 100ms/step - accuracy: 0.6504 - loss: 0.8178
+Epoch 13/20
+68/68 - 7s - 100ms/step - accuracy: 0.6557 - loss: 0.8110
+Epoch 14/20
+68/68 - 7s - 100ms/step - accuracy: 0.6554 - loss: 0.8074
+Epoch 15/20
+68/68 - 7s - 100ms/step - accuracy: 0.6612 - loss: 0.7902
+Epoch 16/20
+68/68 - 7s - 100ms/step - accuracy: 0.6584 - loss: 0.7915
+Epoch 17/20
+68/68 - 7s - 100ms/step - accuracy: 0.6619 - loss: 0.7948
+Epoch 18/20
+68/68 - 7s - 100ms/step - accuracy: 0.6603 - loss: 0.7846
+Epoch 19/20
+68/68 - 7s - 100ms/step - accuracy: 0.6621 - loss: 0.7820
+Epoch 20/20
+68/68 - 7s - 100ms/step - accuracy: 0.6656 - loss: 0.7794
+fold 1 OOF accuracy: 0.6498
+
+===== auditor v2 fold 2/4 =====
+Epoch 1/10
+68/68 - 13s - 192ms/step - accuracy: 0.3547 - loss: 1.5049
+Epoch 2/10
+68/68 - 3s - 43ms/step - accuracy: 0.4083 - loss: 1.3809
+Epoch 3/10
+68/68 - 3s - 43ms/step - accuracy: 0.4311 - loss: 1.3482
+Epoch 4/10
+68/68 - 3s - 43ms/step - accuracy: 0.4459 - loss: 1.3092
+Epoch 5/10
+68/68 - 3s - 42ms/step - accuracy: 0.4544 - loss: 1.2911
+Epoch 6/10
+68/68 - 3s - 42ms/step - accuracy: 0.4553 - loss: 1.2830
+Epoch 7/10
+68/68 - 3s - 43ms/step - accuracy: 0.4533 - loss: 1.2756
+Epoch 8/10
+68/68 - 3s - 43ms/step - accuracy: 0.4627 - loss: 1.2654
+Epoch 9/10
+68/68 - 3s - 43ms/step - accuracy: 0.4673 - loss: 1.2579
+Epoch 10/10
+68/68 - 3s - 43ms/step - accuracy: 0.4715 - loss: 1.2395
+Epoch 1/20
+68/68 - 22s - 326ms/step - accuracy: 0.5006 - loss: 1.1799
+Epoch 2/20
+68/68 - 7s - 100ms/step - accuracy: 0.5437 - loss: 1.0886
+Epoch 3/20
+68/68 - 7s - 100ms/step - accuracy: 0.5760 - loss: 1.0122
+Epoch 4/20
+68/68 - 7s - 100ms/step - accuracy: 0.5924 - loss: 0.9757
+Epoch 5/20
+68/68 - 7s - 100ms/step - accuracy: 0.6072 - loss: 0.9350
+Epoch 6/20
+68/68 - 7s - 100ms/step - accuracy: 0.6141 - loss: 0.9103
+Epoch 7/20
+68/68 - 7s - 100ms/step - accuracy: 0.6280 - loss: 0.8902
+Epoch 8/20
+68/68 - 7s - 100ms/step - accuracy: 0.6377 - loss: 0.8623
+Epoch 9/20
+68/68 - 7s - 100ms/step - accuracy: 0.6404 - loss: 0.8497
+Epoch 10/20
+68/68 - 7s - 101ms/step - accuracy: 0.6448 - loss: 0.8379
+Epoch 11/20
+68/68 - 7s - 101ms/step - accuracy: 0.6538 - loss: 0.8253
+Epoch 12/20
+68/68 - 7s - 100ms/step - accuracy: 0.6547 - loss: 0.8105
+Epoch 13/20
+68/68 - 7s - 100ms/step - accuracy: 0.6598 - loss: 0.8060
+Epoch 14/20
+68/68 - 7s - 100ms/step - accuracy: 0.6610 - loss: 0.7978
+Epoch 15/20
+68/68 - 7s - 100ms/step - accuracy: 0.6621 - loss: 0.7976
+Epoch 16/20
+68/68 - 7s - 100ms/step - accuracy: 0.6642 - loss: 0.7851
+Epoch 17/20
+68/68 - 7s - 100ms/step - accuracy: 0.6603 - loss: 0.7854
+Epoch 18/20
+68/68 - 7s - 100ms/step - accuracy: 0.6670 - loss: 0.7797
+Epoch 19/20
+68/68 - 7s - 100ms/step - accuracy: 0.6753 - loss: 0.7755
+Epoch 20/20
+68/68 - 7s - 100ms/step - accuracy: 0.6739 - loss: 0.7722
+fold 2 OOF accuracy: 0.6374
+
+===== auditor v2 fold 3/4 =====
+Epoch 1/10
+68/68 - 12s - 179ms/step - accuracy: 0.3701 - loss: 1.4769
+Epoch 2/10
+68/68 - 3s - 42ms/step - accuracy: 0.4158 - loss: 1.3722
+Epoch 3/10
+68/68 - 3s - 42ms/step - accuracy: 0.4266 - loss: 1.3488
+Epoch 4/10
+68/68 - 3s - 42ms/step - accuracy: 0.4379 - loss: 1.3019
+Epoch 5/10
+68/68 - 3s - 42ms/step - accuracy: 0.4536 - loss: 1.2981
+Epoch 6/10
+68/68 - 3s - 42ms/step - accuracy: 0.4569 - loss: 1.2811
+Epoch 7/10
+68/68 - 3s - 42ms/step - accuracy: 0.4564 - loss: 1.2746
+Epoch 8/10
+68/68 - 3s - 42ms/step - accuracy: 0.4695 - loss: 1.2547
+Epoch 9/10
+68/68 - 3s - 42ms/step - accuracy: 0.4564 - loss: 1.2665
+Epoch 10/10
+68/68 - 3s - 42ms/step - accuracy: 0.4728 - loss: 1.2447
+Epoch 1/20
+68/68 - 31s - 450ms/step - accuracy: 0.4864 - loss: 1.1964
+Epoch 2/20
+68/68 - 7s - 100ms/step - accuracy: 0.5300 - loss: 1.0901
+Epoch 3/20
+68/68 - 7s - 100ms/step - accuracy: 0.5713 - loss: 1.0157
+Epoch 4/20
+68/68 - 7s - 100ms/step - accuracy: 0.5886 - loss: 0.9701
+Epoch 5/20
+68/68 - 7s - 100ms/step - accuracy: 0.6117 - loss: 0.9288
+Epoch 6/20
+68/68 - 7s - 99ms/step - accuracy: 0.6202 - loss: 0.9053
+Epoch 7/20
+68/68 - 7s - 100ms/step - accuracy: 0.6290 - loss: 0.8920
+Epoch 8/20
+68/68 - 7s - 99ms/step - accuracy: 0.6366 - loss: 0.8611
+Epoch 9/20
+68/68 - 7s - 100ms/step - accuracy: 0.6407 - loss: 0.8540
+Epoch 10/20
+68/68 - 7s - 100ms/step - accuracy: 0.6421 - loss: 0.8549
+Epoch 11/20
+68/68 - 7s - 100ms/step - accuracy: 0.6484 - loss: 0.8231
+Epoch 12/20
+68/68 - 7s - 99ms/step - accuracy: 0.6574 - loss: 0.8231
+Epoch 13/20
+68/68 - 7s - 100ms/step - accuracy: 0.6514 - loss: 0.8030
+Epoch 14/20
+68/68 - 7s - 100ms/step - accuracy: 0.6624 - loss: 0.8015
+Epoch 15/20
+68/68 - 7s - 100ms/step - accuracy: 0.6675 - loss: 0.7939
+Epoch 16/20
+68/68 - 7s - 100ms/step - accuracy: 0.6615 - loss: 0.7982
+Epoch 17/20
+68/68 - 7s - 99ms/step - accuracy: 0.6604 - loss: 0.7891
+Epoch 18/20
+68/68 - 7s - 100ms/step - accuracy: 0.6647 - loss: 0.7881
+Epoch 19/20
+68/68 - 7s - 100ms/step - accuracy: 0.6744 - loss: 0.7778
+Epoch 20/20
+68/68 - 7s - 100ms/step - accuracy: 0.6689 - loss: 0.7831
+fold 3 OOF accuracy: 0.6316
+
+===== auditor v2 fold 4/4 =====
+Epoch 1/10
+68/68 - 12s - 178ms/step - accuracy: 0.3722 - loss: 1.4984
+Epoch 2/10
+68/68 - 3s - 42ms/step - accuracy: 0.4144 - loss: 1.3773
+Epoch 3/10
+68/68 - 3s - 42ms/step - accuracy: 0.4405 - loss: 1.3363
+Epoch 4/10
+68/68 - 3s - 42ms/step - accuracy: 0.4444 - loss: 1.3137
+Epoch 5/10
+68/68 - 3s - 43ms/step - accuracy: 0.4566 - loss: 1.2865
+Epoch 6/10
+68/68 - 3s - 42ms/step - accuracy: 0.4573 - loss: 1.2789
+Epoch 7/10
+68/68 - 3s - 42ms/step - accuracy: 0.4668 - loss: 1.2696
+Epoch 8/10
+68/68 - 3s - 42ms/step - accuracy: 0.4714 - loss: 1.2569
+Epoch 9/10
+68/68 - 3s - 42ms/step - accuracy: 0.4827 - loss: 1.2538
+Epoch 10/10
+68/68 - 3s - 42ms/step - accuracy: 0.4776 - loss: 1.2413
+Epoch 1/20
+68/68 - 23s - 336ms/step - accuracy: 0.4979 - loss: 1.1850
+Epoch 2/20
+68/68 - 7s - 100ms/step - accuracy: 0.5452 - loss: 1.0742
+Epoch 3/20
+68/68 - 7s - 100ms/step - accuracy: 0.5831 - loss: 0.9953
+Epoch 4/20
+68/68 - 7s - 100ms/step - accuracy: 0.5958 - loss: 0.9528
+Epoch 5/20
+68/68 - 7s - 100ms/step - accuracy: 0.5983 - loss: 0.9345
+Epoch 6/20
+68/68 - 7s - 100ms/step - accuracy: 0.6119 - loss: 0.8998
+Epoch 7/20
+68/68 - 7s - 100ms/step - accuracy: 0.6172 - loss: 0.8927
+Epoch 8/20
+68/68 - 7s - 100ms/step - accuracy: 0.6347 - loss: 0.8582
+Epoch 9/20
+68/68 - 7s - 100ms/step - accuracy: 0.6398 - loss: 0.8526
+Epoch 10/20
+68/68 - 7s - 100ms/step - accuracy: 0.6470 - loss: 0.8350
+Epoch 11/20
+68/68 - 7s - 100ms/step - accuracy: 0.6530 - loss: 0.8173
+Epoch 12/20
+68/68 - 7s - 100ms/step - accuracy: 0.6567 - loss: 0.8135
+Epoch 13/20
+68/68 - 7s - 100ms/step - accuracy: 0.6557 - loss: 0.8094
+Epoch 14/20
+68/68 - 7s - 100ms/step - accuracy: 0.6631 - loss: 0.7912
+Epoch 15/20
+68/68 - 7s - 100ms/step - accuracy: 0.6687 - loss: 0.7869
+Epoch 16/20
+68/68 - 7s - 100ms/step - accuracy: 0.6661 - loss: 0.7893
+Epoch 17/20
+68/68 - 7s - 100ms/step - accuracy: 0.6733 - loss: 0.7730
+Epoch 18/20
+68/68 - 7s - 100ms/step - accuracy: 0.6728 - loss: 0.7795
+Epoch 19/20
+68/68 - 7s - 100ms/step - accuracy: 0.6731 - loss: 0.7681
+Epoch 20/20
+68/68 - 7s - 100ms/step - accuracy: 0.6650 - loss: 0.7806
+fold 4 OOF accuracy: 0.6364
+
+Flagged 1475 / 5778 training images as likely mislabeled (25.5%)
+Kept 4303 images, wrote /home/binh/oai-knee/results/cleaned_train_v2.json

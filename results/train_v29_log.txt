@@ -1,0 +1,417 @@
+2026-08-20 13:03:14.624710: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-08-20 13:03:14.677463: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-08-20 13:03:15.748137: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1787230997.451944 2118612 gpu_device.cc:2020] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 140829 MB memory:  -> device: 0, name: NVIDIA H200 NVL, pci bus id: 0000:01:00.0, compute capability: 9.0
+/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+OAI train+val: 6604   Gornale single-knee: 1455
+
+===== v29 [pooled_naive] seed=0: 8059 images (OAI 6604, Gornale 1455) =====
+Epoch 1/15
+2026-08-20 13:03:33.813700: I external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:473] Loaded cuDNN version 92400
+167/167 - 20s - 119ms/step - accuracy: 0.2832 - loss: 2.0065
+Epoch 2/15
+/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/trainers/epoch_iterator.py:116: UserWarning: Your input ran out of data; interrupting training. Make sure that your dataset or generator can generate at least `steps_per_epoch * epochs` batches. You may need to use the `.repeat()` function when building your dataset.
+  self._interrupted_warning()
+167/167 - 0s - 2ms/step - accuracy: 0.2326 - loss: 2.6854
+Epoch 3/15
+167/167 - 8s - 49ms/step - accuracy: 0.3557 - loss: 1.7486
+Epoch 4/15
+167/167 - 0s - 489us/step - accuracy: 0.3256 - loss: 1.5261
+Epoch 5/15
+167/167 - 8s - 49ms/step - accuracy: 0.3896 - loss: 1.6730
+Epoch 6/15
+167/167 - 0s - 498us/step - accuracy: 0.3721 - loss: 1.7308
+Epoch 7/15
+167/167 - 8s - 49ms/step - accuracy: 0.4016 - loss: 1.6068
+Epoch 8/15
+167/167 - 0s - 493us/step - accuracy: 0.3953 - loss: 1.2818
+Epoch 9/15
+167/167 - 8s - 49ms/step - accuracy: 0.4124 - loss: 1.6008
+Epoch 10/15
+167/167 - 0s - 495us/step - accuracy: 0.4186 - loss: 2.0327
+Epoch 11/15
+167/167 - 8s - 49ms/step - accuracy: 0.4185 - loss: 1.5780
+Epoch 12/15
+167/167 - 0s - 495us/step - accuracy: 0.4884 - loss: 1.2991
+Epoch 13/15
+167/167 - 8s - 49ms/step - accuracy: 0.4209 - loss: 1.5621
+Epoch 14/15
+167/167 - 0s - 494us/step - accuracy: 0.6047 - loss: 1.3061
+Epoch 15/15
+167/167 - 8s - 49ms/step - accuracy: 0.4284 - loss: 1.5280
+Epoch 1/45
+167/167 - 47s - 281ms/step - accuracy: 0.5001 - loss: 1.2746
+Epoch 2/45
+167/167 - 10s - 59ms/step - accuracy: 0.4884 - loss: 1.1948
+Epoch 3/45
+167/167 - 21s - 123ms/step - accuracy: 0.5707 - loss: 1.0356
+Epoch 4/45
+167/167 - 0s - 916us/step - accuracy: 0.6047 - loss: 0.8221
+Epoch 5/45
+167/167 - 20s - 123ms/step - accuracy: 0.6143 - loss: 0.9339
+Epoch 6/45
+167/167 - 0s - 916us/step - accuracy: 0.6512 - loss: 0.7648
+Epoch 7/45
+167/167 - 20s - 123ms/step - accuracy: 0.6209 - loss: 0.8891
+Epoch 8/45
+167/167 - 0s - 919us/step - accuracy: 0.6279 - loss: 0.7989
+Epoch 9/45
+167/167 - 20s - 123ms/step - accuracy: 0.6442 - loss: 0.8436
+Epoch 10/45
+167/167 - 0s - 914us/step - accuracy: 0.5349 - loss: 1.0952
+Epoch 11/45
+167/167 - 20s - 123ms/step - accuracy: 0.6537 - loss: 0.8120
+Epoch 12/45
+167/167 - 0s - 919us/step - accuracy: 0.6744 - loss: 0.7417
+Epoch 13/45
+167/167 - 20s - 123ms/step - accuracy: 0.6612 - loss: 0.7810
+Epoch 14/45
+167/167 - 0s - 915us/step - accuracy: 0.6744 - loss: 0.9445
+Epoch 15/45
+167/167 - 20s - 123ms/step - accuracy: 0.6697 - loss: 0.7653
+Epoch 16/45
+167/167 - 0s - 915us/step - accuracy: 0.6047 - loss: 0.8298
+Epoch 17/45
+167/167 - 20s - 123ms/step - accuracy: 0.6728 - loss: 0.7433
+Epoch 18/45
+167/167 - 0s - 913us/step - accuracy: 0.6047 - loss: 0.6986
+Epoch 19/45
+167/167 - 20s - 123ms/step - accuracy: 0.6818 - loss: 0.7244
+Epoch 20/45
+167/167 - 0s - 915us/step - accuracy: 0.7907 - loss: 0.6002
+Epoch 21/45
+167/167 - 20s - 123ms/step - accuracy: 0.6950 - loss: 0.6940
+Epoch 22/45
+167/167 - 0s - 912us/step - accuracy: 0.6977 - loss: 0.7261
+Epoch 23/45
+167/167 - 21s - 123ms/step - accuracy: 0.7027 - loss: 0.6739
+Epoch 24/45
+167/167 - 0s - 917us/step - accuracy: 0.6977 - loss: 0.7200
+Epoch 25/45
+167/167 - 21s - 123ms/step - accuracy: 0.6984 - loss: 0.6784
+Epoch 26/45
+167/167 - 0s - 915us/step - accuracy: 0.6744 - loss: 0.6914
+Epoch 27/45
+167/167 - 21s - 123ms/step - accuracy: 0.7041 - loss: 0.6546
+Epoch 28/45
+167/167 - 0s - 917us/step - accuracy: 0.7907 - loss: 0.5227
+Epoch 29/45
+167/167 - 20s - 123ms/step - accuracy: 0.7067 - loss: 0.6466
+Epoch 30/45
+167/167 - 0s - 914us/step - accuracy: 0.6977 - loss: 0.5466
+Epoch 31/45
+167/167 - 20s - 123ms/step - accuracy: 0.7125 - loss: 0.6286
+Epoch 32/45
+167/167 - 0s - 916us/step - accuracy: 0.6512 - loss: 1.0421
+Epoch 33/45
+167/167 - 20s - 123ms/step - accuracy: 0.7186 - loss: 0.6151
+Epoch 34/45
+167/167 - 0s - 915us/step - accuracy: 0.6047 - loss: 0.8172
+Epoch 35/45
+167/167 - 20s - 123ms/step - accuracy: 0.7260 - loss: 0.6023
+Epoch 36/45
+167/167 - 0s - 914us/step - accuracy: 0.6977 - loss: 0.5286
+Epoch 37/45
+167/167 - 20s - 123ms/step - accuracy: 0.7319 - loss: 0.5903
+Epoch 38/45
+167/167 - 0s - 916us/step - accuracy: 0.7209 - loss: 0.6527
+Epoch 39/45
+167/167 - 20s - 123ms/step - accuracy: 0.7313 - loss: 0.5915
+Epoch 40/45
+167/167 - 0s - 919us/step - accuracy: 0.7209 - loss: 0.6381
+Epoch 41/45
+167/167 - 20s - 123ms/step - accuracy: 0.7433 - loss: 0.5722
+Epoch 42/45
+167/167 - 0s - 916us/step - accuracy: 0.6047 - loss: 0.6965
+Epoch 43/45
+167/167 - 20s - 123ms/step - accuracy: 0.7401 - loss: 0.5660
+Epoch 44/45
+167/167 - 0s - 915us/step - accuracy: 0.5581 - loss: 0.8792
+Epoch 45/45
+167/167 - 20s - 123ms/step - accuracy: 0.7419 - loss: 0.5620
+/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+--- v29 [pooled_naive] seed=0 test(TTA) --- {'accuracy': 0.696256038647343, 'macro_f1': 0.710837371063398, 'qwk': 0.8457617155352818}
+--- v29 [pooled_naive] seed=0 auto_test(TTA) --- {'accuracy': 0.6828309305373526, 'macro_f1': 0.6992378702968752, 'qwk': 0.8414665819578133}
+
+===== v29 [pooled_naive] seed=1: 8059 images (OAI 6604, Gornale 1455) =====
+Epoch 1/15
+167/167 - 18s - 111ms/step - accuracy: 0.2982 - loss: 1.9862
+Epoch 2/15
+/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/trainers/epoch_iterator.py:116: UserWarning: Your input ran out of data; interrupting training. Make sure that your dataset or generator can generate at least `steps_per_epoch * epochs` batches. You may need to use the `.repeat()` function when building your dataset.
+  self._interrupted_warning()
+167/167 - 0s - 501us/step - accuracy: 0.5814 - loss: 1.3113
+Epoch 3/15
+167/167 - 8s - 49ms/step - accuracy: 0.3733 - loss: 1.7094
+Epoch 4/15
+167/167 - 0s - 493us/step - accuracy: 0.3488 - loss: 1.6568
+Epoch 5/15
+167/167 - 8s - 49ms/step - accuracy: 0.3895 - loss: 1.6484
+Epoch 6/15
+167/167 - 0s - 491us/step - accuracy: 0.4186 - loss: 1.2764
+Epoch 7/15
+167/167 - 8s - 49ms/step - accuracy: 0.4054 - loss: 1.6195
+Epoch 8/15
+167/167 - 0s - 487us/step - accuracy: 0.4186 - loss: 1.4179
+Epoch 9/15
+167/167 - 8s - 49ms/step - accuracy: 0.4250 - loss: 1.5655
+Epoch 10/15
+167/167 - 0s - 483us/step - accuracy: 0.4186 - loss: 1.8799
+Epoch 11/15
+167/167 - 8s - 49ms/step - accuracy: 0.4169 - loss: 1.5730
+Epoch 12/15
+167/167 - 0s - 490us/step - accuracy: 0.2791 - loss: 1.9427
+Epoch 13/15
+167/167 - 8s - 49ms/step - accuracy: 0.4258 - loss: 1.5401
+Epoch 14/15
+167/167 - 0s - 486us/step - accuracy: 0.2326 - loss: 1.7392
+Epoch 15/15
+167/167 - 8s - 50ms/step - accuracy: 0.4313 - loss: 1.5519
+Epoch 1/45
+167/167 - 36s - 218ms/step - accuracy: 0.5069 - loss: 1.2608
+Epoch 2/45
+167/167 - 0s - 914us/step - accuracy: 0.6047 - loss: 0.8401
+Epoch 3/45
+167/167 - 20s - 123ms/step - accuracy: 0.5662 - loss: 1.0284
+Epoch 4/45
+167/167 - 0s - 906us/step - accuracy: 0.6744 - loss: 1.0122
+Epoch 5/45
+167/167 - 20s - 123ms/step - accuracy: 0.5988 - loss: 0.9536
+Epoch 6/45
+167/167 - 0s - 915us/step - accuracy: 0.7209 - loss: 0.7437
+Epoch 7/45
+167/167 - 20s - 123ms/step - accuracy: 0.6241 - loss: 0.8834
+Epoch 8/45
+167/167 - 0s - 915us/step - accuracy: 0.7209 - loss: 0.7179
+Epoch 9/45
+167/167 - 21s - 123ms/step - accuracy: 0.6307 - loss: 0.8469
+Epoch 10/45
+167/167 - 0s - 915us/step - accuracy: 0.6744 - loss: 0.6920
+Epoch 11/45
+167/167 - 21s - 123ms/step - accuracy: 0.6504 - loss: 0.8240
+Epoch 12/45
+167/167 - 0s - 913us/step - accuracy: 0.7442 - loss: 0.5822
+Epoch 13/45
+167/167 - 21s - 123ms/step - accuracy: 0.6573 - loss: 0.7935
+Epoch 14/45
+167/167 - 0s - 911us/step - accuracy: 0.7209 - loss: 0.7318
+Epoch 15/45
+167/167 - 21s - 123ms/step - accuracy: 0.6649 - loss: 0.7646
+Epoch 16/45
+167/167 - 0s - 911us/step - accuracy: 0.6744 - loss: 0.7232
+Epoch 17/45
+167/167 - 21s - 123ms/step - accuracy: 0.6739 - loss: 0.7366
+Epoch 18/45
+167/167 - 0s - 914us/step - accuracy: 0.6279 - loss: 0.7405
+Epoch 19/45
+167/167 - 20s - 123ms/step - accuracy: 0.6879 - loss: 0.7164
+Epoch 20/45
+167/167 - 0s - 914us/step - accuracy: 0.6512 - loss: 0.6425
+Epoch 21/45
+167/167 - 21s - 123ms/step - accuracy: 0.6946 - loss: 0.7010
+Epoch 22/45
+167/167 - 0s - 912us/step - accuracy: 0.5581 - loss: 0.8051
+Epoch 23/45
+167/167 - 20s - 123ms/step - accuracy: 0.6931 - loss: 0.6920
+Epoch 24/45
+167/167 - 0s - 916us/step - accuracy: 0.6512 - loss: 0.6662
+Epoch 25/45
+167/167 - 21s - 123ms/step - accuracy: 0.7021 - loss: 0.6682
+Epoch 26/45
+167/167 - 0s - 912us/step - accuracy: 0.7442 - loss: 0.7343
+Epoch 27/45
+167/167 - 21s - 123ms/step - accuracy: 0.7047 - loss: 0.6601
+Epoch 28/45
+167/167 - 0s - 922us/step - accuracy: 0.6512 - loss: 0.7589
+Epoch 29/45
+167/167 - 21s - 123ms/step - accuracy: 0.7159 - loss: 0.6368
+Epoch 30/45
+167/167 - 0s - 912us/step - accuracy: 0.6279 - loss: 0.6989
+Epoch 31/45
+167/167 - 20s - 123ms/step - accuracy: 0.7221 - loss: 0.6225
+Epoch 32/45
+167/167 - 0s - 909us/step - accuracy: 0.6977 - loss: 0.5873
+Epoch 33/45
+167/167 - 21s - 123ms/step - accuracy: 0.7173 - loss: 0.6218
+Epoch 34/45
+167/167 - 0s - 910us/step - accuracy: 0.7674 - loss: 0.6209
+Epoch 35/45
+167/167 - 21s - 123ms/step - accuracy: 0.7258 - loss: 0.5994
+Epoch 36/45
+167/167 - 0s - 920us/step - accuracy: 0.7674 - loss: 0.5167
+Epoch 37/45
+167/167 - 21s - 123ms/step - accuracy: 0.7285 - loss: 0.5952
+Epoch 38/45
+167/167 - 0s - 918us/step - accuracy: 0.7442 - loss: 0.5020
+Epoch 39/45
+167/167 - 20s - 123ms/step - accuracy: 0.7349 - loss: 0.5804
+Epoch 40/45
+167/167 - 0s - 913us/step - accuracy: 0.7442 - loss: 0.5923
+Epoch 41/45
+167/167 - 20s - 123ms/step - accuracy: 0.7322 - loss: 0.5834
+Epoch 42/45
+167/167 - 0s - 911us/step - accuracy: 0.8140 - loss: 0.5435
+Epoch 43/45
+167/167 - 20s - 123ms/step - accuracy: 0.7378 - loss: 0.5722
+Epoch 44/45
+167/167 - 0s - 913us/step - accuracy: 0.6977 - loss: 0.6338
+Epoch 45/45
+167/167 - 20s - 123ms/step - accuracy: 0.7431 - loss: 0.5542
+/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+--- v29 [pooled_naive] seed=1 test(TTA) --- {'accuracy': 0.7107487922705314, 'macro_f1': 0.7162228587679886, 'qwk': 0.8575984032665468}
+--- v29 [pooled_naive] seed=1 auto_test(TTA) --- {'accuracy': 0.7070773263433814, 'macro_f1': 0.7080127930666448, 'qwk': 0.8568533324018065}
+
+===== v29 [pooled_naive] seed=2: 8059 images (OAI 6604, Gornale 1455) =====
+Epoch 1/15
+167/167 - 18s - 109ms/step - accuracy: 0.2918 - loss: 1.9986
+Epoch 2/15
+/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/trainers/epoch_iterator.py:116: UserWarning: Your input ran out of data; interrupting training. Make sure that your dataset or generator can generate at least `steps_per_epoch * epochs` batches. You may need to use the `.repeat()` function when building your dataset.
+  self._interrupted_warning()
+167/167 - 0s - 493us/step - accuracy: 0.3953 - loss: 2.0650
+Epoch 3/15
+167/167 - 8s - 50ms/step - accuracy: 0.3533 - loss: 1.7461
+Epoch 4/15
+167/167 - 0s - 502us/step - accuracy: 0.2558 - loss: 2.3420
+Epoch 5/15
+167/167 - 8s - 50ms/step - accuracy: 0.3847 - loss: 1.6614
+Epoch 6/15
+167/167 - 0s - 500us/step - accuracy: 0.4651 - loss: 1.4774
+Epoch 7/15
+167/167 - 8s - 50ms/step - accuracy: 0.4032 - loss: 1.6212
+Epoch 8/15
+167/167 - 0s - 501us/step - accuracy: 0.5349 - loss: 1.2764
+Epoch 9/15
+167/167 - 8s - 50ms/step - accuracy: 0.4103 - loss: 1.5864
+Epoch 10/15
+167/167 - 0s - 492us/step - accuracy: 0.5814 - loss: 1.5861
+Epoch 11/15
+167/167 - 8s - 50ms/step - accuracy: 0.4128 - loss: 1.5762
+Epoch 12/15
+167/167 - 0s - 508us/step - accuracy: 0.4419 - loss: 1.7851
+Epoch 13/15
+167/167 - 8s - 50ms/step - accuracy: 0.4210 - loss: 1.5498
+Epoch 14/15
+167/167 - 0s - 503us/step - accuracy: 0.3721 - loss: 1.3329
+Epoch 15/15
+167/167 - 8s - 50ms/step - accuracy: 0.4237 - loss: 1.5395
+Epoch 1/45
+167/167 - 37s - 219ms/step - accuracy: 0.4995 - loss: 1.2572
+Epoch 2/45
+167/167 - 0s - 918us/step - accuracy: 0.6047 - loss: 0.9337
+Epoch 3/45
+167/167 - 20s - 122ms/step - accuracy: 0.5662 - loss: 1.0259
+Epoch 4/45
+167/167 - 0s - 917us/step - accuracy: 0.6279 - loss: 1.1907
+Epoch 5/45
+167/167 - 20s - 122ms/step - accuracy: 0.6039 - loss: 0.9434
+Epoch 6/45
+167/167 - 0s - 915us/step - accuracy: 0.5349 - loss: 1.0445
+Epoch 7/45
+167/167 - 20s - 122ms/step - accuracy: 0.6154 - loss: 0.8879
+Epoch 8/45
+167/167 - 0s - 919us/step - accuracy: 0.6744 - loss: 0.7243
+Epoch 9/45
+167/167 - 20s - 122ms/step - accuracy: 0.6304 - loss: 0.8602
+Epoch 10/45
+167/167 - 0s - 914us/step - accuracy: 0.6047 - loss: 0.8248
+Epoch 11/45
+167/167 - 20s - 122ms/step - accuracy: 0.6342 - loss: 0.8297
+Epoch 12/45
+167/167 - 0s - 917us/step - accuracy: 0.6512 - loss: 1.0706
+Epoch 13/45
+167/167 - 20s - 122ms/step - accuracy: 0.6563 - loss: 0.7848
+Epoch 14/45
+167/167 - 0s - 912us/step - accuracy: 0.6512 - loss: 0.6965
+Epoch 15/45
+167/167 - 20s - 122ms/step - accuracy: 0.6694 - loss: 0.7658
+Epoch 16/45
+167/167 - 0s - 920us/step - accuracy: 0.5581 - loss: 0.8116
+Epoch 17/45
+167/167 - 20s - 122ms/step - accuracy: 0.6776 - loss: 0.7424
+Epoch 18/45
+167/167 - 0s - 917us/step - accuracy: 0.6047 - loss: 0.8245
+Epoch 19/45
+167/167 - 20s - 122ms/step - accuracy: 0.6815 - loss: 0.7367
+Epoch 20/45
+167/167 - 0s - 934us/step - accuracy: 0.7442 - loss: 0.5949
+Epoch 21/45
+167/167 - 20s - 123ms/step - accuracy: 0.6906 - loss: 0.7074
+Epoch 22/45
+167/167 - 0s - 918us/step - accuracy: 0.7209 - loss: 0.6658
+Epoch 23/45
+167/167 - 20s - 122ms/step - accuracy: 0.6954 - loss: 0.6914
+Epoch 24/45
+167/167 - 0s - 918us/step - accuracy: 0.6977 - loss: 0.8189
+Epoch 25/45
+167/167 - 20s - 122ms/step - accuracy: 0.7072 - loss: 0.6703
+Epoch 26/45
+167/167 - 0s - 917us/step - accuracy: 0.6744 - loss: 0.7469
+Epoch 27/45
+167/167 - 20s - 122ms/step - accuracy: 0.6982 - loss: 0.6582
+Epoch 28/45
+167/167 - 0s - 925us/step - accuracy: 0.7674 - loss: 0.7704
+Epoch 29/45
+167/167 - 20s - 122ms/step - accuracy: 0.7122 - loss: 0.6440
+Epoch 30/45
+167/167 - 0s - 917us/step - accuracy: 0.5581 - loss: 0.7252
+Epoch 31/45
+167/167 - 20s - 122ms/step - accuracy: 0.7158 - loss: 0.6378
+Epoch 32/45
+167/167 - 0s - 919us/step - accuracy: 0.6279 - loss: 0.6765
+Epoch 33/45
+167/167 - 20s - 122ms/step - accuracy: 0.7077 - loss: 0.6306
+Epoch 34/45
+167/167 - 0s - 918us/step - accuracy: 0.7907 - loss: 0.5003
+Epoch 35/45
+167/167 - 20s - 122ms/step - accuracy: 0.7253 - loss: 0.6129
+Epoch 36/45
+167/167 - 0s - 917us/step - accuracy: 0.7674 - loss: 0.5261
+Epoch 37/45
+167/167 - 20s - 122ms/step - accuracy: 0.7277 - loss: 0.5968
+Epoch 38/45
+167/167 - 0s - 923us/step - accuracy: 0.5581 - loss: 0.7839
+Epoch 39/45
+167/167 - 20s - 122ms/step - accuracy: 0.7241 - loss: 0.5850
+Epoch 40/45
+167/167 - 0s - 924us/step - accuracy: 0.8140 - loss: 0.5073
+Epoch 41/45
+167/167 - 20s - 122ms/step - accuracy: 0.7357 - loss: 0.5765
+Epoch 42/45
+167/167 - 0s - 910us/step - accuracy: 0.8140 - loss: 0.4906
+Epoch 43/45
+167/167 - 20s - 122ms/step - accuracy: 0.7386 - loss: 0.5749
+Epoch 44/45
+167/167 - 0s - 921us/step - accuracy: 0.8605 - loss: 0.5078
+Epoch 45/45
+167/167 - 20s - 123ms/step - accuracy: 0.7464 - loss: 0.5586
+/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+--- v29 [pooled_naive] seed=2 test(TTA) --- {'accuracy': 0.7125603864734299, 'macro_f1': 0.6988146431535376, 'qwk': 0.8526802682329834}
+--- v29 [pooled_naive] seed=2 auto_test(TTA) --- {'accuracy': 0.7064220183486238, 'macro_f1': 0.6916984111072318, 'qwk': 0.8467683977864708}
+
+===== v29 [pooled_naive] SUMMARY =====
+per-seed test acc: [0.6963, 0.7107, 0.7126]  mean=0.7065 std=0.0073
+per-seed auto acc: [0.6828, 0.7071, 0.7064]  mean=0.6988 std=0.0113
+3-seed bag test: {'accuracy': 0.7016908212560387, 'macro_f1': 0.702043754339216, 'qwk': 0.851979739237809}
+3-seed bag auto: {'accuracy': 0.7149410222804718, 'macro_f1': 0.7062154961725821, 'qwk': 0.8595822942290077}
+
+===== v29 [pooled_2head] seed=0: 8059 images (OAI 6604, Gornale 1455) =====
+Epoch 1/15
+Traceback (most recent call last):
+  File "/home/binh/oai-knee/src/train_v29_pooled.py", line 206, in <module>
+    main()
+  File "/home/binh/oai-knee/src/train_v29_pooled.py", line 174, in main
+    ckpt_path, train_time, two_head = train_one(seed, arm, paths, labels, sources)
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/binh/oai-knee/src/train_v29_pooled.py", line 142, in train_one
+    model.fit(train_ds, epochs=epochs_head, steps_per_epoch=steps_per_epoch, verbose=2, **fit_kw)
+  File "/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/utils/traceback_utils.py", line 122, in error_handler
+    raise e.with_traceback(filtered_tb) from None
+  File "/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/trainers/compile_utils.py", line 712, in resolve_path
+    object = object[_path]
+             ~~~~~~^^^^^^^
+KeyError: 0

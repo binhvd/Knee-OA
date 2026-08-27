@@ -1,0 +1,788 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1787144708.465639 1367563 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1787144708.513741 1367563 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1787144709.578977 1367563 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+
+===== scratch_cnn =====
+Found 5778 files belonging to 5 classes.
+I0000 00:00:1787144711.394914 1367563 gpu_device.cc:2043] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 140829 MB memory:  -> device: 0, name: NVIDIA H200 NVL, pci bus id: 0000:01:00.0, compute capability: 9.0a
+Found 826 files belonging to 5 classes.
+Found 1656 files belonging to 5 classes.
+/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/40
+I0000 00:00:1787144717.152042 1367730 service.cc:153] XLA service 0x7f676c04b630 initialized for platform CUDA (this does not guarantee that XLA will be used). Devices:
+I0000 00:00:1787144717.152104 1367730 service.cc:161]   StreamExecutor [0]: NVIDIA H200 NVL, Compute Capability 9.0a (Driver: 13.0.0; Runtime: 12.9.0; Toolkit: 12.5.0; DNN: 9.24.0)
+I0000 00:00:1787144717.469783 1367730 dump_mlir_util.cc:269] disabling MLIR crash reproducer, set env var `MLIR_CRASH_REPRODUCER_DIRECTORY` to enable.
+I0000 00:00:1787144717.781248 1367730 cuda_dnn.cc:461] Loaded cuDNN version 92400
+I0000 00:00:1787144717.839886 1367730 dot_merger.cc:481] Merging Dots in computation: a_inference_one_step_on_data_4235__.73
+I0000 00:00:1787144727.240895 1367730 device_compiler.h:208] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+I0000 00:00:1787144728.584225 1367729 dot_merger.cc:481] Merging Dots in computation: a_inference_one_step_on_data_4235__.73
+91/91 - 24s - 269ms/step - accuracy: 0.2070 - loss: 1.7124 - val_accuracy: 0.1283 - val_loss: 1.8420 - learning_rate: 0.0010
+Epoch 2/40
+91/91 - 1s - 15ms/step - accuracy: 0.2134 - loss: 1.6305 - val_accuracy: 0.1283 - val_loss: 2.0938 - learning_rate: 0.0010
+Epoch 3/40
+91/91 - 1s - 14ms/step - accuracy: 0.2269 - loss: 1.6156 - val_accuracy: 0.0823 - val_loss: 2.0225 - learning_rate: 0.0010
+Epoch 4/40
+91/91 - 2s - 18ms/step - accuracy: 0.2511 - loss: 1.6062 - val_accuracy: 0.1090 - val_loss: 2.0042 - learning_rate: 0.0010
+Epoch 5/40
+91/91 - 1s - 15ms/step - accuracy: 0.2451 - loss: 1.5953 - val_accuracy: 0.1114 - val_loss: 1.9294 - learning_rate: 5.0000e-04
+Epoch 6/40
+91/91 - 1s - 15ms/step - accuracy: 0.2567 - loss: 1.5885 - val_accuracy: 0.1562 - val_loss: 1.7836 - learning_rate: 5.0000e-04
+Epoch 7/40
+91/91 - 1s - 14ms/step - accuracy: 0.2686 - loss: 1.5795 - val_accuracy: 0.0993 - val_loss: 2.1053 - learning_rate: 5.0000e-04
+Epoch 8/40
+91/91 - 1s - 14ms/step - accuracy: 0.2847 - loss: 1.5535 - val_accuracy: 0.2688 - val_loss: 1.5724 - learning_rate: 5.0000e-04
+Epoch 9/40
+91/91 - 1s - 14ms/step - accuracy: 0.2911 - loss: 1.5038 - val_accuracy: 0.0908 - val_loss: 3.7307 - learning_rate: 5.0000e-04
+Epoch 10/40
+91/91 - 1s - 14ms/step - accuracy: 0.3314 - loss: 1.3657 - val_accuracy: 0.1380 - val_loss: 1.9299 - learning_rate: 5.0000e-04
+Epoch 11/40
+91/91 - 1s - 14ms/step - accuracy: 0.3733 - loss: 1.2574 - val_accuracy: 0.0642 - val_loss: 11.5886 - learning_rate: 5.0000e-04
+Epoch 12/40
+91/91 - 1s - 14ms/step - accuracy: 0.3946 - loss: 1.1756 - val_accuracy: 0.0763 - val_loss: 7.9559 - learning_rate: 2.5000e-04
+Epoch 13/40
+91/91 - 1s - 14ms/step - accuracy: 0.4159 - loss: 1.1133 - val_accuracy: 0.0460 - val_loss: 7.6557 - learning_rate: 2.5000e-04
+Epoch 14/40
+91/91 - 1s - 14ms/step - accuracy: 0.4477 - loss: 1.0667 - val_accuracy: 0.1223 - val_loss: 3.4231 - learning_rate: 2.5000e-04
+Epoch 15/40
+91/91 - 1s - 14ms/step - accuracy: 0.4517 - loss: 1.0307 - val_accuracy: 0.4746 - val_loss: 1.2454 - learning_rate: 1.2500e-04
+Epoch 16/40
+91/91 - 2s - 18ms/step - accuracy: 0.4808 - loss: 1.0035 - val_accuracy: 0.2724 - val_loss: 1.7880 - learning_rate: 1.2500e-04
+Epoch 17/40
+91/91 - 2s - 23ms/step - accuracy: 0.4775 - loss: 0.9726 - val_accuracy: 0.4746 - val_loss: 1.1945 - learning_rate: 1.2500e-04
+Epoch 18/40
+91/91 - 1s - 14ms/step - accuracy: 0.4844 - loss: 0.9574 - val_accuracy: 0.3765 - val_loss: 1.3646 - learning_rate: 1.2500e-04
+Epoch 19/40
+91/91 - 2s - 22ms/step - accuracy: 0.4991 - loss: 0.9482 - val_accuracy: 0.5036 - val_loss: 1.1651 - learning_rate: 1.2500e-04
+Epoch 20/40
+91/91 - 1s - 15ms/step - accuracy: 0.4995 - loss: 0.9255 - val_accuracy: 0.2240 - val_loss: 2.2993 - learning_rate: 1.2500e-04
+Epoch 21/40
+91/91 - 1s - 15ms/step - accuracy: 0.5097 - loss: 0.9078 - val_accuracy: 0.0351 - val_loss: 19.9475 - learning_rate: 1.2500e-04
+Epoch 22/40
+91/91 - 1s - 14ms/step - accuracy: 0.5087 - loss: 0.9082 - val_accuracy: 0.4613 - val_loss: 1.1798 - learning_rate: 1.2500e-04
+Epoch 23/40
+91/91 - 1s - 14ms/step - accuracy: 0.5253 - loss: 0.8739 - val_accuracy: 0.3438 - val_loss: 1.5303 - learning_rate: 6.2500e-05
+Epoch 24/40
+91/91 - 1s - 14ms/step - accuracy: 0.5313 - loss: 0.8638 - val_accuracy: 0.3741 - val_loss: 1.4988 - learning_rate: 6.2500e-05
+Epoch 25/40
+91/91 - 1s - 14ms/step - accuracy: 0.5325 - loss: 0.8621 - val_accuracy: 0.3608 - val_loss: 1.5658 - learning_rate: 6.2500e-05
+Epoch 26/40
+91/91 - 1s - 14ms/step - accuracy: 0.5460 - loss: 0.8518 - val_accuracy: 0.5085 - val_loss: 1.1347 - learning_rate: 3.1250e-05
+Epoch 27/40
+91/91 - 1s - 15ms/step - accuracy: 0.5407 - loss: 0.8384 - val_accuracy: 0.5206 - val_loss: 1.1254 - learning_rate: 3.1250e-05
+Epoch 28/40
+91/91 - 1s - 15ms/step - accuracy: 0.5403 - loss: 0.8367 - val_accuracy: 0.5061 - val_loss: 1.1279 - learning_rate: 3.1250e-05
+Epoch 29/40
+91/91 - 1s - 14ms/step - accuracy: 0.5486 - loss: 0.8281 - val_accuracy: 0.5085 - val_loss: 1.1207 - learning_rate: 3.1250e-05
+Epoch 30/40
+91/91 - 1s - 14ms/step - accuracy: 0.5455 - loss: 0.8317 - val_accuracy: 0.5061 - val_loss: 1.1379 - learning_rate: 3.1250e-05
+Epoch 31/40
+91/91 - 1s - 14ms/step - accuracy: 0.5533 - loss: 0.8248 - val_accuracy: 0.4988 - val_loss: 1.1904 - learning_rate: 3.1250e-05
+Epoch 32/40
+91/91 - 1s - 14ms/step - accuracy: 0.5441 - loss: 0.8222 - val_accuracy: 0.5206 - val_loss: 1.0889 - learning_rate: 3.1250e-05
+Epoch 33/40
+91/91 - 1s - 14ms/step - accuracy: 0.5507 - loss: 0.8190 - val_accuracy: 0.5133 - val_loss: 1.0922 - learning_rate: 3.1250e-05
+Epoch 34/40
+91/91 - 1s - 14ms/step - accuracy: 0.5571 - loss: 0.8128 - val_accuracy: 0.5145 - val_loss: 1.1084 - learning_rate: 3.1250e-05
+Epoch 35/40
+91/91 - 1s - 15ms/step - accuracy: 0.5588 - loss: 0.8073 - val_accuracy: 0.4927 - val_loss: 1.1145 - learning_rate: 3.1250e-05
+Epoch 36/40
+91/91 - 1s - 14ms/step - accuracy: 0.5561 - loss: 0.8052 - val_accuracy: 0.5194 - val_loss: 1.0848 - learning_rate: 1.5625e-05
+Epoch 37/40
+91/91 - 1s - 14ms/step - accuracy: 0.5549 - loss: 0.8065 - val_accuracy: 0.5121 - val_loss: 1.0790 - learning_rate: 1.5625e-05
+Epoch 38/40
+91/91 - 1s - 14ms/step - accuracy: 0.5590 - loss: 0.7959 - val_accuracy: 0.5206 - val_loss: 1.0869 - learning_rate: 1.5625e-05
+Epoch 39/40
+91/91 - 1s - 14ms/step - accuracy: 0.5652 - loss: 0.7977 - val_accuracy: 0.5121 - val_loss: 1.0940 - learning_rate: 1.5625e-05
+Epoch 40/40
+91/91 - 1s - 14ms/step - accuracy: 0.5618 - loss: 0.7884 - val_accuracy: 0.5157 - val_loss: 1.0726 - learning_rate: 1.5625e-05
+--- scratch_cnn val ---
+acc=0.5157 macro_f1=0.5159 qwk=0.6426
+              precision    recall  f1-score   support
+
+           0      0.580     0.750     0.654       328
+           1      0.197     0.150     0.170       153
+           2      0.465     0.311     0.373       212
+           3      0.632     0.632     0.632       106
+           4      0.649     0.889     0.750        27
+
+    accuracy                          0.516       826
+   macro avg      0.504     0.547     0.516       826
+weighted avg      0.488     0.516     0.493       826
+
+--- scratch_cnn test ---
+acc=0.5604 macro_f1=0.5582 qwk=0.6929
+              precision    recall  f1-score   support
+
+           0      0.590     0.808     0.682       639
+           1      0.227     0.172     0.196       296
+           2      0.569     0.349     0.433       447
+           3      0.763     0.709     0.735       223
+           4      0.627     0.922     0.746        51
+
+    accuracy                          0.560      1656
+   macro avg      0.555     0.592     0.558      1656
+weighted avg      0.544     0.560     0.537      1656
+
+
+===== mobilenetv2 =====
+Found 5778 files belonging to 5 classes.
+Found 826 files belonging to 5 classes.
+Found 1656 files belonging to 5 classes.
+Downloading data from https://storage.googleapis.com/tensorflow/keras-applications/mobilenet_v2/mobilenet_v2_weights_tf_dim_ordering_tf_kernels_1.0_224_no_top.h5
+[1m      0/9406464[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m0s[0m 0s/step[1m3547136/9406464[0m [32m━━━━━━━[0m[37m━━━━━━━━━━━━━[0m [1m0s[0m 0us/step[1m7184384/9406464[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 0us/step[1m9406464/9406464[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 0us/step
+/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/10
+I0000 00:00:1787144803.200445 1367729 dot_merger.cc:481] Merging Dots in computation: a_inference_one_step_on_data_34717__.118
+E0000 00:00:1787144805.064169 1367729 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787144805.681786 1367729 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+I0000 00:00:1787144812.309322 1367728 dot_merger.cc:481] Merging Dots in computation: a_inference_one_step_on_data_34717__.118
+E0000 00:00:1787144815.848743 1367728 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787144820.856570 1367726 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787144821.211263 1367726 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+I0000 00:00:1787144825.180964 1380468 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_2', 8 bytes spill stores, 8 bytes spill loads
+
+91/91 - 26s - 286ms/step - accuracy: 0.2471 - loss: 1.7518 - val_accuracy: 0.3293 - val_loss: 1.4681
+Epoch 2/10
+91/91 - 1s - 13ms/step - accuracy: 0.3349 - loss: 1.4387 - val_accuracy: 0.3850 - val_loss: 1.3241
+Epoch 3/10
+91/91 - 1s - 13ms/step - accuracy: 0.3726 - loss: 1.3278 - val_accuracy: 0.4588 - val_loss: 1.2554
+Epoch 4/10
+91/91 - 1s - 12ms/step - accuracy: 0.4048 - loss: 1.2941 - val_accuracy: 0.4274 - val_loss: 1.2905
+Epoch 5/10
+91/91 - 1s - 12ms/step - accuracy: 0.4008 - loss: 1.2428 - val_accuracy: 0.4419 - val_loss: 1.2447
+Epoch 6/10
+91/91 - 1s - 12ms/step - accuracy: 0.4282 - loss: 1.2041 - val_accuracy: 0.3584 - val_loss: 1.2828
+Epoch 7/10
+91/91 - 1s - 12ms/step - accuracy: 0.4318 - loss: 1.1902 - val_accuracy: 0.3571 - val_loss: 1.3523
+Epoch 8/10
+91/91 - 1s - 12ms/step - accuracy: 0.4230 - loss: 1.1729 - val_accuracy: 0.4492 - val_loss: 1.2504
+Epoch 9/10
+91/91 - 1s - 12ms/step - accuracy: 0.4586 - loss: 1.1488 - val_accuracy: 0.4467 - val_loss: 1.2202
+Epoch 10/10
+91/91 - 1s - 14ms/step - accuracy: 0.4593 - loss: 1.1308 - val_accuracy: 0.4395 - val_loss: 1.2242
+Epoch 1/15
+I0000 00:00:1787144850.181271 1367731 dot_merger.cc:481] Merging Dots in computation: a_inference_one_step_on_data_75379__.326
+E0000 00:00:1787144852.944756 1367731 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787144856.046056 1367731 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+I0000 00:00:1787144878.546454 1367726 dot_merger.cc:481] Merging Dots in computation: a_inference_one_step_on_data_75379__.326
+E0000 00:00:1787144880.601961 1367726 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787144882.135056 1367726 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787144883.441270 1367726 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+91/91 - 65s - 719ms/step - accuracy: 0.2271 - loss: 2.0909 - val_accuracy: 0.4431 - val_loss: 1.2460 - learning_rate: 1.0000e-05
+Epoch 2/15
+91/91 - 2s - 23ms/step - accuracy: 0.3309 - loss: 1.5367 - val_accuracy: 0.4528 - val_loss: 1.1994 - learning_rate: 1.0000e-05
+Epoch 3/15
+91/91 - 2s - 23ms/step - accuracy: 0.3699 - loss: 1.3702 - val_accuracy: 0.4637 - val_loss: 1.2011 - learning_rate: 1.0000e-05
+Epoch 4/15
+91/91 - 2s - 22ms/step - accuracy: 0.3915 - loss: 1.2672 - val_accuracy: 0.4588 - val_loss: 1.2244 - learning_rate: 1.0000e-05
+Epoch 5/15
+91/91 - 2s - 23ms/step - accuracy: 0.4162 - loss: 1.1870 - val_accuracy: 0.4661 - val_loss: 1.2353 - learning_rate: 5.0000e-06
+Epoch 6/15
+91/91 - 2s - 23ms/step - accuracy: 0.4157 - loss: 1.1783 - val_accuracy: 0.4722 - val_loss: 1.2450 - learning_rate: 5.0000e-06
+Epoch 7/15
+91/91 - 2s - 23ms/step - accuracy: 0.4244 - loss: 1.1408 - val_accuracy: 0.4685 - val_loss: 1.2465 - learning_rate: 2.5000e-06
+E0000 00:00:1787144916.928233 1367726 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787144917.917835 1367726 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787144923.438927 1367726 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787144932.519393 1367731 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+--- mobilenetv2 val ---
+acc=0.4528 macro_f1=0.4587 qwk=0.5499
+              precision    recall  f1-score   support
+
+           0      0.580     0.552     0.566       328
+           1      0.254     0.379     0.304       153
+           2      0.568     0.255     0.352       212
+           3      0.395     0.623     0.484       106
+           4      0.625     0.556     0.588        27
+
+    accuracy                          0.453       826
+   macro avg      0.485     0.473     0.459       826
+weighted avg      0.495     0.453     0.453       826
+
+--- mobilenetv2 test ---
+acc=0.4463 macro_f1=0.4226 qwk=0.5677
+              precision    recall  f1-score   support
+
+           0      0.600     0.623     0.611       639
+           1      0.223     0.331     0.266       296
+           2      0.512     0.237     0.324       447
+           3      0.384     0.502     0.435       223
+           4      0.463     0.490     0.476        51
+
+    accuracy                          0.446      1656
+   macro avg      0.436     0.437     0.423      1656
+weighted avg      0.476     0.446     0.444      1656
+
+
+===== resnet50 =====
+Found 5778 files belonging to 5 classes.
+Found 826 files belonging to 5 classes.
+Found 1656 files belonging to 5 classes.
+Downloading data from https://storage.googleapis.com/tensorflow/keras-applications/resnet/resnet50_weights_tf_dim_ordering_tf_kernels_notop.h5
+[1m       0/94765736[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m0s[0m 0s/step[1m   49152/94765736[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m3:37[0m 2us/step[1m   81920/94765736[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m4:03[0m 3us/step[1m  147456/94765736[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m2:47[0m 2us/step[1m  212992/94765736[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m2:23[0m 2us/step[1m  294912/94765736[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m1:59[0m 1us/step[1m  442368/94765736[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m1:31[0m 1us/step[1m  614400/94765736[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m1:13[0m 1us/step[1m  884736/94765736[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m56s[0m 1us/step [1m 1277952/94765736[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m42s[0m 0us/step[1m 1835008/94765736[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m31s[0m 0us/step[1m 2711552/94765736[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m23s[0m 0us/step[1m 3923968/94765736[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m16s[0m 0us/step[1m 5783552/94765736[0m [32m━[0m[37m━━━━━━━━━━━━━━━━━━━[0m [1m12s[0m 0us/step[1m 8437760/94765736[0m [32m━[0m[37m━━━━━━━━━━━━━━━━━━━[0m [1m8s[0m 0us/step [1m10584064/94765736[0m [32m━━[0m[37m━━━━━━━━━━━━━━━━━━[0m [1m7s[0m 0us/step[1m13058048/94765736[0m [32m━━[0m[37m━━━━━━━━━━━━━━━━━━[0m [1m5s[0m 0us/step[1m15368192/94765736[0m [32m━━━[0m[37m━━━━━━━━━━━━━━━━━[0m [1m5s[0m 0us/step[1m17776640/94765736[0m [32m━━━[0m[37m━━━━━━━━━━━━━━━━━[0m [1m4s[0m 0us/step[1m20168704/94765736[0m [32m━━━━[0m[37m━━━━━━━━━━━━━━━━[0m [1m4s[0m 0us/step[1m22601728/94765736[0m [32m━━━━[0m[37m━━━━━━━━━━━━━━━━[0m [1m3s[0m 0us/step[1m25083904/94765736[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m3s[0m 0us/step[1m27410432/94765736[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m3s[0m 0us/step[1m29892608/94765736[0m [32m━━━━━━[0m[37m━━━━━━━━━━━━━━[0m [1m2s[0m 0us/step[1m32227328/94765736[0m [32m━━━━━━[0m[37m━━━━━━━━━━━━━━[0m [1m2s[0m 0us/step[1m34676736/94765736[0m [32m━━━━━━━[0m[37m━━━━━━━━━━━━━[0m [1m2s[0m 0us/step[1m37019648/94765736[0m [32m━━━━━━━[0m[37m━━━━━━━━━━━━━[0m [1m2s[0m 0us/step[1m39378944/94765736[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m2s[0m 0us/step[1m42033152/94765736[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m1s[0m 0us/step[1m44130304/94765736[0m [32m━━━━━━━━━[0m[37m━━━━━━━━━━━[0m [1m1s[0m 0us/step[1m46555136/94765736[0m [32m━━━━━━━━━[0m[37m━━━━━━━━━━━[0m [1m1s[0m 0us/step[1m48570368/94765736[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m1s[0m 0us/step[1m51535872/94765736[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m1s[0m 0us/step[1m53846016/94765736[0m [32m━━━━━━━━━━━[0m[37m━━━━━━━━━[0m [1m1s[0m 0us/step[1m56090624/94765736[0m [32m━━━━━━━━━━━[0m[37m━━━━━━━━━[0m [1m1s[0m 0us/step[1m58777600/94765736[0m [32m━━━━━━━━━━━━[0m[37m━━━━━━━━[0m [1m1s[0m 0us/step[1m60301312/94765736[0m [32m━━━━━━━━━━━━[0m[37m━━━━━━━━[0m [1m1s[0m 0us/step[1m64290816/94765736[0m [32m━━━━━━━━━━━━━[0m[37m━━━━━━━[0m [1m0s[0m 0us/step[1m65814528/94765736[0m [32m━━━━━━━━━━━━━[0m[37m━━━━━━━[0m [1m0s[0m 0us/step[1m68599808/94765736[0m [32m━━━━━━━━━━━━━━[0m[37m━━━━━━[0m [1m0s[0m 0us/step[1m72613888/94765736[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 0us/step[1m73662464/94765736[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 0us/step[1m76922880/94765736[0m [32m━━━━━━━━━━━━━━━━[0m[37m━━━━[0m [1m0s[0m 0us/step[1m80969728/94765736[0m [32m━━━━━━━━━━━━━━━━━[0m[37m━━━[0m [1m0s[0m 0us/step[1m82018304/94765736[0m [32m━━━━━━━━━━━━━━━━━[0m[37m━━━[0m [1m0s[0m 0us/step[1m85278720/94765736[0m [32m━━━━━━━━━━━━━━━━━[0m[37m━━━[0m [1m0s[0m 0us/step[1m89030656/94765736[0m [32m━━━━━━━━━━━━━━━━━━[0m[37m━━[0m [1m0s[0m 0us/step[1m90005504/94765736[0m [32m━━━━━━━━━━━━━━━━━━[0m[37m━━[0m [1m0s[0m 0us/step[1m93634560/94765736[0m [32m━━━━━━━━━━━━━━━━━━━[0m[37m━[0m [1m0s[0m 0us/step[1m94765736/94765736[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m3s[0m 0us/step
+/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/10
+I0000 00:00:1787144943.785275 1367728 dot_merger.cc:481] Merging Dots in computation: a_inference_one_step_on_data_101332__.181
+I0000 00:00:1787144950.465463 1367726 dot_merger.cc:481] Merging Dots in computation: a_inference_one_step_on_data_101332__.181
+91/91 - 21s - 228ms/step - accuracy: 0.3020 - loss: 1.7062 - val_accuracy: 0.3874 - val_loss: 1.3719
+Epoch 2/10
+91/91 - 1s - 15ms/step - accuracy: 0.3505 - loss: 1.4107 - val_accuracy: 0.4564 - val_loss: 1.2694
+Epoch 3/10
+91/91 - 1s - 15ms/step - accuracy: 0.4001 - loss: 1.2749 - val_accuracy: 0.4177 - val_loss: 1.2856
+Epoch 4/10
+91/91 - 1s - 15ms/step - accuracy: 0.4026 - loss: 1.2682 - val_accuracy: 0.4056 - val_loss: 1.2990
+Epoch 5/10
+91/91 - 1s - 16ms/step - accuracy: 0.4140 - loss: 1.1972 - val_accuracy: 0.5000 - val_loss: 1.1855
+Epoch 6/10
+91/91 - 1s - 15ms/step - accuracy: 0.4429 - loss: 1.1701 - val_accuracy: 0.3148 - val_loss: 1.3014
+Epoch 7/10
+91/91 - 1s - 15ms/step - accuracy: 0.4394 - loss: 1.1564 - val_accuracy: 0.3426 - val_loss: 1.2827
+Epoch 8/10
+91/91 - 1s - 15ms/step - accuracy: 0.4486 - loss: 1.1316 - val_accuracy: 0.5145 - val_loss: 1.1497
+Epoch 9/10
+W0000 00:00:1787144970.124729 1395372 prefetch_autotuner.cc:55] Prefetch autotuner tried to allocate 38535424 bytes after encountering the first element of size 38535424 bytes.This already causes the autotune ram budget to be exceeded. To stay within the ram budget, either increase the ram budget or reduce element size
+W0000 00:00:1787144970.125523 1392305 prefetch_autotuner.cc:55] Prefetch autotuner tried to allocate 38535680 bytes after encountering the first element of size 38535680 bytes.This already causes the autotune ram budget to be exceeded. To stay within the ram budget, either increase the ram budget or reduce element size
+91/91 - 1s - 15ms/step - accuracy: 0.4716 - loss: 1.1235 - val_accuracy: 0.3620 - val_loss: 1.2548
+Epoch 10/10
+91/91 - 1s - 15ms/step - accuracy: 0.4621 - loss: 1.1016 - val_accuracy: 0.4831 - val_loss: 1.1923
+Epoch 1/15
+I0000 00:00:1787144991.591269 1367728 dot_merger.cc:481] Merging Dots in computation: a_inference_one_step_on_data_153346__.393
+I0000 00:00:1787145000.546532 1395686 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'input_reduce_select_fusion_14', 4 bytes spill stores, 4 bytes spill loads
+
+I0000 00:00:1787145007.975849 1367728 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'input_reduce_select_fusion_14', 4 bytes spill stores, 4 bytes spill loads
+
+I0000 00:00:1787145014.556325 1367726 dot_merger.cc:481] Merging Dots in computation: a_inference_one_step_on_data_153346__.393
+I0000 00:00:1787145023.248227 1396743 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'input_reduce_select_fusion_5', 8 bytes spill stores, 8 bytes spill loads
+
+I0000 00:00:1787145029.931503 1367726 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'input_reduce_select_fusion_5', 8 bytes spill stores, 8 bytes spill loads
+
+91/91 - 62s - 677ms/step - accuracy: 0.3340 - loss: 1.7711 - val_accuracy: 0.4419 - val_loss: 1.4452 - learning_rate: 1.0000e-05
+Epoch 2/15
+91/91 - 3s - 36ms/step - accuracy: 0.4503 - loss: 1.1111 - val_accuracy: 0.4516 - val_loss: 1.2735 - learning_rate: 1.0000e-05
+Epoch 3/15
+91/91 - 3s - 35ms/step - accuracy: 0.4964 - loss: 0.9568 - val_accuracy: 0.4116 - val_loss: 1.4367 - learning_rate: 1.0000e-05
+Epoch 4/15
+91/91 - 3s - 35ms/step - accuracy: 0.5550 - loss: 0.8405 - val_accuracy: 0.4044 - val_loss: 1.4092 - learning_rate: 1.0000e-05
+Epoch 5/15
+91/91 - 3s - 34ms/step - accuracy: 0.6019 - loss: 0.7454 - val_accuracy: 0.3801 - val_loss: 1.3434 - learning_rate: 5.0000e-06
+Epoch 6/15
+91/91 - 3s - 35ms/step - accuracy: 0.6182 - loss: 0.7022 - val_accuracy: 0.4443 - val_loss: 1.2263 - learning_rate: 5.0000e-06
+Epoch 7/15
+91/91 - 3s - 35ms/step - accuracy: 0.6445 - loss: 0.6486 - val_accuracy: 0.4770 - val_loss: 1.1680 - learning_rate: 5.0000e-06
+Epoch 8/15
+91/91 - 3s - 35ms/step - accuracy: 0.6636 - loss: 0.6223 - val_accuracy: 0.5024 - val_loss: 1.1142 - learning_rate: 5.0000e-06
+Epoch 9/15
+91/91 - 3s - 35ms/step - accuracy: 0.6828 - loss: 0.5848 - val_accuracy: 0.5254 - val_loss: 1.0835 - learning_rate: 5.0000e-06
+Epoch 10/15
+91/91 - 3s - 35ms/step - accuracy: 0.7118 - loss: 0.5398 - val_accuracy: 0.5133 - val_loss: 1.0961 - learning_rate: 5.0000e-06
+Epoch 11/15
+91/91 - 3s - 35ms/step - accuracy: 0.7394 - loss: 0.5051 - val_accuracy: 0.5182 - val_loss: 1.1042 - learning_rate: 5.0000e-06
+Epoch 12/15
+91/91 - 3s - 35ms/step - accuracy: 0.7496 - loss: 0.4801 - val_accuracy: 0.5351 - val_loss: 1.0931 - learning_rate: 2.5000e-06
+Epoch 13/15
+91/91 - 3s - 34ms/step - accuracy: 0.7676 - loss: 0.4560 - val_accuracy: 0.5206 - val_loss: 1.1027 - learning_rate: 2.5000e-06
+Epoch 14/15
+91/91 - 3s - 34ms/step - accuracy: 0.7811 - loss: 0.4394 - val_accuracy: 0.5315 - val_loss: 1.0989 - learning_rate: 1.2500e-06
+--- resnet50 val ---
+acc=0.5254 macro_f1=0.5460 qwk=0.6474
+              precision    recall  f1-score   support
+
+           0      0.644     0.628     0.636       328
+           1      0.259     0.235     0.247       153
+           2      0.447     0.552     0.494       212
+           3      0.701     0.509     0.590       106
+           4      0.750     0.778     0.764        27
+
+    accuracy                          0.525       826
+   macro avg      0.560     0.540     0.546       826
+weighted avg      0.533     0.525     0.526       826
+
+--- resnet50 test ---
+acc=0.5411 macro_f1=0.5342 qwk=0.6848
+              precision    recall  f1-score   support
+
+           0      0.660     0.676     0.668       639
+           1      0.231     0.213     0.221       296
+           2      0.484     0.559     0.519       447
+           3      0.738     0.529     0.616       223
+           4      0.647     0.647     0.647        51
+
+    accuracy                          0.541      1656
+   macro avg      0.552     0.525     0.534      1656
+weighted avg      0.546     0.541     0.540      1656
+
+
+===== densenet121 =====
+Found 5778 files belonging to 5 classes.
+Found 826 files belonging to 5 classes.
+Found 1656 files belonging to 5 classes.
+Downloading data from https://storage.googleapis.com/tensorflow/keras-applications/densenet/densenet121_weights_tf_dim_ordering_tf_kernels_notop.h5
+[1m       0/29084464[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m0s[0m 0s/step[1m   49152/29084464[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m55s[0m 2us/step[1m   98304/29084464[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m54s[0m 2us/step[1m  294912/29084464[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m23s[0m 1us/step[1m  458752/29084464[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m18s[0m 1us/step[1m  671744/29084464[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m14s[0m 1us/step[1m 1064960/29084464[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m10s[0m 0us/step[1m 1490944/29084464[0m [32m━[0m[37m━━━━━━━━━━━━━━━━━━━[0m [1m8s[0m 0us/step [1m 2252800/29084464[0m [32m━[0m[37m━━━━━━━━━━━━━━━━━━━[0m [1m5s[0m 0us/step[1m 3284992/29084464[0m [32m━━[0m[37m━━━━━━━━━━━━━━━━━━[0m [1m4s[0m 0us/step[1m 4767744/29084464[0m [32m━━━[0m[37m━━━━━━━━━━━━━━━━━[0m [1m3s[0m 0us/step[1m 6963200/29084464[0m [32m━━━━[0m[37m━━━━━━━━━━━━━━━━[0m [1m2s[0m 0us/step[1m 9027584/29084464[0m [32m━━━━━━[0m[37m━━━━━━━━━━━━━━[0m [1m1s[0m 0us/step[1m11485184/29084464[0m [32m━━━━━━━[0m[37m━━━━━━━━━━━━━[0m [1m1s[0m 0us/step[1m12591104/29084464[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m1s[0m 0us/step[1m14688256/29084464[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m0s[0m 0us/step[1m16785408/29084464[0m [32m━━━━━━━━━━━[0m[37m━━━━━━━━━[0m [1m0s[0m 0us/step[1m18882560/29084464[0m [32m━━━━━━━━━━━━[0m[37m━━━━━━━━[0m [1m0s[0m 0us/step[1m23060480/29084464[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 0us/step[1m26918912/29084464[0m [32m━━━━━━━━━━━━━━━━━━[0m[37m━━[0m [1m0s[0m 0us/step[1m29084464/29084464[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m1s[0m 0us/step
+/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/10
+I0000 00:00:1787145102.239455 1367729 dot_merger.cc:481] Merging Dots in computation: a_inference_one_step_on_data_198624__.276
+I0000 00:00:1787145120.304410 1367728 dot_merger.cc:481] Merging Dots in computation: a_inference_one_step_on_data_198624__.276
+91/91 - 58s - 639ms/step - accuracy: 0.2444 - loss: 1.7660 - val_accuracy: 0.3390 - val_loss: 1.4912
+Epoch 2/10
+91/91 - 2s - 20ms/step - accuracy: 0.2847 - loss: 1.5390 - val_accuracy: 0.3523 - val_loss: 1.3992
+Epoch 3/10
+91/91 - 2s - 21ms/step - accuracy: 0.3351 - loss: 1.4175 - val_accuracy: 0.4213 - val_loss: 1.3298
+Epoch 4/10
+91/91 - 2s - 19ms/step - accuracy: 0.3474 - loss: 1.3795 - val_accuracy: 0.4007 - val_loss: 1.3558
+Epoch 5/10
+91/91 - 2s - 20ms/step - accuracy: 0.3650 - loss: 1.3228 - val_accuracy: 0.4407 - val_loss: 1.2838
+Epoch 6/10
+91/91 - 2s - 19ms/step - accuracy: 0.3849 - loss: 1.2986 - val_accuracy: 0.3232 - val_loss: 1.3313
+Epoch 7/10
+91/91 - 2s - 19ms/step - accuracy: 0.3849 - loss: 1.2611 - val_accuracy: 0.3160 - val_loss: 1.4067
+Epoch 8/10
+91/91 - 2s - 19ms/step - accuracy: 0.3797 - loss: 1.2751 - val_accuracy: 0.3741 - val_loss: 1.3286
+Epoch 9/10
+91/91 - 2s - 20ms/step - accuracy: 0.4123 - loss: 1.2557 - val_accuracy: 0.3656 - val_loss: 1.3528
+Epoch 1/15
+I0000 00:00:1787145202.488173 1367730 dot_merger.cc:481] Merging Dots in computation: a_inference_one_step_on_data_289933__.760
+I0000 00:00:1787145228.694886 1413687 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'input_compare_reduce_fusion_19', 24 bytes spill stores, 16 bytes spill loads
+
+I0000 00:00:1787145229.594088 1413688 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'input_reduce_select_fusion_15', 8 bytes spill stores, 8 bytes spill loads
+
+I0000 00:00:1787145240.823666 1413704 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'input_reduce_select_fusion_13', 16 bytes spill stores, 16 bytes spill loads
+
+I0000 00:00:1787145245.994851 1413687 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'input_reduce_select_fusion_12', 8 bytes spill stores, 12 bytes spill loads
+
+I0000 00:00:1787145251.872825 1413688 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'input_compare_reduce_fusion_18', 8 bytes spill stores, 8 bytes spill loads
+
+I0000 00:00:1787145253.311034 1413704 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'input_reduce_select_fusion_14', 16 bytes spill stores, 16 bytes spill loads
+
+I0000 00:00:1787145292.571863 1367730 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'loop_multiply_fusion_62', 8 bytes spill stores, 8 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function 'input_reduce_select_fusion_12', 8 bytes spill stores, 12 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function 'input_reduce_select_fusion_13', 16 bytes spill stores, 16 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function 'input_reduce_select_fusion_14', 16 bytes spill stores, 16 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function 'input_reduce_select_fusion_15', 8 bytes spill stores, 8 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function 'input_compare_reduce_fusion_18', 8 bytes spill stores, 8 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function 'input_compare_reduce_fusion_19', 24 bytes spill stores, 16 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function 'loop_multiply_fusion_64', 1604 bytes spill stores, 1604 bytes spill loads
+
+I0000 00:00:1787145305.953695 1367730 dot_merger.cc:481] Merging Dots in computation: a_inference_one_step_on_data_289933__.760
+I0000 00:00:1787145334.319064 1419122 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'input_compare_reduce_fusion_1', 4 bytes spill stores, 4 bytes spill loads
+
+I0000 00:00:1787145382.830661 1367730 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'input_compare_reduce_fusion_1', 4 bytes spill stores, 4 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function 'loop_slice_fusion_23', 8 bytes spill stores, 8 bytes spill loads
+ptxas warning : Registers are spilled to local memory in function 'loop_add_fusion_7', 4 bytes spill stores, 4 bytes spill loads
+
+91/91 - 229s - 3s/step - accuracy: 0.0980 - loss: 2.8536 - val_accuracy: 0.1574 - val_loss: 2.1600 - learning_rate: 1.0000e-05
+Epoch 2/15
+91/91 - 5s - 54ms/step - accuracy: 0.1611 - loss: 2.1311 - val_accuracy: 0.0981 - val_loss: 2.9445 - learning_rate: 1.0000e-05
+Epoch 3/15
+91/91 - 5s - 53ms/step - accuracy: 0.2686 - loss: 1.6415 - val_accuracy: 0.1840 - val_loss: 2.2674 - learning_rate: 1.0000e-05
+Epoch 4/15
+91/91 - 5s - 54ms/step - accuracy: 0.3581 - loss: 1.3725 - val_accuracy: 0.2881 - val_loss: 1.8125 - learning_rate: 5.0000e-06
+Epoch 5/15
+91/91 - 5s - 54ms/step - accuracy: 0.3982 - loss: 1.2449 - val_accuracy: 0.3801 - val_loss: 1.5387 - learning_rate: 5.0000e-06
+Epoch 6/15
+91/91 - 5s - 54ms/step - accuracy: 0.4367 - loss: 1.1669 - val_accuracy: 0.4286 - val_loss: 1.3964 - learning_rate: 5.0000e-06
+Epoch 7/15
+91/91 - 5s - 54ms/step - accuracy: 0.4593 - loss: 1.0668 - val_accuracy: 0.4734 - val_loss: 1.2842 - learning_rate: 5.0000e-06
+Epoch 8/15
+91/91 - 5s - 54ms/step - accuracy: 0.4896 - loss: 1.0102 - val_accuracy: 0.4818 - val_loss: 1.2231 - learning_rate: 5.0000e-06
+Epoch 9/15
+91/91 - 5s - 54ms/step - accuracy: 0.5119 - loss: 0.9519 - val_accuracy: 0.5024 - val_loss: 1.1728 - learning_rate: 5.0000e-06
+Epoch 10/15
+91/91 - 5s - 54ms/step - accuracy: 0.5308 - loss: 0.9158 - val_accuracy: 0.5109 - val_loss: 1.1344 - learning_rate: 5.0000e-06
+Epoch 11/15
+91/91 - 5s - 54ms/step - accuracy: 0.5486 - loss: 0.8667 - val_accuracy: 0.5303 - val_loss: 1.1106 - learning_rate: 5.0000e-06
+Epoch 12/15
+91/91 - 5s - 54ms/step - accuracy: 0.5597 - loss: 0.8281 - val_accuracy: 0.5363 - val_loss: 1.0907 - learning_rate: 5.0000e-06
+Epoch 13/15
+91/91 - 5s - 54ms/step - accuracy: 0.5789 - loss: 0.8005 - val_accuracy: 0.5327 - val_loss: 1.0794 - learning_rate: 5.0000e-06
+Epoch 14/15
+91/91 - 5s - 54ms/step - accuracy: 0.6042 - loss: 0.7644 - val_accuracy: 0.5424 - val_loss: 1.0595 - learning_rate: 5.0000e-06
+Epoch 15/15
+91/91 - 5s - 54ms/step - accuracy: 0.6028 - loss: 0.7620 - val_accuracy: 0.5472 - val_loss: 1.0325 - learning_rate: 5.0000e-06
+--- densenet121 val ---
+acc=0.5472 macro_f1=0.5613 qwk=0.6926
+              precision    recall  f1-score   support
+
+           0      0.686     0.674     0.680       328
+           1      0.296     0.314     0.305       153
+           2      0.472     0.439     0.455       212
+           3      0.602     0.642     0.621       106
+           4      0.688     0.815     0.746        27
+
+    accuracy                          0.547       826
+   macro avg      0.549     0.577     0.561       826
+weighted avg      0.548     0.547     0.547       826
+
+--- densenet121 test ---
+acc=0.5676 macro_f1=0.5807 qwk=0.7339
+              precision    recall  f1-score   support
+
+           0      0.678     0.712     0.695       639
+           1      0.245     0.274     0.259       296
+           2      0.559     0.463     0.507       447
+           3      0.692     0.695     0.694       223
+           4      0.689     0.824     0.750        51
+
+    accuracy                          0.568      1656
+   macro avg      0.573     0.593     0.581      1656
+weighted avg      0.571     0.568     0.568      1656
+
+
+===== efficientnetb0 =====
+Found 5778 files belonging to 5 classes.
+Found 826 files belonging to 5 classes.
+Found 1656 files belonging to 5 classes.
+Downloading data from https://storage.googleapis.com/keras-applications/efficientnetb0_notop.h5
+[1m       0/16705208[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m0s[0m 0s/step[1m   49152/16705208[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m37s[0m 2us/step[1m   81920/16705208[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m42s[0m 3us/step[1m  163840/16705208[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m27s[0m 2us/step[1m  229376/16705208[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m23s[0m 1us/step[1m  319488/16705208[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m19s[0m 1us/step[1m  475136/16705208[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m14s[0m 1us/step[1m  655360/16705208[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m11s[0m 1us/step[1m  958464/16705208[0m [32m━[0m[37m━━━━━━━━━━━━━━━━━━━[0m [1m8s[0m 1us/step [1m 1392640/16705208[0m [32m━[0m[37m━━━━━━━━━━━━━━━━━━━[0m [1m6s[0m 0us/step[1m 1998848/16705208[0m [32m━━[0m[37m━━━━━━━━━━━━━━━━━━[0m [1m4s[0m 0us/step[1m 2940928/16705208[0m [32m━━━[0m[37m━━━━━━━━━━━━━━━━━[0m [1m3s[0m 0us/step[1m 4292608/16705208[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m2s[0m 0us/step[1m 6275072/16705208[0m [32m━━━━━━━[0m[37m━━━━━━━━━━━━━[0m [1m1s[0m 0us/step[1m 8044544/16705208[0m [32m━━━━━━━━━[0m[37m━━━━━━━━━━━[0m [1m0s[0m 0us/step[1m10641408/16705208[0m [32m━━━━━━━━━━━━[0m[37m━━━━━━━━[0m [1m0s[0m 0us/step[1m13205504/16705208[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 0us/step[1m15597568/16705208[0m [32m━━━━━━━━━━━━━━━━━━[0m[37m━━[0m [1m0s[0m 0us/step[1m16705208/16705208[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m1s[0m 0us/step
+/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/10
+I0000 00:00:1787145519.463139 1367730 dot_merger.cc:481] Merging Dots in computation: a_inference_one_step_on_data_352605__.250
+E0000 00:00:1787145522.617560 1367730 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787145523.247694 1367730 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787145524.700550 1367730 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+I0000 00:00:1787145534.216923 1367730 dot_merger.cc:481] Merging Dots in computation: a_inference_one_step_on_data_352605__.250
+E0000 00:00:1787145535.570431 1367730 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787145536.306643 1367730 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787145548.402876 1367729 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787145550.104435 1367729 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787145551.548074 1367729 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+91/91 - 43s - 470ms/step - accuracy: 0.2847 - loss: 1.5273 - val_accuracy: 0.3680 - val_loss: 1.4148
+Epoch 2/10
+91/91 - 1s - 15ms/step - accuracy: 0.3655 - loss: 1.3489 - val_accuracy: 0.3269 - val_loss: 1.3916
+Epoch 3/10
+91/91 - 1s - 15ms/step - accuracy: 0.3899 - loss: 1.2818 - val_accuracy: 0.4697 - val_loss: 1.2712
+Epoch 4/10
+91/91 - 1s - 14ms/step - accuracy: 0.4074 - loss: 1.2513 - val_accuracy: 0.4370 - val_loss: 1.3131
+Epoch 5/10
+91/91 - 1s - 14ms/step - accuracy: 0.4218 - loss: 1.2158 - val_accuracy: 0.4007 - val_loss: 1.2744
+Epoch 6/10
+91/91 - 1s - 15ms/step - accuracy: 0.4311 - loss: 1.1963 - val_accuracy: 0.4770 - val_loss: 1.2017
+Epoch 7/10
+91/91 - 1s - 14ms/step - accuracy: 0.4401 - loss: 1.1725 - val_accuracy: 0.4007 - val_loss: 1.2655
+Epoch 8/10
+91/91 - 1s - 14ms/step - accuracy: 0.4320 - loss: 1.1776 - val_accuracy: 0.3886 - val_loss: 1.2811
+Epoch 9/10
+91/91 - 1s - 14ms/step - accuracy: 0.4624 - loss: 1.1404 - val_accuracy: 0.4310 - val_loss: 1.2432
+Epoch 10/10
+91/91 - 1s - 14ms/step - accuracy: 0.4650 - loss: 1.1330 - val_accuracy: 0.3450 - val_loss: 1.2899
+Epoch 1/15
+I0000 00:00:1787145589.231592 1367729 dot_merger.cc:481] Merging Dots in computation: a_inference_one_step_on_data_409212__.446
+E0000 00:00:1787145591.747131 1367729 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787145597.334299 1367729 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787145598.815653 1367729 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787145599.764570 1367729 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+I0000 00:00:1787145607.464296 1439936 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'input_multiply_reduce_fusion_4', 8 bytes spill stores, 8 bytes spill loads
+
+I0000 00:00:1787145621.375230 1367729 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'input_multiply_reduce_fusion_4', 8 bytes spill stores, 8 bytes spill loads
+
+I0000 00:00:1787145627.770798 1367727 dot_merger.cc:481] Merging Dots in computation: a_inference_one_step_on_data_409212__.446
+E0000 00:00:1787145629.708498 1367727 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787145630.558015 1367727 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787145632.912123 1367727 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787145633.781062 1367727 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+I0000 00:00:1787145644.187465 1441744 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'input_multiply_reduce_fusion_1', 8 bytes spill stores, 8 bytes spill loads
+
+I0000 00:00:1787145656.000819 1367727 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'input_multiply_reduce_fusion_1', 8 bytes spill stores, 8 bytes spill loads
+
+91/91 - 96s - 1s/step - accuracy: 0.2435 - loss: 1.5861 - val_accuracy: 0.3523 - val_loss: 1.4075 - learning_rate: 1.0000e-05
+Epoch 2/15
+91/91 - 3s - 30ms/step - accuracy: 0.2918 - loss: 1.4534 - val_accuracy: 0.3535 - val_loss: 1.4212 - learning_rate: 1.0000e-05
+Epoch 3/15
+91/91 - 3s - 30ms/step - accuracy: 0.3112 - loss: 1.3693 - val_accuracy: 0.3426 - val_loss: 1.4382 - learning_rate: 1.0000e-05
+Epoch 4/15
+91/91 - 3s - 30ms/step - accuracy: 0.3377 - loss: 1.3073 - val_accuracy: 0.3317 - val_loss: 1.4489 - learning_rate: 5.0000e-06
+Epoch 5/15
+91/91 - 3s - 30ms/step - accuracy: 0.3648 - loss: 1.2943 - val_accuracy: 0.3293 - val_loss: 1.4391 - learning_rate: 5.0000e-06
+Epoch 6/15
+91/91 - 3s - 30ms/step - accuracy: 0.3705 - loss: 1.2556 - val_accuracy: 0.3123 - val_loss: 1.4535 - learning_rate: 2.5000e-06
+E0000 00:00:1787145679.796723 1367727 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787145680.775006 1367727 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787145689.633418 1367727 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787145691.694795 1367727 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787145699.843007 1367727 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787145700.739974 1367727 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+--- efficientnetb0 val ---
+acc=0.3523 macro_f1=0.2754 qwk=0.1807
+              precision    recall  f1-score   support
+
+           0      0.516     0.482     0.498       328
+           1      0.167     0.033     0.055       153
+           2      0.399     0.373     0.385       212
+           3      0.331     0.387     0.357       106
+           4      0.048     0.296     0.082        27
+
+    accuracy                          0.352       826
+   macro avg      0.292     0.314     0.275       826
+weighted avg      0.382     0.352     0.355       826
+
+--- efficientnetb0 test ---
+acc=0.3472 macro_f1=0.2619 qwk=0.2219
+              precision    recall  f1-score   support
+
+           0      0.525     0.527     0.526       639
+           1      0.222     0.034     0.059       296
+           2      0.373     0.298     0.331       447
+           3      0.293     0.368     0.326       223
+           4      0.039     0.255     0.068        51
+
+    accuracy                          0.347      1656
+   macro avg      0.290     0.296     0.262      1656
+weighted avg      0.383     0.347     0.349      1656
+
+
+===== efficientnetv2b0 =====
+Found 5778 files belonging to 5 classes.
+Found 826 files belonging to 5 classes.
+Found 1656 files belonging to 5 classes.
+Downloading data from https://storage.googleapis.com/tensorflow/keras-applications/efficientnet_v2/efficientnetv2-b0_notop.h5
+[1m       0/24274472[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m0s[0m 0s/step[1m   49152/24274472[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m55s[0m 2us/step[1m   81920/24274472[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m1:01[0m 3us/step[1m  147456/24274472[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m42s[0m 2us/step [1m  229376/24274472[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m33s[0m 1us/step[1m  311296/24274472[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m28s[0m 1us/step[1m  475136/24274472[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m21s[0m 1us/step[1m  671744/24274472[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m16s[0m 1us/step[1m  983040/24274472[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m12s[0m 1us/step[1m 1441792/24274472[0m [32m━[0m[37m━━━━━━━━━━━━━━━━━━━[0m [1m9s[0m 0us/step [1m 2080768/24274472[0m [32m━[0m[37m━━━━━━━━━━━━━━━━━━━[0m [1m6s[0m 0us/step[1m 3072000/24274472[0m [32m━━[0m[37m━━━━━━━━━━━━━━━━━━[0m [1m4s[0m 0us/step[1m 4489216/24274472[0m [32m━━━[0m[37m━━━━━━━━━━━━━━━━━[0m [1m3s[0m 0us/step[1m 6586368/24274472[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m2s[0m 0us/step[1m 8060928/24274472[0m [32m━━━━━━[0m[37m━━━━━━━━━━━━━━[0m [1m1s[0m 0us/step[1m10493952/24274472[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m1s[0m 0us/step[1m12836864/24274472[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m0s[0m 0us/step[1m14802944/24274472[0m [32m━━━━━━━━━━━━[0m[37m━━━━━━━━[0m [1m0s[0m 0us/step[1m17530880/24274472[0m [32m━━━━━━━━━━━━━━[0m[37m━━━━━━[0m [1m0s[0m 0us/step[1m20037632/24274472[0m [32m━━━━━━━━━━━━━━━━[0m[37m━━━━[0m [1m0s[0m 0us/step[1m22233088/24274472[0m [32m━━━━━━━━━━━━━━━━━━[0m[37m━━[0m [1m0s[0m 0us/step[1m24274472/24274472[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m1s[0m 0us/step
+/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/10
+I0000 00:00:1787145715.932777 1367729 dot_merger.cc:481] Merging Dots in computation: a_inference_one_step_on_data_446508__.265
+E0000 00:00:1787145717.991320 1367729 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+I0000 00:00:1787145728.097451 1367728 dot_merger.cc:481] Merging Dots in computation: a_inference_one_step_on_data_446508__.265
+E0000 00:00:1787145730.382033 1367728 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787145742.647416 1367728 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+91/91 - 37s - 410ms/step - accuracy: 0.2844 - loss: 1.5277 - val_accuracy: 0.3450 - val_loss: 1.4356
+Epoch 2/10
+91/91 - 1s - 15ms/step - accuracy: 0.3555 - loss: 1.3728 - val_accuracy: 0.2833 - val_loss: 1.4295
+Epoch 3/10
+91/91 - 1s - 16ms/step - accuracy: 0.3754 - loss: 1.3038 - val_accuracy: 0.4153 - val_loss: 1.3355
+Epoch 4/10
+91/91 - 1s - 14ms/step - accuracy: 0.3896 - loss: 1.2822 - val_accuracy: 0.3535 - val_loss: 1.3536
+Epoch 5/10
+91/91 - 1s - 14ms/step - accuracy: 0.4098 - loss: 1.2468 - val_accuracy: 0.3814 - val_loss: 1.3071
+Epoch 6/10
+91/91 - 1s - 15ms/step - accuracy: 0.4254 - loss: 1.2236 - val_accuracy: 0.4625 - val_loss: 1.2510
+Epoch 7/10
+91/91 - 1s - 14ms/step - accuracy: 0.4275 - loss: 1.2044 - val_accuracy: 0.3886 - val_loss: 1.2993
+Epoch 8/10
+91/91 - 1s - 16ms/step - accuracy: 0.4268 - loss: 1.1894 - val_accuracy: 0.4019 - val_loss: 1.3137
+Epoch 9/10
+91/91 - 1s - 14ms/step - accuracy: 0.4448 - loss: 1.1781 - val_accuracy: 0.4165 - val_loss: 1.2928
+Epoch 10/10
+91/91 - 1s - 14ms/step - accuracy: 0.4514 - loss: 1.1650 - val_accuracy: 0.3354 - val_loss: 1.3419
+Epoch 1/15
+I0000 00:00:1787145783.004693 1367731 dot_merger.cc:481] Merging Dots in computation: a_inference_one_step_on_data_512003__.501
+E0000 00:00:1787145785.748723 1367731 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787145786.472883 1367731 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+I0000 00:00:1787145815.632829 1367729 dot_merger.cc:481] Merging Dots in computation: a_inference_one_step_on_data_512003__.501
+E0000 00:00:1787145818.042630 1367729 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787145820.029818 1367729 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+91/91 - 87s - 957ms/step - accuracy: 0.2760 - loss: 1.4866 - val_accuracy: 0.3172 - val_loss: 1.4828 - learning_rate: 1.0000e-05
+Epoch 2/15
+91/91 - 3s - 30ms/step - accuracy: 0.3183 - loss: 1.3780 - val_accuracy: 0.3426 - val_loss: 1.4148 - learning_rate: 1.0000e-05
+Epoch 3/15
+91/91 - 3s - 30ms/step - accuracy: 0.3531 - loss: 1.3217 - val_accuracy: 0.3814 - val_loss: 1.3467 - learning_rate: 1.0000e-05
+Epoch 4/15
+91/91 - 3s - 29ms/step - accuracy: 0.3887 - loss: 1.2434 - val_accuracy: 0.4080 - val_loss: 1.2889 - learning_rate: 1.0000e-05
+Epoch 5/15
+91/91 - 3s - 29ms/step - accuracy: 0.3975 - loss: 1.1983 - val_accuracy: 0.4370 - val_loss: 1.2586 - learning_rate: 1.0000e-05
+Epoch 6/15
+91/91 - 3s - 30ms/step - accuracy: 0.4283 - loss: 1.1450 - val_accuracy: 0.4431 - val_loss: 1.2102 - learning_rate: 1.0000e-05
+Epoch 7/15
+91/91 - 3s - 29ms/step - accuracy: 0.4618 - loss: 1.0930 - val_accuracy: 0.4734 - val_loss: 1.1719 - learning_rate: 1.0000e-05
+Epoch 8/15
+91/91 - 3s - 29ms/step - accuracy: 0.4789 - loss: 1.0603 - val_accuracy: 0.5012 - val_loss: 1.1266 - learning_rate: 1.0000e-05
+Epoch 9/15
+91/91 - 3s - 29ms/step - accuracy: 0.4958 - loss: 1.0196 - val_accuracy: 0.5097 - val_loss: 1.1070 - learning_rate: 1.0000e-05
+Epoch 10/15
+91/91 - 3s - 30ms/step - accuracy: 0.5187 - loss: 0.9791 - val_accuracy: 0.5097 - val_loss: 1.0887 - learning_rate: 1.0000e-05
+Epoch 11/15
+91/91 - 3s - 29ms/step - accuracy: 0.5362 - loss: 0.9378 - val_accuracy: 0.5291 - val_loss: 1.0641 - learning_rate: 1.0000e-05
+Epoch 12/15
+91/91 - 3s - 29ms/step - accuracy: 0.5469 - loss: 0.9096 - val_accuracy: 0.5363 - val_loss: 1.0481 - learning_rate: 1.0000e-05
+Epoch 13/15
+91/91 - 3s - 30ms/step - accuracy: 0.5585 - loss: 0.8808 - val_accuracy: 0.5508 - val_loss: 1.0378 - learning_rate: 1.0000e-05
+Epoch 14/15
+91/91 - 3s - 29ms/step - accuracy: 0.5748 - loss: 0.8464 - val_accuracy: 0.5605 - val_loss: 1.0134 - learning_rate: 1.0000e-05
+Epoch 15/15
+91/91 - 3s - 29ms/step - accuracy: 0.5848 - loss: 0.8299 - val_accuracy: 0.5654 - val_loss: 1.0143 - learning_rate: 1.0000e-05
+E0000 00:00:1787145886.366184 1367730 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787145892.640877 1367731 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787145900.006896 1367728 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+--- efficientnetv2b0 val ---
+acc=0.5605 macro_f1=0.5585 qwk=0.6781
+              precision    recall  f1-score   support
+
+           0      0.636     0.704     0.669       328
+           1      0.306     0.314     0.310       153
+           2      0.590     0.448     0.509       212
+           3      0.635     0.623     0.629       106
+           4      0.561     0.852     0.676        27
+
+    accuracy                          0.561       826
+   macro avg      0.546     0.588     0.559       826
+weighted avg      0.561     0.561     0.556       826
+
+--- efficientnetv2b0 test ---
+acc=0.5646 macro_f1=0.5604 qwk=0.7368
+              precision    recall  f1-score   support
+
+           0      0.653     0.754     0.700       639
+           1      0.270     0.287     0.278       296
+           2      0.576     0.391     0.466       447
+           3      0.667     0.673     0.670       223
+           4      0.581     0.843     0.688        51
+
+    accuracy                          0.565      1656
+   macro avg      0.549     0.590     0.560      1656
+weighted avg      0.563     0.565     0.557      1656
+
+
+===== convnexttiny =====
+Found 5778 files belonging to 5 classes.
+Found 826 files belonging to 5 classes.
+Found 1656 files belonging to 5 classes.
+Downloading data from https://storage.googleapis.com/tensorflow/keras-applications/convnext/convnext_tiny_notop.h5
+[1m        0/111650432[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m0s[0m 0s/step[1m    49152/111650432[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m4:05[0m 2us/step[1m    81920/111650432[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m4:39[0m 3us/step[1m   147456/111650432[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m3:13[0m 2us/step[1m   229376/111650432[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m2:34[0m 1us/step[1m   311296/111650432[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m2:12[0m 1us/step[1m   475136/111650432[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m1:38[0m 1us/step[1m   671744/111650432[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m1:18[0m 1us/step[1m   983040/111650432[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m59s[0m 1us/step [1m  1441792/111650432[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m44s[0m 0us/step[1m  2080768/111650432[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m33s[0m 0us/step[1m  3072000/111650432[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m23s[0m 0us/step[1m  4423680/111650432[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m17s[0m 0us/step[1m  6635520/111650432[0m [32m━[0m[37m━━━━━━━━━━━━━━━━━━━[0m [1m12s[0m 0us/step[1m  8896512/111650432[0m [32m━[0m[37m━━━━━━━━━━━━━━━━━━━[0m [1m9s[0m 0us/step [1m 11223040/111650432[0m [32m━━[0m[37m━━━━━━━━━━━━━━━━━━[0m [1m7s[0m 0us/step[1m 13205504/111650432[0m [32m━━[0m[37m━━━━━━━━━━━━━━━━━━[0m [1m6s[0m 0us/step[1m 15810560/111650432[0m [32m━━[0m[37m━━━━━━━━━━━━━━━━━━[0m [1m6s[0m 0us/step[1m 18415616/111650432[0m [32m━━━[0m[37m━━━━━━━━━━━━━━━━━[0m [1m5s[0m 0us/step[1m 20561920/111650432[0m [32m━━━[0m[37m━━━━━━━━━━━━━━━━━[0m [1m4s[0m 0us/step[1m 23076864/111650432[0m [32m━━━━[0m[37m━━━━━━━━━━━━━━━━[0m [1m4s[0m 0us/step[1m 26181632/111650432[0m [32m━━━━[0m[37m━━━━━━━━━━━━━━━━[0m [1m4s[0m 0us/step[1m 27901952/111650432[0m [32m━━━━[0m[37m━━━━━━━━━━━━━━━━[0m [1m3s[0m 0us/step[1m 30842880/111650432[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m3s[0m 0us/step[1m 32186368/111650432[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m3s[0m 0us/step[1m 34791424/111650432[0m [32m━━━━━━[0m[37m━━━━━━━━━━━━━━[0m [1m3s[0m 0us/step[1m 37289984/111650432[0m [32m━━━━━━[0m[37m━━━━━━━━━━━━━━[0m [1m2s[0m 0us/step[1m 39641088/111650432[0m [32m━━━━━━━[0m[37m━━━━━━━━━━━━━[0m [1m2s[0m 0us/step[1m 42483712/111650432[0m [32m━━━━━━━[0m[37m━━━━━━━━━━━━━[0m [1m2s[0m 0us/step[1m 44900352/111650432[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m2s[0m 0us/step[1m 47472640/111650432[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m2s[0m 0us/step[1m 49995776/111650432[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m2s[0m 0us/step[1m 51929088/111650432[0m [32m━━━━━━━━━[0m[37m━━━━━━━━━━━[0m [1m2s[0m 0us/step[1m 54509568/111650432[0m [32m━━━━━━━━━[0m[37m━━━━━━━━━━━[0m [1m1s[0m 0us/step[1m 56754176/111650432[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m1s[0m 0us/step[1m 58851328/111650432[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m1s[0m 0us/step[1m 61816832/111650432[0m [32m━━━━━━━━━━━[0m[37m━━━━━━━━━[0m [1m1s[0m 0us/step[1m 63561728/111650432[0m [32m━━━━━━━━━━━[0m[37m━━━━━━━━━[0m [1m1s[0m 0us/step[1m 65699840/111650432[0m [32m━━━━━━━━━━━[0m[37m━━━━━━━━━[0m [1m1s[0m 0us/step[1m 68624384/111650432[0m [32m━━━━━━━━━━━━[0m[37m━━━━━━━━[0m [1m1s[0m 0us/step[1m 70418432/111650432[0m [32m━━━━━━━━━━━━[0m[37m━━━━━━━━[0m [1m1s[0m 0us/step[1m 73424896/111650432[0m [32m━━━━━━━━━━━━━[0m[37m━━━━━━━[0m [1m1s[0m 0us/step[1m 76341248/111650432[0m [32m━━━━━━━━━━━━━[0m[37m━━━━━━━[0m [1m1s[0m 0us/step[1m 78135296/111650432[0m [32m━━━━━━━━━━━━━[0m[37m━━━━━━━[0m [1m1s[0m 0us/step[1m 81141760/111650432[0m [32m━━━━━━━━━━━━━━[0m[37m━━━━━━[0m [1m0s[0m 0us/step[1m 84156416/111650432[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 0us/step[1m 85663744/111650432[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 0us/step[1m 88932352/111650432[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m0s[0m 0us/step[1m 92004352/111650432[0m [32m━━━━━━━━━━━━━━━━[0m[37m━━━━[0m [1m0s[0m 0us/step[1m 93208576/111650432[0m [32m━━━━━━━━━━━━━━━━[0m[37m━━━━[0m [1m0s[0m 0us/step[1m 96247808/111650432[0m [32m━━━━━━━━━━━━━━━━━[0m[37m━━━[0m [1m0s[0m 0us/step[1m 97763328/111650432[0m [32m━━━━━━━━━━━━━━━━━[0m[37m━━━[0m [1m0s[0m 0us/step[1m100491264/111650432[0m [32m━━━━━━━━━━━━━━━━━━[0m[37m━━[0m [1m0s[0m 0us/step[1m103489536/111650432[0m [32m━━━━━━━━━━━━━━━━━━[0m[37m━━[0m [1m0s[0m 0us/step[1m104751104/111650432[0m [32m━━━━━━━━━━━━━━━━━━[0m[37m━━[0m [1m0s[0m 0us/step[1m107724800/111650432[0m [32m━━━━━━━━━━━━━━━━━━━[0m[37m━[0m [1m0s[0m 0us/step[1m109371392/111650432[0m [32m━━━━━━━━━━━━━━━━━━━[0m[37m━[0m [1m0s[0m 0us/step[1m111650432/111650432[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m3s[0m 0us/step
+/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/10
+I0000 00:00:1787145916.221533 1367728 dot_merger.cc:481] Merging Dots in computation: a_inference_one_step_on_data_560061__.346
+I0000 00:00:1787145916.914293 1463506 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_150', 68 bytes spill stores, 64 bytes spill loads
+
+I0000 00:00:1787145917.627875 1463513 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_160', 44 bytes spill stores, 40 bytes spill loads
+
+I0000 00:00:1787145918.673700 1463494 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_210', 44 bytes spill stores, 40 bytes spill loads
+
+E0000 00:00:1787145920.512954 1367728 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+I0000 00:00:1787145927.486649 1367728 dot_merger.cc:481] Merging Dots in computation: a_inference_one_step_on_data_560061__.346
+E0000 00:00:1787145930.603516 1367728 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+I0000 00:00:1787145939.098640 1464590 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_136', 16 bytes spill stores, 16 bytes spill loads
+
+I0000 00:00:1787145939.215947 1464579 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_136', 44 bytes spill stores, 40 bytes spill loads
+
+I0000 00:00:1787145941.447095 1464597 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_86', 44 bytes spill stores, 40 bytes spill loads
+
+I0000 00:00:1787145941.810601 1464576 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_76', 68 bytes spill stores, 64 bytes spill loads
+
+E0000 00:00:1787145942.480293 1367728 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+91/91 - 36s - 393ms/step - accuracy: 0.2728 - loss: 1.7228 - val_accuracy: 0.3354 - val_loss: 1.4550
+Epoch 2/10
+91/91 - 2s - 20ms/step - accuracy: 0.3491 - loss: 1.4547 - val_accuracy: 0.3136 - val_loss: 1.4046
+Epoch 3/10
+91/91 - 2s - 19ms/step - accuracy: 0.3726 - loss: 1.3175 - val_accuracy: 0.4709 - val_loss: 1.2547
+Epoch 4/10
+91/91 - 2s - 19ms/step - accuracy: 0.4005 - loss: 1.2549 - val_accuracy: 0.4274 - val_loss: 1.3062
+Epoch 5/10
+91/91 - 2s - 19ms/step - accuracy: 0.4150 - loss: 1.2354 - val_accuracy: 0.4782 - val_loss: 1.2191
+Epoch 6/10
+91/91 - 2s - 19ms/step - accuracy: 0.4318 - loss: 1.2033 - val_accuracy: 0.4213 - val_loss: 1.2391
+Epoch 7/10
+91/91 - 2s - 19ms/step - accuracy: 0.4358 - loss: 1.1887 - val_accuracy: 0.3971 - val_loss: 1.2902
+Epoch 8/10
+91/91 - 2s - 19ms/step - accuracy: 0.4356 - loss: 1.1560 - val_accuracy: 0.4637 - val_loss: 1.2284
+Epoch 9/10
+91/91 - 2s - 19ms/step - accuracy: 0.4457 - loss: 1.1524 - val_accuracy: 0.4794 - val_loss: 1.2078
+Epoch 10/10
+91/91 - 2s - 19ms/step - accuracy: 0.4555 - loss: 1.1343 - val_accuracy: 0.4201 - val_loss: 1.2465
+Epoch 1/15
+I0000 00:00:1787145977.087641 1367730 dot_merger.cc:481] Merging Dots in computation: a_inference_one_step_on_data_603804__.346
+I0000 00:00:1787145980.268422 1466399 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_1_88', 52 bytes spill stores, 44 bytes spill loads
+
+I0000 00:00:1787145980.752502 1466418 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_1_138', 56 bytes spill stores, 48 bytes spill loads
+
+I0000 00:00:1787145980.872827 1466397 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_1_138', 140 bytes spill stores, 76 bytes spill loads
+
+I0000 00:00:1787145981.308049 1466416 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_286', 64 bytes spill stores, 64 bytes spill loads
+
+I0000 00:00:1787145982.263164 1466410 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_1_136', 128 bytes spill stores, 88 bytes spill loads
+
+I0000 00:00:1787145983.403836 1466410 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_1_100', 84 bytes spill stores, 84 bytes spill loads
+
+I0000 00:00:1787145983.812453 1466419 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_226', 64 bytes spill stores, 60 bytes spill loads
+
+I0000 00:00:1787145984.490110 1466406 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_1_90', 92 bytes spill stores, 76 bytes spill loads
+
+I0000 00:00:1787145984.881328 1466393 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_272', 72 bytes spill stores, 60 bytes spill loads
+
+E0000 00:00:1787145985.204571 1367730 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+I0000 00:00:1787145987.327375 1466424 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_1_102', 64 bytes spill stores, 64 bytes spill loads
+
+I0000 00:00:1787146020.755166 1367731 dot_merger.cc:481] Merging Dots in computation: a_inference_one_step_on_data_603804__.346
+I0000 00:00:1787146025.844654 1467239 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_1_100', 64 bytes spill stores, 64 bytes spill loads
+
+E0000 00:00:1787146028.794461 1367731 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+I0000 00:00:1787146029.352699 1467249 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_1_88', 80 bytes spill stores, 80 bytes spill loads
+
+91/91 - 95s - 1s/step - accuracy: 0.4917 - loss: 1.0476 - val_accuracy: 0.4625 - val_loss: 1.1616 - learning_rate: 1.0000e-05
+Epoch 2/15
+91/91 - 7s - 76ms/step - accuracy: 0.5318 - loss: 0.9407 - val_accuracy: 0.5061 - val_loss: 1.1099 - learning_rate: 1.0000e-05
+Epoch 3/15
+91/91 - 7s - 75ms/step - accuracy: 0.5601 - loss: 0.8470 - val_accuracy: 0.5508 - val_loss: 1.0027 - learning_rate: 1.0000e-05
+Epoch 4/15
+91/91 - 7s - 75ms/step - accuracy: 0.5881 - loss: 0.7824 - val_accuracy: 0.5763 - val_loss: 0.9681 - learning_rate: 1.0000e-05
+Epoch 5/15
+91/91 - 7s - 75ms/step - accuracy: 0.6128 - loss: 0.7334 - val_accuracy: 0.5860 - val_loss: 0.9340 - learning_rate: 1.0000e-05
+Epoch 6/15
+91/91 - 7s - 75ms/step - accuracy: 0.6331 - loss: 0.6902 - val_accuracy: 0.5726 - val_loss: 0.9432 - learning_rate: 1.0000e-05
+Epoch 7/15
+91/91 - 7s - 75ms/step - accuracy: 0.6459 - loss: 0.6555 - val_accuracy: 0.5811 - val_loss: 0.9307 - learning_rate: 1.0000e-05
+Epoch 8/15
+91/91 - 7s - 75ms/step - accuracy: 0.6642 - loss: 0.6247 - val_accuracy: 0.5981 - val_loss: 0.9091 - learning_rate: 1.0000e-05
+Epoch 9/15
+91/91 - 7s - 76ms/step - accuracy: 0.6838 - loss: 0.5922 - val_accuracy: 0.5944 - val_loss: 0.9053 - learning_rate: 1.0000e-05
+Epoch 10/15
+91/91 - 7s - 75ms/step - accuracy: 0.6848 - loss: 0.5757 - val_accuracy: 0.6114 - val_loss: 0.9049 - learning_rate: 1.0000e-05
+Epoch 11/15
+91/91 - 7s - 75ms/step - accuracy: 0.6989 - loss: 0.5574 - val_accuracy: 0.5811 - val_loss: 0.9396 - learning_rate: 1.0000e-05
+Epoch 12/15
+91/91 - 7s - 75ms/step - accuracy: 0.7108 - loss: 0.5251 - val_accuracy: 0.5956 - val_loss: 0.9073 - learning_rate: 1.0000e-05
+Epoch 13/15
+91/91 - 7s - 75ms/step - accuracy: 0.7366 - loss: 0.4957 - val_accuracy: 0.5944 - val_loss: 0.9390 - learning_rate: 5.0000e-06
+Epoch 14/15
+91/91 - 7s - 75ms/step - accuracy: 0.7366 - loss: 0.4858 - val_accuracy: 0.5993 - val_loss: 0.9108 - learning_rate: 5.0000e-06
+Epoch 15/15
+91/91 - 7s - 75ms/step - accuracy: 0.7465 - loss: 0.4690 - val_accuracy: 0.6126 - val_loss: 0.9222 - learning_rate: 2.5000e-06
+E0000 00:00:1787146156.886958 1367729 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787146165.697313 1367731 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+E0000 00:00:1787146172.980215 1367726 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+I0000 00:00:1787146174.660434 1473661 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_136', 16 bytes spill stores, 16 bytes spill loads
+
+--- convnexttiny val ---
+acc=0.6114 macro_f1=0.6526 qwk=0.7611
+              precision    recall  f1-score   support
+
+           0      0.727     0.640     0.681       328
+           1      0.322     0.418     0.364       153
+           2      0.626     0.585     0.605       212
+           3      0.759     0.774     0.766       106
+           4      0.781     0.926     0.847        27
+
+    accuracy                          0.611       826
+   macro avg      0.643     0.669     0.653       826
+weighted avg      0.632     0.611     0.619       826
+
+--- convnexttiny test ---
+acc=0.6202 macro_f1=0.6469 qwk=0.8037
+              precision    recall  f1-score   support
+
+           0      0.748     0.717     0.732       639
+           1      0.303     0.422     0.353       296
+           2      0.664     0.512     0.578       447
+           3      0.736     0.776     0.755       223
+           4      0.808     0.824     0.816        51
+
+    accuracy                          0.620      1656
+   macro avg      0.652     0.650     0.647      1656
+weighted avg      0.646     0.620     0.629      1656
+
+
+
+===== SUMMARY (sorted by test QWK) =====
+convnexttiny         test_acc=0.6202 test_f1=0.6469 test_qwk=0.8037
+efficientnetv2b0     test_acc=0.5646 test_f1=0.5604 test_qwk=0.7368
+densenet121          test_acc=0.5676 test_f1=0.5807 test_qwk=0.7339
+scratch_cnn          test_acc=0.5604 test_f1=0.5582 test_qwk=0.6929
+resnet50             test_acc=0.5411 test_f1=0.5342 test_qwk=0.6848
+mobilenetv2          test_acc=0.4463 test_f1=0.4226 test_qwk=0.5677
+efficientnetb0       test_acc=0.3472 test_f1=0.2619 test_qwk=0.2219

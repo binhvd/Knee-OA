@@ -1,0 +1,1 @@
+{"model": "v12_final_ensemble_densenet201_299px_random_forest+densenet201_v4_random_forest+convnexttiny_v5_ordinal+efficientnetb3_v3_fulldata", "test_tta": {"accuracy": 0.7143719806763285, "macro_f1": 0.6947852145225413, "qwk": 0.8421709543060301}, "auto_test_tta": {"accuracy": 0.7011795543905636, "macro_f1": 0.6824605366259837, "qwk": 0.8353114145185688}}

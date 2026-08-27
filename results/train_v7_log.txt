@@ -1,0 +1,90 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1787154158.105848 1642644 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1787154158.154455 1642644 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1787154159.228222 1642644 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1787154160.977884 1642644 gpu_device.cc:2043] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 140829 MB memory:  -> device: 0, name: NVIDIA H200 NVL, pci bus id: 0000:01:00.0, compute capability: 9.0a
+I0000 00:00:1787154171.345091 1642775 service.cc:153] XLA service 0x7f0e1c0274c0 initialized for platform CUDA (this does not guarantee that XLA will be used). Devices:
+I0000 00:00:1787154171.345139 1642775 service.cc:161]   StreamExecutor [0]: NVIDIA H200 NVL, Compute Capability 9.0a (Driver: 13.0.0; Runtime: 12.9.0; Toolkit: 12.5.0; DNN: 9.24.0)
+I0000 00:00:1787154171.522403 1642775 dump_mlir_util.cc:269] disabling MLIR crash reproducer, set env var `MLIR_CRASH_REPRODUCER_DIRECTORY` to enable.
+I0000 00:00:1787154173.028000 1642775 cuda_dnn.cc:461] Loaded cuDNN version 92400
+I0000 00:00:1787154196.825898 1642775 device_compiler.h:208] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+/home/binh/oai-knee/.venv/lib/python3.11/site-packages/xgboost/core.py:751: UserWarning: [15:44:54] WARNING: /__w/xgboost/xgboost/src/common/error_msg.cc:62: Falling back to prediction using DMatrix due to mismatched devices. This might lead to higher memory usage and slower performance. XGBoost is running on: cuda:0, while the input data is on: cpu.
+Potential solutions:
+- Use a data structure that matches the device ordinal in the booster.
+- Set the device for booster before call to inplace_predict.
+
+This warning will only be shown once.
+
+  return func(**kwargs)
+/home/binh/oai-knee/.venv/lib/python3.11/site-packages/sklearn/svm/_base.py:239: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+I0000 00:00:1787154437.329797 1663925 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_136', 44 bytes spill stores, 40 bytes spill loads
+
+I0000 00:00:1787154438.220591 1663932 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_86', 44 bytes spill stores, 40 bytes spill loads
+
+E0000 00:00:1787154438.667595 1642775 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+I0000 00:00:1787154439.690429 1663951 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_76', 68 bytes spill stores, 64 bytes spill loads
+
+E0000 00:00:1787154460.267134 1642777 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+I0000 00:00:1787154476.506489 1665026 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_86', 44 bytes spill stores, 40 bytes spill loads
+
+I0000 00:00:1787154477.476368 1665025 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_76', 68 bytes spill stores, 64 bytes spill loads
+
+E0000 00:00:1787154479.345934 1642773 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+I0000 00:00:1787154479.737295 1665027 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_136', 16 bytes spill stores, 16 bytes spill loads
+
+I0000 00:00:1787154479.864374 1665036 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_136', 44 bytes spill stores, 40 bytes spill loads
+
+I0000 00:00:1787154493.190636 1665579 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_76', 68 bytes spill stores, 64 bytes spill loads
+
+I0000 00:00:1787154494.025193 1665582 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_136', 8 bytes spill stores, 8 bytes spill loads
+
+I0000 00:00:1787154494.196311 1665585 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_136', 44 bytes spill stores, 40 bytes spill loads
+
+I0000 00:00:1787154495.524044 1665584 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_86', 44 bytes spill stores, 40 bytes spill loads
+
+E0000 00:00:1787154496.653437 1642773 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+I0000 00:00:1787154510.057923 1666158 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_136', 44 bytes spill stores, 40 bytes spill loads
+
+E0000 00:00:1787154510.431860 1642774 cuda_timer.cc:87] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+I0000 00:00:1787154512.044246 1666135 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_76', 68 bytes spill stores, 64 bytes spill loads
+
+I0000 00:00:1787154513.145132 1666163 subprocess_compilation.cc:348] ptxas warning : Registers are spilled to local memory in function 'gemm_fusion_MatMul_86', 44 bytes spill stores, 40 bytes spill loads
+
+/home/binh/oai-knee/.venv/lib/python3.11/site-packages/sklearn/svm/_base.py:239: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+
+===== v7: feature source densenet201_v4 =====
+feature dim: 1920
+--- densenet201_v4_xgboost test --- {'accuracy': 0.6823671497584541, 'macro_f1': 0.6782137169155424, 'qwk': 0.8294716900461803}
+--- densenet201_v4_xgboost auto_test --- {'accuracy': 0.6828309305373526, 'macro_f1': 0.6834890849725047, 'qwk': 0.8259643495226985}
+--- densenet201_v4_svm_rbf test --- {'accuracy': 0.678743961352657, 'macro_f1': 0.6642986306007289, 'qwk': 0.8174224853828436}
+--- densenet201_v4_svm_rbf auto_test --- {'accuracy': 0.6874180865006553, 'macro_f1': 0.6679073298356554, 'qwk': 0.815049744890804}
+--- densenet201_v4_random_forest test --- {'accuracy': 0.6926328502415459, 'macro_f1': 0.6544211454387041, 'qwk': 0.8237910476935105}
+--- densenet201_v4_random_forest auto_test --- {'accuracy': 0.6946264744429882, 'macro_f1': 0.6649691279505031, 'qwk': 0.8179590162573371}
+--- densenet201_v4_logistic_regression test --- {'accuracy': 0.5996376811594203, 'macro_f1': 0.6325489460962437, 'qwk': 0.7757379223937797}
+--- densenet201_v4_logistic_regression auto_test --- {'accuracy': 0.6166448230668414, 'macro_f1': 0.6470695518962687, 'qwk': 0.7723246054855776}
+
+===== v7: feature source hybrid_v6 =====
+feature dim: 256
+--- hybrid_v6_xgboost test --- {'accuracy': 0.6521739130434783, 'macro_f1': 0.6602491043263929, 'qwk': 0.8097351579405843}
+--- hybrid_v6_xgboost auto_test --- {'accuracy': 0.653997378768021, 'macro_f1': 0.666074579577479, 'qwk': 0.8104582135952727}
+--- hybrid_v6_svm_rbf test --- {'accuracy': 0.663647342995169, 'macro_f1': 0.622800218239567, 'qwk': 0.7786307192860058}
+--- hybrid_v6_svm_rbf auto_test --- {'accuracy': 0.6572739187418086, 'macro_f1': 0.6302557726229534, 'qwk': 0.7815826904695462}
+--- hybrid_v6_random_forest test --- {'accuracy': 0.6793478260869565, 'macro_f1': 0.6420627362006787, 'qwk': 0.8053766097176192}
+--- hybrid_v6_random_forest auto_test --- {'accuracy': 0.6788990825688074, 'macro_f1': 0.6437031314358548, 'qwk': 0.8079549682232172}
+--- hybrid_v6_logistic_regression test --- {'accuracy': 0.6304347826086957, 'macro_f1': 0.659833321835251, 'qwk': 0.7992421850001905}
+--- hybrid_v6_logistic_regression auto_test --- {'accuracy': 0.6277850589777195, 'macro_f1': 0.6614504780372992, 'qwk': 0.7981604656543951}
+
+
+===== SUMMARY v7 =====
+densenet201_v4_random_forest        acc=0.6926 f1=0.6544 qwk=0.8238
+densenet201_v4_xgboost              acc=0.6824 f1=0.6782 qwk=0.8295
+hybrid_v6_random_forest             acc=0.6793 f1=0.6421 qwk=0.8054
+densenet201_v4_svm_rbf              acc=0.6787 f1=0.6643 qwk=0.8174
+hybrid_v6_svm_rbf                   acc=0.6636 f1=0.6228 qwk=0.7786
+hybrid_v6_xgboost                   acc=0.6522 f1=0.6602 qwk=0.8097
+hybrid_v6_logistic_regression       acc=0.6304 f1=0.6598 qwk=0.7992
+densenet201_v4_logistic_regression  acc=0.5996 f1=0.6325 qwk=0.7757
