@@ -311,44 +311,55 @@ Its most valuable contribution is not training data but **evaluation**: because
 patient-disjoint, protocol-compatible split is the first honest external
 benchmark in the project.
 
-### The extended batch_2000 — a cautionary result
+### The extended batch_2000 — and a retracted conclusion
 
-A later 4,711-knee superset was supplied. It contains 1,928 of the original
-1,966 knees with 100% label agreement plus 2,783 new ones. Three training
-attempts all came out **worse** than the smaller original (0.621):
+Two further drops of the same cohort were supplied: `knee.zip` (4,711 knees) and
+later `batch_4686` (4,679 knees, higher resolution, with its own split). Both
+are supersets of `batch_2000` in content, and label agreement across all three
+is **100%** on every shared knee (1,897 with batch_2000; 4,605 between the two
+extensions). Roughly 2,780 knees are genuinely new.
+
+Training on `knee.zip` produced results consistently *worse* than the smaller
+original:
 
 | variant | training data | accuracy |
 |---|---|---|
-| original | 1,573 knees, high-res | **0.621** |
-| v42 | 4,330, as-supplied (low-res) | 0.565 |
-| v43 | 4,330, high-res restored | 0.565 |
-| v44 | 2,569, high-res + class skew capped | 0.547 |
+| original (round 40) | 1,573 knees, batch_2000 rendering | **0.621** |
+| v42 | 4,330, as-supplied (median width 512) | 0.565 |
+| v43 | 4,330, batch_2000 rendering where available | 0.565 |
+| v44 | 2,569, above + class skew capped | 0.547 |
 
-Two candidate explanations were tested and eliminated. **Resolution:** the
-extended files store the same knees at roughly half the linear resolution
-(536×311 vs 1175×677); restoring it recovered macro F1 (0.506→0.580) and QWK
-(0.804→0.826) but not accuracy. **Class skew:** the new knees are 71% grade 0;
-capping it made things slightly worse.
+> **Retraction.** I initially concluded from this that the new knees were
+> **mislabelled** — the evidence being that a batch_2000-trained model scored
+> 0.538 on them, below the 0.707 majority-class baseline, calling 39% of their
+> grade-0 knees grade 1. That inference was **wrong, and confounded by
+> rendering.** The new knees were only ever scored at a resolution the model was
+> not trained on, and the control that would have caught this was not run at the
+> time.
+>
+> The control, run afterwards on `batch_4686`: the same model, on **384 unseen
+> knees whose labels are verified consistent** (batch_2000's test split), but
+> rendered at batch_4686's resolution, scores **0.503 accuracy and calls 52% of
+> grade-0 knees grade 1** — reproducing the entire pathology on labels known to
+> be correct. Grade-0 recall is 0.460 on trusted labels versus 0.378 on the new
+> knees at the same rendering, so a smaller label effect may remain, but the
+> dominant factor is rendering sensitivity, not label error.
 
-The actual cause is **label inconsistency in the new knees**. The original model
-— 0.621 accuracy and QWK 0.843 on this same cohort's test split — scores **0.538
-on the 2,783 new knees, below the 0.707 you would get by always guessing grade
-0.** The confusion is specific:
+The real finding here is about the model, not the data: **it is markedly
+brittle to the preprocessing pipeline.** The same knees, at 1230-pixel versus
+951-pixel median source width, move accuracy from 0.621 to 0.503 — a larger
+swing than any modelling change in the whole project. Two practical
+consequences:
 
-- 770 of their 1,964 grade-0 knees (39%) are called grade 1
-- their grade-0 knees average a *predicted* grade of 0.45, where a consistent
-  grade-0 population should sit near 0.1–0.2
-- grade 1 is 2.7% of the new knees versus 24% in the original
+1. Never compare models across renderings. Round 45 therefore trains and
+   evaluates entirely inside `batch_4686`'s own pipeline.
+2. Rendering/resolution should be treated as a first-class part of the recipe
+   and pinned at deployment. Augmenting over resolution during training is an
+   obvious and untried mitigation.
 
-That is the signature of borderline grade-1 knees having been absorbed into
-grade 0 — corrupting precisely the 0/1 boundary this project is already stuck on.
-
-*Caveat on this conclusion:* it infers label inconsistency from model
-disagreement, which assumes our model is the more reliable party. That is
-supported (it holds up on the same cohort's original test split, and fails
-*below* the trivial baseline on the new knees, which a merely weak model would
-not) but is not proof. A human spot-check of ~30 of the 770 disputed grade-0
-knees would settle it.
+This episode is the clearest methodological lesson in the project: a control
+comparing *like with like* was available and cheap, and skipping it produced a
+confident, wrong, and reputationally costly claim about someone else's data.
 
 ---
 
@@ -381,6 +392,31 @@ Note the test split is 393 images, so the standard error is roughly ±2.5pp — 
 0.598 / 0.606 / 0.613 configurations are statistically indistinguishable, and the
 7-member choice is "use everything" rather than a demonstrated winner.
 
+### batch_4686 (round 45)
+
+The largest and highest-quality drop of this cohort: 4,679 knees / 2,380
+patients with its own clean patient-disjoint split (3,740 train / 939 test).
+Trained and evaluated entirely within its own rendering pipeline, so no
+cross-rendering step enters the measurement.
+
+| model | acc | macro F1 | QWK |
+|---|---|---|---|
+| round-40 model (different rendering) | 0.492 | 0.483 | 0.741 |
+| majority-class baseline | 0.541 | — | — |
+| **5-fold CV ensemble (round 45)** | **0.693** | **0.585** | **0.799** |
+
+Per-fold accuracy 0.679 ± 0.006, so the ensemble adds ~1.4pp over its members.
+
+**This 0.693 is not comparable to the 0.613 above.** batch_4686's test split is
+54% grade 0 (majority baseline 0.541), while batch_2000's is 29% grade 0 — the
+higher number reflects an easier class distribution, not a better model. Macro
+F1 (0.585 vs 0.595) is the fairer cross-comparison and shows the two as roughly
+equivalent.
+
+Grade 1 collapses on this split: F1 0.195, recall 0.224, from just 437 training
+and 98 test examples. The grade-1 ceiling is not an OAI artefact; it reappears
+in every cohort, and tracks how much grade-1 data is available.
+
 ---
 
 ## What I would do next
@@ -391,9 +427,10 @@ Note the test split is 393 images, so the standard error is roughly ±2.5pp — 
    no calibration mismatch, and many times the images. Given that more data is
    the *only* intervention that moved grade 1, this is the highest-value step
    available, and it requires a data-use agreement rather than more compute.
-2. **Re-grade or spot-check the extended batch_2000 knees.** The cohort, framing
-   and image quality are all fine; only the labels look inconsistent. That is
-   2,783 images recoverable by annotation review rather than modelling.
+2. **Make the models robust to rendering.** A change in source resolution alone
+   moved accuracy 0.621 → 0.503, larger than any modelling change here. Training
+   with randomised downsampling/re-encoding, and pinning the preprocessing
+   pipeline at deployment, are both untried and both cheap.
 3. **More architecture families**, if pursuing ensemble gains — the one lever
    that has never failed. ViT scored 0.470 in round 16 and is unlikely to help,
    but ResNet/RegNet families at 299px under the current recipe are untried.
