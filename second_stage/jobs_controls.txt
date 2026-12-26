@@ -1,0 +1,3 @@
+cnl_ce convnext_large.fb_in22k_ft_in1k_384 --folds 0,1,2,3,4 --loss ce --lr 1e-4
+d201_lr1 densenet201.tv_in1k --folds 0 --loss ord --lr 1e-4 --dp 0
+d201_lr3 densenet201.tv_in1k --folds 0,1,2,3,4 --loss ord --lr 3e-4 --dp 0

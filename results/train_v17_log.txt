@@ -1,183 +1,0 @@
-2026-08-19 18:02:23.109159: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
-2026-08-19 18:02:23.160953: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
-To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
-2026-08-19 18:02:24.391136: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
-WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
-I0000 00:00:1787162546.063654 1933646 gpu_device.cc:2020] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 140829 MB memory:  -> device: 0, name: NVIDIA H200 NVL, pci bus id: 0000:01:00.0, compute capability: 9.0
-
-===== v5 (SGD + ordinal loss, lambda=0.3): convnextsmall =====
-Downloading data from https://storage.googleapis.com/tensorflow/keras-applications/convnext/convnext_small_notop.h5
-[1m        0/198551472[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m0s[0m 0s/step[1m    49152/198551472[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m7:32[0m 2us/step[1m    81920/198551472[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m8:26[0m 3us/step[1m   147456/198551472[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m5:48[0m 2us/step[1m   196608/198551472[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m5:11[0m 2us/step[1m   278528/198551472[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m4:18[0m 1us/step[1m   409600/198551472[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m3:20[0m 1us/step[1m   589824/198551472[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m2:37[0m 1us/step[1m   851968/198551472[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m2:00[0m 1us/step[1m  1245184/198551472[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m1:30[0m 0us/step[1m  1785856/198551472[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m1:08[0m 0us/step[1m  2646016/198551472[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m49s[0m 0us/step [1m  3858432/198551472[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m36s[0m 0us/step[1m  5619712/198551472[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m26s[0m 0us/step[1m  7618560/198551472[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m20s[0m 0us/step[1m  9453568/198551472[0m [37m━━━━━━━━━━━━━━━━━━━━[0m [1m17s[0m 0us/step[1m 11419648/198551472[0m [32m━[0m[37m━━━━━━━━━━━━━━━━━━━[0m [1m15s[0m 0us/step[1m 14000128/198551472[0m [32m━[0m[37m━━━━━━━━━━━━━━━━━━━[0m [1m12s[0m 0us/step[1m 15974400/198551472[0m [32m━[0m[37m━━━━━━━━━━━━━━━━━━━[0m [1m11s[0m 0us/step[1m 18382848/198551472[0m [32m━[0m[37m━━━━━━━━━━━━━━━━━━━[0m [1m10s[0m 0us/step[1m 20824064/198551472[0m [32m━━[0m[37m━━━━━━━━━━━━━━━━━━[0m [1m9s[0m 0us/step [1m 23093248/198551472[0m [32m━━[0m[37m━━━━━━━━━━━━━━━━━━[0m [1m9s[0m 0us/step[1m 25706496/198551472[0m [32m━━[0m[37m━━━━━━━━━━━━━━━━━━[0m [1m8s[0m 0us/step[1m 27983872/198551472[0m [32m━━[0m[37m━━━━━━━━━━━━━━━━━━[0m [1m7s[0m 0us/step[1m 29949952/198551472[0m [32m━━━[0m[37m━━━━━━━━━━━━━━━━━[0m [1m7s[0m 0us/step[1m 32538624/198551472[0m [32m━━━[0m[37m━━━━━━━━━━━━━━━━━[0m [1m7s[0m 0us/step[1m 34668544/198551472[0m [32m━━━[0m[37m━━━━━━━━━━━━━━━━━[0m [1m6s[0m 0us/step[1m 37371904/198551472[0m [32m━━━[0m[37m━━━━━━━━━━━━━━━━━[0m [1m6s[0m 0us/step[1m 39460864/198551472[0m [32m━━━[0m[37m━━━━━━━━━━━━━━━━━[0m [1m6s[0m 0us/step[1m 41623552/198551472[0m [32m━━━━[0m[37m━━━━━━━━━━━━━━━━[0m [1m6s[0m 0us/step[1m 44244992/198551472[0m [32m━━━━[0m[37m━━━━━━━━━━━━━━━━[0m [1m5s[0m 0us/step[1m 46391296/198551472[0m [32m━━━━[0m[37m━━━━━━━━━━━━━━━━[0m [1m5s[0m 0us/step[1m 49397760/198551472[0m [32m━━━━[0m[37m━━━━━━━━━━━━━━━━[0m [1m5s[0m 0us/step[1m 51953664/198551472[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m5s[0m 0us/step[1m 53944320/198551472[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m5s[0m 0us/step[1m 56369152/198551472[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m4s[0m 0us/step[1m 57925632/198551472[0m [32m━━━━━[0m[37m━━━━━━━━━━━━━━━[0m [1m4s[0m 0us/step[1m 60923904/198551472[0m [32m━━━━━━[0m[37m━━━━━━━━━━━━━━[0m [1m4s[0m 0us/step[1m 63053824/198551472[0m [32m━━━━━━[0m[37m━━━━━━━━━━━━━━[0m [1m4s[0m 0us/step[1m 65667072/198551472[0m [32m━━━━━━[0m[37m━━━━━━━━━━━━━━[0m [1m4s[0m 0us/step[1m 68665344/198551472[0m [32m━━━━━━[0m[37m━━━━━━━━━━━━━━[0m [1m4s[0m 0us/step[1m 70828032/198551472[0m [32m━━━━━━━[0m[37m━━━━━━━━━━━━━[0m [1m4s[0m 0us/step[1m 73408512/198551472[0m [32m━━━━━━━[0m[37m━━━━━━━━━━━━━[0m [1m4s[0m 0us/step[1m 76382208/198551472[0m [32m━━━━━━━[0m[37m━━━━━━━━━━━━━[0m [1m3s[0m 0us/step[1m 77684736/198551472[0m [32m━━━━━━━[0m[37m━━━━━━━━━━━━━[0m [1m3s[0m 0us/step[1m 79364096/198551472[0m [32m━━━━━━━[0m[37m━━━━━━━━━━━━━[0m [1m3s[0m 0us/step[1m 80576512/198551472[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m3s[0m 0us/step[1m 82010112/198551472[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m3s[0m 0us/step[1m 85442560/198551472[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m3s[0m 0us/step[1m 86368256/198551472[0m [32m━━━━━━━━[0m[37m━━━━━━━━━━━━[0m [1m3s[0m 0us/step[1m 89833472/198551472[0m [32m━━━━━━━━━[0m[37m━━━━━━━━━━━[0m [1m3s[0m 0us/step[1m 93175808/198551472[0m [32m━━━━━━━━━[0m[37m━━━━━━━━━━━[0m [1m3s[0m 0us/step[1m 94150656/198551472[0m [32m━━━━━━━━━[0m[37m━━━━━━━━━━━[0m [1m3s[0m 0us/step[1m 97599488/198551472[0m [32m━━━━━━━━━[0m[37m━━━━━━━━━━━[0m [1m3s[0m 0us/step[1m100704256/198551472[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m2s[0m 0us/step[1m101875712/198551472[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m2s[0m 0us/step[1m105365504/198551472[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m2s[0m 0us/step[1m108036096/198551472[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m2s[0m 0us/step[1m109658112/198551472[0m [32m━━━━━━━━━━━[0m[37m━━━━━━━━━[0m [1m2s[0m 0us/step[1m113123328/198551472[0m [32m━━━━━━━━━━━[0m[37m━━━━━━━━━[0m [1m2s[0m 0us/step[1m115679232/198551472[0m [32m━━━━━━━━━━━[0m[37m━━━━━━━━━[0m [1m2s[0m 0us/step[1m117415936/198551472[0m [32m━━━━━━━━━━━[0m[37m━━━━━━━━━[0m [1m2s[0m 0us/step[1m120815616/198551472[0m [32m━━━━━━━━━━━━[0m[37m━━━━━━━━[0m [1m2s[0m 0us/step[1m122986496/198551472[0m [32m━━━━━━━━━━━━[0m[37m━━━━━━━━[0m [1m2s[0m 0us/step[1m125108224/198551472[0m [32m━━━━━━━━━━━━[0m[37m━━━━━━━━[0m [1m2s[0m 0us/step[1m128589824/198551472[0m [32m━━━━━━━━━━━━[0m[37m━━━━━━━━[0m [1m2s[0m 0us/step[1m130760704/198551472[0m [32m━━━━━━━━━━━━━[0m[37m━━━━━━━[0m [1m1s[0m 0us/step[1m132907008/198551472[0m [32m━━━━━━━━━━━━━[0m[37m━━━━━━━[0m [1m1s[0m 0us/step[1m134791168/198551472[0m [32m━━━━━━━━━━━━━[0m[37m━━━━━━━[0m [1m1s[0m 0us/step[1m138100736/198551472[0m [32m━━━━━━━━━━━━━[0m[37m━━━━━━━[0m [1m1s[0m 0us/step[1m139722752/198551472[0m [32m━━━━━━━━━━━━━━[0m[37m━━━━━━[0m [1m1s[0m 0us/step[1m142368768/198551472[0m [32m━━━━━━━━━━━━━━[0m[37m━━━━━━[0m [1m1s[0m 0us/step[1m145031168/198551472[0m [32m━━━━━━━━━━━━━━[0m[37m━━━━━━[0m [1m1s[0m 0us/step[1m146710528/198551472[0m [32m━━━━━━━━━━━━━━[0m[37m━━━━━━[0m [1m1s[0m 0us/step[1m149880832/198551472[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m1s[0m 0us/step[1m151437312/198551472[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m1s[0m 0us/step[1m154042368/198551472[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m1s[0m 0us/step[1m157147136/198551472[0m [32m━━━━━━━━━━━━━━━[0m[37m━━━━━[0m [1m1s[0m 0us/step[1m158949376/198551472[0m [32m━━━━━━━━━━━━━━━━[0m[37m━━━━[0m [1m1s[0m 0us/step[1m161849344/198551472[0m [32m━━━━━━━━━━━━━━━━[0m[37m━━━━[0m [1m1s[0m 0us/step[1m164225024/198551472[0m [32m━━━━━━━━━━━━━━━━[0m[37m━━━━[0m [1m0s[0m 0us/step[1m166739968/198551472[0m [32m━━━━━━━━━━━━━━━━[0m[37m━━━━[0m [1m0s[0m 0us/step[1m169615360/198551472[0m [32m━━━━━━━━━━━━━━━━━[0m[37m━━━[0m [1m0s[0m 0us/step[1m172138496/198551472[0m [32m━━━━━━━━━━━━━━━━━[0m[37m━━━[0m [1m0s[0m 0us/step[1m174350336/198551472[0m [32m━━━━━━━━━━━━━━━━━[0m[37m━━━[0m [1m0s[0m 0us/step[1m176807936/198551472[0m [32m━━━━━━━━━━━━━━━━━[0m[37m━━━[0m [1m0s[0m 0us/step[1m178102272/198551472[0m [32m━━━━━━━━━━━━━━━━━[0m[37m━━━[0m [1m0s[0m 0us/step[1m181198848/198551472[0m [32m━━━━━━━━━━━━━━━━━━[0m[37m━━[0m [1m0s[0m 0us/step[1m182460416/198551472[0m [32m━━━━━━━━━━━━━━━━━━[0m[37m━━[0m [1m0s[0m 0us/step[1m185106432/198551472[0m [32m━━━━━━━━━━━━━━━━━━[0m[37m━━[0m [1m0s[0m 0us/step[1m187891712/198551472[0m [32m━━━━━━━━━━━━━━━━━━[0m[37m━━[0m [1m0s[0m 0us/step[1m189399040/198551472[0m [32m━━━━━━━━━━━━━━━━━━━[0m[37m━[0m [1m0s[0m 0us/step[1m192397312/198551472[0m [32m━━━━━━━━━━━━━━━━━━━[0m[37m━[0m [1m0s[0m 0us/step[1m193822720/198551472[0m [32m━━━━━━━━━━━━━━━━━━━[0m[37m━[0m [1m0s[0m 0us/step[1m195805184/198551472[0m [32m━━━━━━━━━━━━━━━━━━━[0m[37m━[0m [1m0s[0m 0us/step[1m197967872/198551472[0m [32m━━━━━━━━━━━━━━━━━━━[0m[37m━[0m [1m0s[0m 0us/step[1m198551472/198551472[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m5s[0m 0us/step
-/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
-  self.data_adapter = data_adapters.get_data_adapter(
-Epoch 1/15
-2026-08-19 18:02:44.614853: I external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:473] Loaded cuDNN version 92400
-2026-08-19 18:02:45.095553: I external/local_xla/xla/service/service.cc:163] XLA service 0x7f75dca0d5f0 initialized for platform CUDA (this does not guarantee that XLA will be used). Devices:
-2026-08-19 18:02:45.095576: I external/local_xla/xla/service/service.cc:171]   StreamExecutor device (0): NVIDIA H200 NVL, Compute Capability 9.0
-I0000 00:00:1787162565.558982 1933807 device_compiler.h:196] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
-2026-08-19 18:02:47.777709: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
-2026-08-19 18:02:47.898575: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
-2026-08-19 18:02:56.119815: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
-2026-08-19 18:02:56.240457: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
-2026-08-19 18:03:03.600773: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
-2026-08-19 18:03:03.721739: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
-91/91 - 28s - 312ms/step - accuracy: 0.2954 - loss: 2.2619 - val_accuracy: 0.3305 - val_loss: 1.8074
-Epoch 2/15
-91/91 - 6s - 67ms/step - accuracy: 0.3247 - loss: 1.8516 - val_accuracy: 0.3354 - val_loss: 1.6888
-Epoch 3/15
-91/91 - 6s - 67ms/step - accuracy: 0.3475 - loss: 1.7489 - val_accuracy: 0.4249 - val_loss: 1.5221
-Epoch 4/15
-91/91 - 6s - 66ms/step - accuracy: 0.3621 - loss: 1.6955 - val_accuracy: 0.3475 - val_loss: 1.6092
-Epoch 5/15
-91/91 - 6s - 67ms/step - accuracy: 0.3749 - loss: 1.6423 - val_accuracy: 0.4564 - val_loss: 1.4889
-Epoch 6/15
-91/91 - 6s - 66ms/step - accuracy: 0.3731 - loss: 1.6352 - val_accuracy: 0.4431 - val_loss: 1.5235
-Epoch 7/15
-91/91 - 6s - 66ms/step - accuracy: 0.3671 - loss: 1.5897 - val_accuracy: 0.3378 - val_loss: 1.5728
-Epoch 8/15
-91/91 - 6s - 67ms/step - accuracy: 0.3894 - loss: 1.5773 - val_accuracy: 0.4806 - val_loss: 1.4581
-Epoch 9/15
-91/91 - 6s - 66ms/step - accuracy: 0.3937 - loss: 1.5649 - val_accuracy: 0.3959 - val_loss: 1.5183
-Epoch 10/15
-91/91 - 6s - 67ms/step - accuracy: 0.3889 - loss: 1.5247 - val_accuracy: 0.4915 - val_loss: 1.4226
-Epoch 11/15
-91/91 - 6s - 66ms/step - accuracy: 0.4024 - loss: 1.5159 - val_accuracy: 0.3886 - val_loss: 1.5349
-Epoch 12/15
-91/91 - 6s - 66ms/step - accuracy: 0.4062 - loss: 1.4862 - val_accuracy: 0.4140 - val_loss: 1.4837
-Epoch 13/15
-91/91 - 6s - 66ms/step - accuracy: 0.4112 - loss: 1.5035 - val_accuracy: 0.3971 - val_loss: 1.5723
-Epoch 14/15
-91/91 - 6s - 66ms/step - accuracy: 0.4076 - loss: 1.4984 - val_accuracy: 0.4286 - val_loss: 1.4648
-Epoch 15/15
-91/91 - 6s - 66ms/step - accuracy: 0.4183 - loss: 1.4834 - val_accuracy: 0.3571 - val_loss: 1.4976
-Epoch 1/45
-2026-08-19 18:04:47.921325: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
-2026-08-19 18:04:48.042293: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
-2026-08-19 18:05:13.862174: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
-2026-08-19 18:05:13.982875: E external/local_xla/xla/stream_executor/cuda/cuda_timer.cc:86] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
-91/91 - 55s - 603ms/step - accuracy: 0.3451 - loss: 1.7754 - val_accuracy: 0.4249 - val_loss: 1.4996
-Epoch 2/45
-91/91 - 21s - 227ms/step - accuracy: 0.4119 - loss: 1.3990 - val_accuracy: 0.5012 - val_loss: 1.4005
-Epoch 3/45
-91/91 - 21s - 227ms/step - accuracy: 0.4334 - loss: 1.3148 - val_accuracy: 0.4528 - val_loss: 1.4023
-Epoch 4/45
-91/91 - 21s - 229ms/step - accuracy: 0.4368 - loss: 1.2535 - val_accuracy: 0.4867 - val_loss: 1.3346
-Epoch 5/45
-91/91 - 21s - 228ms/step - accuracy: 0.4638 - loss: 1.1936 - val_accuracy: 0.5048 - val_loss: 1.3054
-Epoch 6/45
-91/91 - 21s - 229ms/step - accuracy: 0.4825 - loss: 1.1550 - val_accuracy: 0.5024 - val_loss: 1.3021
-Epoch 7/45
-91/91 - 21s - 228ms/step - accuracy: 0.4927 - loss: 1.1191 - val_accuracy: 0.5097 - val_loss: 1.2932
-Epoch 8/45
-91/91 - 21s - 229ms/step - accuracy: 0.4974 - loss: 1.1003 - val_accuracy: 0.5012 - val_loss: 1.2633
-Epoch 9/45
-91/91 - 21s - 227ms/step - accuracy: 0.4997 - loss: 1.0678 - val_accuracy: 0.5230 - val_loss: 1.2390
-Epoch 10/45
-91/91 - 21s - 227ms/step - accuracy: 0.5125 - loss: 1.0607 - val_accuracy: 0.5375 - val_loss: 1.2918
-Epoch 11/45
-91/91 - 21s - 228ms/step - accuracy: 0.5249 - loss: 1.0299 - val_accuracy: 0.5206 - val_loss: 1.2254
-Epoch 12/45
-91/91 - 21s - 228ms/step - accuracy: 0.5336 - loss: 1.0205 - val_accuracy: 0.5654 - val_loss: 1.1780
-Epoch 13/45
-91/91 - 21s - 227ms/step - accuracy: 0.5296 - loss: 0.9975 - val_accuracy: 0.5460 - val_loss: 1.1897
-Epoch 14/45
-91/91 - 21s - 227ms/step - accuracy: 0.5445 - loss: 0.9859 - val_accuracy: 0.5630 - val_loss: 1.1817
-Epoch 15/45
-91/91 - 21s - 226ms/step - accuracy: 0.5414 - loss: 0.9784 - val_accuracy: 0.5460 - val_loss: 1.1814
-Epoch 16/45
-91/91 - 21s - 228ms/step - accuracy: 0.5526 - loss: 0.9410 - val_accuracy: 0.5557 - val_loss: 1.1688
-Epoch 17/45
-91/91 - 21s - 227ms/step - accuracy: 0.5571 - loss: 0.9415 - val_accuracy: 0.5847 - val_loss: 1.1431
-Epoch 18/45
-91/91 - 21s - 228ms/step - accuracy: 0.5682 - loss: 0.9285 - val_accuracy: 0.5969 - val_loss: 1.1277
-Epoch 19/45
-91/91 - 21s - 227ms/step - accuracy: 0.5599 - loss: 0.9310 - val_accuracy: 0.5799 - val_loss: 1.1387
-Epoch 20/45
-91/91 - 21s - 227ms/step - accuracy: 0.5673 - loss: 0.9026 - val_accuracy: 0.5787 - val_loss: 1.1293
-Epoch 21/45
-91/91 - 21s - 228ms/step - accuracy: 0.5701 - loss: 0.9195 - val_accuracy: 0.5896 - val_loss: 1.1124
-Epoch 22/45
-91/91 - 21s - 227ms/step - accuracy: 0.5742 - loss: 0.8968 - val_accuracy: 0.5896 - val_loss: 1.1139
-Epoch 23/45
-91/91 - 21s - 227ms/step - accuracy: 0.5718 - loss: 0.9031 - val_accuracy: 0.5944 - val_loss: 1.1179
-Epoch 24/45
-91/91 - 21s - 227ms/step - accuracy: 0.5784 - loss: 0.8882 - val_accuracy: 0.5775 - val_loss: 1.1307
-Epoch 25/45
-91/91 - 21s - 227ms/step - accuracy: 0.5763 - loss: 0.8850 - val_accuracy: 0.5920 - val_loss: 1.1128
-Epoch 26/45
-91/91 - 21s - 227ms/step - accuracy: 0.5841 - loss: 0.8764 - val_accuracy: 0.5811 - val_loss: 1.1219
-Epoch 27/45
-91/91 - 21s - 227ms/step - accuracy: 0.5813 - loss: 0.8716 - val_accuracy: 0.5920 - val_loss: 1.1131
-Epoch 28/45
-91/91 - 21s - 228ms/step - accuracy: 0.5981 - loss: 0.8589 - val_accuracy: 0.5993 - val_loss: 1.0947
-Epoch 29/45
-91/91 - 21s - 228ms/step - accuracy: 0.5838 - loss: 0.8792 - val_accuracy: 0.6126 - val_loss: 1.0902
-Epoch 30/45
-91/91 - 21s - 227ms/step - accuracy: 0.5910 - loss: 0.8687 - val_accuracy: 0.5932 - val_loss: 1.0998
-Epoch 31/45
-91/91 - 21s - 228ms/step - accuracy: 0.5902 - loss: 0.8555 - val_accuracy: 0.6053 - val_loss: 1.0885
-Epoch 32/45
-91/91 - 21s - 227ms/step - accuracy: 0.5952 - loss: 0.8571 - val_accuracy: 0.6102 - val_loss: 1.0822
-Epoch 33/45
-91/91 - 21s - 229ms/step - accuracy: 0.5974 - loss: 0.8588 - val_accuracy: 0.6017 - val_loss: 1.0808
-Epoch 34/45
-91/91 - 21s - 227ms/step - accuracy: 0.6002 - loss: 0.8612 - val_accuracy: 0.6077 - val_loss: 1.0870
-Epoch 35/45
-91/91 - 21s - 227ms/step - accuracy: 0.5853 - loss: 0.8582 - val_accuracy: 0.5932 - val_loss: 1.0829
-Epoch 36/45
-91/91 - 21s - 227ms/step - accuracy: 0.5957 - loss: 0.8596 - val_accuracy: 0.5993 - val_loss: 1.0817
-Epoch 37/45
-91/91 - 21s - 226ms/step - accuracy: 0.5905 - loss: 0.8516 - val_accuracy: 0.5993 - val_loss: 1.0833
-Epoch 38/45
-91/91 - 21s - 227ms/step - accuracy: 0.5900 - loss: 0.8718 - val_accuracy: 0.5993 - val_loss: 1.0828
-Epoch 39/45
-91/91 - 21s - 227ms/step - accuracy: 0.5987 - loss: 0.8564 - val_accuracy: 0.6053 - val_loss: 1.0802
-Epoch 40/45
-91/91 - 21s - 229ms/step - accuracy: 0.5971 - loss: 0.8489 - val_accuracy: 0.6053 - val_loss: 1.0794
-Epoch 41/45
-91/91 - 21s - 227ms/step - accuracy: 0.5974 - loss: 0.8478 - val_accuracy: 0.6005 - val_loss: 1.0797
-Epoch 42/45
-91/91 - 21s - 226ms/step - accuracy: 0.6007 - loss: 0.8463 - val_accuracy: 0.6041 - val_loss: 1.0799
-Epoch 43/45
-91/91 - 21s - 227ms/step - accuracy: 0.5943 - loss: 0.8432 - val_accuracy: 0.6017 - val_loss: 1.0798
-Epoch 44/45
-91/91 - 21s - 227ms/step - accuracy: 0.5966 - loss: 0.8627 - val_accuracy: 0.6017 - val_loss: 1.0805
-Epoch 45/45
-91/91 - 21s - 227ms/step - accuracy: 0.5988 - loss: 0.8503 - val_accuracy: 0.6029 - val_loss: 1.0805
-Traceback (most recent call last):
-  File "/home/binh/oai-knee/src/train_v17.py", line 35, in <module>
-    main()
-  File "/home/binh/oai-knee/src/train_v17.py", line 23, in main
-    model = keras.models.load_model(ckpt_path, custom_objects={"loss_fn": ordinal_aware_loss(0.3)})
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/saving/saving_api.py", line 190, in load_model
-    return saving_lib.load_model(
-           ^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/saving/saving_lib.py", line 368, in load_model
-    return _load_model_from_fileobj(
-           ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/saving/saving_lib.py", line 503, in _load_model_from_fileobj
-    model = _model_from_config(
-            ^^^^^^^^^^^^^^^^^^^
-  File "/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/saving/saving_lib.py", line 434, in _model_from_config
-    model = deserialize_keras_object(
-            ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/saving/serialization_lib.py", line 775, in deserialize_keras_object
-    instance = cls.from_config(inner_config)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/models/model.py", line 891, in from_config
-    return functional_from_config(
-           ^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/models/functional.py", line 607, in functional_from_config
-    process_layer(layer_data)
-  File "/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/models/functional.py", line 574, in process_layer
-    layer = serialization_lib.deserialize_keras_object(
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/saving/serialization_lib.py", line 775, in deserialize_keras_object
-    instance = cls.from_config(inner_config)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/layers/core/lambda_layer.py", line 200, in from_config
-    cls._raise_for_lambda_deserialization(safe_mode)
-  File "/home/binh/oai-knee/.venv/lib/python3.11/site-packages/keras/src/layers/core/lambda_layer.py", line 172, in _raise_for_lambda_deserialization
-    raise ValueError(
-ValueError: Requested the deserialization of a `Lambda` layer whose `function` is a Python lambda. This carries a potential risk of arbitrary code execution and thus it is disallowed by default. If you trust the source of the artifact, you can override this error by passing `safe_mode=False` to the loading function, or calling `keras.config.enable_unsafe_deserialization().

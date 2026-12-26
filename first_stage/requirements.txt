@@ -1,0 +1,5 @@
+# Keras 3.16 disables dropout in these models; keep these versions
+tensorflow[and-cuda]==2.20.0
+keras==3.14.0
+scikit-learn
+pandas

@@ -1,20 +1,14 @@
-# Data (19 GB) — download separately, see README
-data/
-
-# Model checkpoints (15 GB) — regenerate with the training scripts
-results/checkpoints*/
+/data
+**/ckpt/
+**/checkpoints*/
+**/logs/
 *.keras
 *.h5
-
-# Cached prediction probabilities (regenerate by re-running the eval scripts)
-results/*.npz
-
-# Python
+*.pt
+*.pth
+second_stage/gornale*.npz
 .venv/
 __pycache__/
 *.py[cod]
-*.egg-info/
-
-# Scratch
-notebooks/.ipynb_checkpoints/
-predictions.csv
+.ipynb_checkpoints/
+figures/*.pdf

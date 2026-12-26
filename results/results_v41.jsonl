@@ -1,4 +1,0 @@
-{"model": "v41_v40 5-fold CV ensemble", "user_test": {"accuracy": 0.5979643765903307, "macro_f1": 0.5899027333807624, "qwk": 0.8377224793165641}}
-{"model": "v41_v38 oaipre (2 seeds)", "user_test": {"accuracy": 0.6055979643765903, "macro_f1": 0.5881127135456506, "qwk": 0.8467938068974683}}
-{"model": "v41_combined 7 members", "user_test": {"accuracy": 0.6132315521628499, "macro_f1": 0.5950676614731913, "qwk": 0.8474627853126033}}
-{"model": "v41_combined (equal family weight)", "user_test": {"accuracy": 0.6055979643765903, "macro_f1": 0.593884567601145, "qwk": 0.845820539289495}}

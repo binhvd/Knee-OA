@@ -1,0 +1,4 @@
+cnl_ord convnext_large.fb_in22k_ft_in1k_384 --folds 1,2,3,4 --loss ord --lr 1e-4
+eff_ord tf_efficientnetv2_l.in21k_ft_in1k --folds 1,2,3,4 --loss ord --lr 2e-4
+cnl448 convnext_large.fb_in22k_ft_in1k_384 --folds 0 --loss ord --lr 1e-4 --size 448 --bs 24
+cnv2 convnextv2_large.fcmae_ft_in22k_in1k_384 --folds 0 --loss ord --lr 1e-4 --bs 24

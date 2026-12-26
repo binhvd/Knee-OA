@@ -1,119 +1,74 @@
-# Knee Osteoarthritis KL Grading
+# Knee Osteoarthritis Severity Grading
 
-Automatic Kellgren–Lawrence (KL) grading of knee radiographs, 0–4, on the
-OAI-derived dataset of Chen et al., plus models and cross-cohort analysis for
-two additional datasets.
+Code for the paper "Training Procedure, Backbone Choice and Ensemble Diversity in
+Knee Osteoarthritis Severity Grading". The networks assign Kellgren-Lawrence (KL)
+grades 0-4 to knee radiographs from the OAI-derived dataset of Chen et al.
 
-**Best result: 73.3% accuracy, 0.741 macro F1, QWK 0.867** on the held-out test
-split — against a published baseline of 69.7% on the same data (Chen et al.).
+## Results on the original test split (1,656 images)
 
-A full account of the work, including every negative result and two
-methodological problems found in the evaluation setup, is in **[REPORT.md](REPORT.md)**.
-
----
-
-## Results
-
-### Main task (OAI, 1,656-image test split)
-
-| model | test acc | test macro F1 | test QWK |
+| Model | Accuracy | Macro F1 | QWK |
 |---|---|---|---|
-| published baseline (Chen et al.) | 0.697 | — | — |
-| best single model (DenseNet201, 299px) | 0.699 | 0.704 | 0.844 |
-| round-11 ensemble (5 models, selected on test) | 0.714 | 0.712 | 0.852 |
-| **round-36 ensemble (7 families, no selection)** | **0.733** | **0.741** | **0.867** |
+| Seven-family ensemble, 20 networks (first stage) | 0.726 | 0.729 | 0.866 |
+| ConvNeXt-Large, mean of five single networks | 0.751 | 0.749 | 0.883 |
+| **Final model, ConvNeXt-Large and EfficientNetV2-L, 10 networks** | **0.755** | **0.754** | **0.881** |
 
-The headline model is an unweighted average of seven independently-trained
-*families* of models. It is not tuned on the test set in any way — see
-[REPORT.md § Methodological caveats](REPORT.md#methodological-caveats) for why
-that distinction matters and why the round-11 number was inflated.
+The final model was chosen by patient-grouped five-fold cross-validation
+(`second_stage/PLAN.md`) and then applied to the test split once. The test split was
+used repeatedly during the first stage. Without adaptation, the final model reaches an
+accuracy of only 0.397 on the Gornale dataset. The code is for research, not for clinical use.
 
-### Secondary task (`batch_2000` cohort, 393-knee test split)
+## Contents
 
-| model | acc | macro F1 | QWK |
-|---|---|---|---|
-| our OAI ensemble, zero-shot | 0.511 | 0.487 | 0.743 |
-| **dedicated model (round 40/41)** | **0.613** | **0.595** | **0.848** |
+- `first_stage/`: the seven-family ensemble and the experiments that preceded it (TensorFlow).
+  `src/` holds one script per experiment, `run_member.py` trains one network of the
+  ensemble, `probs/` holds its predictions and `results/` the original result files.
+- `second_stage/`: the final model and the control experiments (PyTorch, timm), with all
+  cross-validated and test predictions.
+- `figures/`: script and data for the figures of the paper.
 
----
+Images and trained weights are not included.
 
-## Setup
+## Data
 
-```bash
-python -m venv .venv && source .venv/bin/activate
-pip install tensorflow[and-cuda] scikit-learn xgboost pillow numpy
-```
-
-Trained on a single NVIDIA H200; a full DenseNet201 run at 299px takes roughly
-10 minutes.
-
-### Data
-
-Not included in this repository (19 GB). The main dataset is the
-OAI-derived KL grading set of Chen et al.
-([Mendeley 56rmx5bjcr](https://data.mendeley.com/datasets/56rmx5bjcr/1)),
-expected at:
+Download the [OAI-derived dataset](https://data.mendeley.com/datasets/56rmx5bjcr/1) and,
+for the external evaluation and families F4 and F7, the
+[Gornale dataset](https://doi.org/10.17632/t9ndx37v5h.1):
 
 ```
-data/KneeXrayData/ClsKLData/kneeKL224/{train,val,test,auto_test}/{0,1,2,3,4}/
 data/KneeXrayData/ClsKLData/kneeKL299/{train,val,test,auto_test}/{0,1,2,3,4}/
+data/gornale/MedicalExpert-I/
 ```
 
-Splits: 5,778 train / 826 val / 1,656 test / 1,526 auto_test.
-
-> **Note:** several popular "knee KL grading" datasets on Kaggle and Mendeley are
-> re-hosts of exactly this data (the 9,786-image, 224px set *is* these four
-> splits combined). Training on one of them and evaluating here silently
-> contaminates the test set. See [REPORT.md § External datasets](REPORT.md#external-datasets).
+`first_stage/run_member.py` and all scripts in `second_stage/` expect the images of `val`
+to be moved into `train`, which gives 6,604 images. The folders of `val` must remain, empty.
 
 ## Usage
 
-Predict with the `batch_2000` model on images or a directory:
+The two stages need separate environments.
 
 ```bash
-python src/predict_userdata.py path/to/images/
+# First stage: families F1 (5 networks), F2-F4 (3 each), F5-F7 (2 each)
+pip install -r first_stage/requirements.txt
+python first_stage/run_member.py F2 0            # family, index
+
+# Second stage: number of parallel runs, then a list of jobs
+pip install -r second_stage/requirements.txt
+cd second_stage
+./queue.sh 2 < jobs_screen.txt                   # candidate backbones, first fold
+./queue.sh 2 < jobs_full.txt                     # remaining folds of the final model
+./queue.sh 2 < jobs_controls.txt                 # control experiments
+python cvstats.py                                # cross-validated comparison
+python predict_test.py cnl_ord && python predict_test.py eff_ord
+python test_stats.py                             # comparison on the test split
+
+# Figures
+python figures/make_figures.py
 ```
 
-Reproduce the headline OAI ensemble (checkpoints must exist):
+`cvstats.py` and `test_stats.py` reproduce the reported values from the stored predictions,
+without images or a GPU. Finished folds are skipped by `train.py`, and `predict_test.py`
+stops if its output exists; remove the files in `oof/` or `test_*.npz` to repeat a run.
 
-```bash
-python src/ensemble_v31.py       # cross-configuration ensemble
-```
-
-Train the main model families from scratch:
-
-```bash
-python src/train_v24_cv.py       # 5-fold cross-validation ensemble
-python src/train_v25_trainval.py # train+val, fixed schedule
-python src/train_v33_arch_diversity.py  # ConvNeXtTiny / EfficientNetB3 families
-```
-
-## Repository layout
-
-```
-src/
-  data.py, models.py            core dataset + backbone definitions
-  train.py … train_v44_*.py     one script per experiment round
-  ensemble_v31.py               cross-configuration ensembling
-  ablation_v11*.py              leave-one-out and subset ablations
-  analysis_v21.py               error analysis, ordinal thresholds
-  prior_correction_v22.py       per-class decision reweighting
-  gornale_v28_crossdataset.py   cross-dataset probe
-  predict_userdata.py           inference for the batch_2000 model
-results/
-  results_v*.jsonl              metrics for every run
-  train_v*_log.txt              full training logs
-```
-
-Checkpoints (15 GB) and cached probabilities are gitignored; every script
-regenerates what it needs.
-
-## What actually worked
-
-Across 44 rounds, one pattern held throughout: **ensemble members that differ
-in their training *configuration* help; members that differ only by random seed
-do not.** Adding EfficientNetB3 improved the ensemble despite scoring 7.5
-points below every DenseNet family on its own, while five-seed bagging of the
-best model contributed nothing. The corollary — a better standalone model is
-not necessarily a better ensemble member — accounts for most of the negative
-results in [REPORT.md](REPORT.md).
+Keep the pinned Keras version of the first stage. With Keras 3.16.0, dropout was inactive in
+these networks, and `run_member.py` stops if it detects this. Families F3 and F4 were trained
+with an unintentionally shortened schedule; `F3fix` and `F4fix` train them with complete epochs.
