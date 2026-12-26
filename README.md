@@ -72,3 +72,8 @@ stops if its output exists; remove the files in `oof/` or `test_*.npz` to repeat
 Keep the pinned Keras version of the first stage. With Keras 3.16.0, dropout was inactive in
 these networks, and `run_member.py` stops if it detects this. Families F3 and F4 were trained
 with an unintentionally shortened schedule; `F3fix` and `F4fix` train them with complete epochs.
+
+## Licence
+
+The code is released under the MIT License (see `LICENSE`). The datasets are not part of this
+repository and are subject to the terms of their providers.
